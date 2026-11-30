@@ -1,0 +1,19 @@
+id_sala,id_cinema,nome_sala,nome_completo_sala,tipo_sala,capacidade_mapa,capacidade_declarada,capacidade_ancine,registro_ancine,quantidade_linhas_mapa,quantidade_colunas_mapa,linha_tela
+25-Sala 1,25,Sala 1,UCI New York 1,Comum,168,191,,,14,25,13
+25-Sala 10,25,Sala 10,UCI New York 10,Comum,158,183,,,15,25,14
+25-Sala 11,25,Sala 11,UCI New York 11,Comum,115,141,,,14,23,13
+25-Sala 12,25,Sala 12,UCI New York 12,Comum,241,274,,,19,24,18
+25-Sala 13,25,Sala 13,UCI New York 13,Comum,363,398,,,20,35,19
+25-Sala 14,25,Sala 14,UCI New York 14,Comum,239,272,,,19,24,18
+25-Sala 15,25,Sala 15,UCI New York 15,Comum,204,235,,,18,23,17
+25-Sala 16,25,Sala 16,UCI New York 16,Comum,,,,,,,
+25-Sala 17,25,Sala 17,UCI New York 17,Comum,,,,,,,
+25-Sala 18,25,Sala 18,UCI New York 18,Comum,,,,,,,
+25-Sala 2,25,Sala 2,UCI New York 2,Comum,228,261,,,19,24,18
+25-Sala 3,25,Sala 3,UCI New York 3,Comum,365,400,,,20,33,19
+25-Sala 4,25,Sala 4,UCI New York 4,Comum,348,381,,,19,33,18
+25-Sala 5,25,Sala 5,UCI New York 5,Comum,288,323,,,20,27,19
+25-Sala 6,25,Sala 6,UCI New York 6,Comum,173,202,,,17,20,16
+25-Sala 7,25,Sala 7,UCI New York 7,Comum,149,173,,,14,24,13
+25-Sala 8,25,Sala 8,UCI New York 8 - De Lux,De Lux,124,147,,,14,24,13
+25-Sala 9,25,Sala 9,UCI New York 9 - De Lux,De Lux,63,80,,,11,18,10

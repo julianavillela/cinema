@@ -1,0 +1,3227 @@
+id_assento,id_sala,rotulo,fileira,numero,linha_mapa,coluna_mapa,distancia_tela,distancia_centro,tipo_assento,descricao_tipo
+296932,25-Sala 1,I 5,I,5,2,6,11,6,Casal,Namoradeira Simples
+296933,25-Sala 1,I 6,I,6,2,7,11,6,Casal,Namoradeira Simples
+296934,25-Sala 1,I 7,I,7,2,8,11,4,Casal,Namoradeira Simples
+296935,25-Sala 1,I 8,I,8,2,9,11,4,Casal,Namoradeira Simples
+296936,25-Sala 1,I 9,I,9,2,10,11,2,Casal,Namoradeira Simples
+296937,25-Sala 1,I 10,I,10,2,11,11,2,Casal,Namoradeira Simples
+296938,25-Sala 1,I 11,I,11,2,12,11,0,Casal,Namoradeira Simples
+296939,25-Sala 1,I 12,I,12,2,13,11,0,Casal,Namoradeira Simples
+296940,25-Sala 1,I 13,I,13,2,14,11,2,Casal,Namoradeira Simples
+296941,25-Sala 1,I 14,I,14,2,15,11,2,Casal,Namoradeira Simples
+296942,25-Sala 1,I 15,I,15,2,16,11,4,Casal,Namoradeira Simples
+296943,25-Sala 1,I 16,I,16,2,17,11,4,Casal,Namoradeira Simples
+296944,25-Sala 1,I 17,I,17,2,18,11,6,Casal,Namoradeira Simples
+296945,25-Sala 1,I 18,I,18,2,19,11,6,Casal,Namoradeira Simples
+296946,25-Sala 1,I 19,I,19,2,20,11,8,Casal,Namoradeira Simples
+296949,25-Sala 1,H 6,H,6,3,7,10,6,Obeso,Obeso
+296950,25-Sala 1,H 7,H,7,3,8,10,4,Acompanhante,Acompanhante de Cadeirante
+296951,25-Sala 1,H 8,H,8,3,9,10,4,Casal,Namoradeira Simples
+296952,25-Sala 1,H 9,H,9,3,10,10,2,Casal,Namoradeira Simples
+296953,25-Sala 1,H 10,H,10,3,11,10,2,Casal,Namoradeira Simples
+296954,25-Sala 1,H 11,H,11,3,12,10,0,Casal,Namoradeira Simples
+296955,25-Sala 1,H 12,H,12,3,13,10,0,Casal,Namoradeira Simples
+296956,25-Sala 1,H 13,H,13,3,14,10,2,Casal,Namoradeira Simples
+296957,25-Sala 1,H 14,H,14,3,15,10,2,Casal,Namoradeira Simples
+296958,25-Sala 1,H 15,H,15,3,16,10,4,Casal,Namoradeira Simples
+296959,25-Sala 1,H 16,H,16,3,17,10,4,Casal,Namoradeira Simples
+296960,25-Sala 1,H 17,H,17,3,18,10,6,Acompanhante,Acompanhante de Cadeirante
+296961,25-Sala 1,H 18,H,18,3,19,10,6,Obeso,Obeso
+296964,25-Sala 1,G 5,G,5,4,6,9,6,Comum,Normal
+296965,25-Sala 1,G 6,G,6,4,7,9,6,Comum,Normal
+296966,25-Sala 1,G 7,G,7,4,8,9,4,Comum,Normal
+296967,25-Sala 1,G 8,G,8,4,9,9,4,Comum,Normal
+296968,25-Sala 1,G 9,G,9,4,10,9,2,Comum,Normal
+296969,25-Sala 1,G 10,G,10,4,11,9,2,Acompanhante,Acompanhante de Cadeirante
+296970,25-Sala 1,G 11,G,11,4,12,9,0,Cadeirante,Cadeirante
+296971,25-Sala 1,G 13,G,13,4,14,9,2,Cadeirante,Cadeirante
+296972,25-Sala 1,G 14,G,14,4,15,9,2,Acompanhante,Acompanhante de Cadeirante
+296973,25-Sala 1,G 15,G,15,4,16,9,4,Comum,Normal
+296974,25-Sala 1,G 16,G,16,4,17,9,4,Comum,Normal
+296975,25-Sala 1,G 17,G,17,4,18,9,6,Comum,Normal
+296976,25-Sala 1,G 18,G,18,4,19,9,6,Comum,Normal
+296977,25-Sala 1,G 19,G,19,4,20,9,8,Comum,Normal
+296980,25-Sala 1,F 1,F,1,6,2,7,10,Comum,Normal
+296981,25-Sala 1,F 2,F,2,6,3,7,10,Comum,Normal
+296982,25-Sala 1,F 3,F,3,6,4,7,8,Comum,Normal
+296983,25-Sala 1,F 4,F,4,6,5,7,8,Comum,Normal
+296984,25-Sala 1,F 5,F,5,6,6,7,6,Comum,Normal
+296985,25-Sala 1,F 6,F,6,6,7,7,6,Comum,Normal
+296986,25-Sala 1,F 7,F,7,6,8,7,4,Comum,Normal
+296987,25-Sala 1,F 8,F,8,6,9,7,4,Comum,Normal
+296988,25-Sala 1,F 9,F,9,6,10,7,2,Comum,Normal
+296989,25-Sala 1,F 10,F,10,6,11,7,2,Comum,Normal
+296990,25-Sala 1,F 11,F,11,6,13,7,0,Comum,Normal
+296991,25-Sala 1,F 12,F,12,6,14,7,2,Comum,Normal
+296992,25-Sala 1,F 13,F,13,6,15,7,2,Comum,Normal
+296993,25-Sala 1,F 14,F,14,6,16,7,4,Comum,Normal
+296994,25-Sala 1,F 15,F,15,6,17,7,4,Comum,Normal
+296995,25-Sala 1,F 16,F,16,6,18,7,6,Comum,Normal
+296996,25-Sala 1,F 17,F,17,6,19,7,6,Comum,Normal
+296997,25-Sala 1,F 18,F,18,6,20,7,8,Comum,Normal
+296998,25-Sala 1,F 19,F,19,6,21,7,8,Comum,Normal
+296999,25-Sala 1,F 20,F,20,6,22,7,10,Comum,Normal
+297000,25-Sala 1,F 21,F,21,6,23,7,10,Comum,Normal
+297003,25-Sala 1,E 1,E,1,7,2,6,10,Comum,Normal
+297004,25-Sala 1,E 2,E,2,7,3,6,10,Comum,Normal
+297005,25-Sala 1,E 3,E,3,7,4,6,8,Comum,Normal
+297006,25-Sala 1,E 4,E,4,7,5,6,8,Comum,Normal
+297007,25-Sala 1,E 5,E,5,7,6,6,6,Comum,Normal
+297008,25-Sala 1,E 6,E,6,7,7,6,6,Comum,Normal
+297009,25-Sala 1,E 7,E,7,7,8,6,4,Comum,Normal
+297010,25-Sala 1,E 8,E,8,7,9,6,4,Comum,Normal
+297011,25-Sala 1,E 9,E,9,7,10,6,2,Comum,Normal
+297012,25-Sala 1,E 10,E,10,7,11,6,2,Comum,Normal
+297013,25-Sala 1,E 11,E,11,7,13,6,0,Comum,Normal
+297014,25-Sala 1,E 12,E,12,7,14,6,2,Comum,Normal
+297015,25-Sala 1,E 13,E,13,7,15,6,2,Comum,Normal
+297016,25-Sala 1,E 14,E,14,7,16,6,4,Comum,Normal
+297017,25-Sala 1,E 15,E,15,7,17,6,4,Comum,Normal
+297018,25-Sala 1,E 16,E,16,7,18,6,6,Comum,Normal
+297019,25-Sala 1,E 17,E,17,7,19,6,6,Comum,Normal
+297020,25-Sala 1,E 18,E,18,7,20,6,8,Comum,Normal
+297021,25-Sala 1,E 19,E,19,7,21,6,8,Comum,Normal
+297022,25-Sala 1,E 20,E,20,7,22,6,10,Comum,Normal
+297023,25-Sala 1,E 21,E,21,7,23,6,10,Comum,Normal
+297026,25-Sala 1,D 1,D,1,8,2,5,10,Comum,Normal
+297027,25-Sala 1,D 2,D,2,8,3,5,10,Comum,Normal
+297028,25-Sala 1,D 3,D,3,8,4,5,8,Comum,Normal
+297029,25-Sala 1,D 4,D,4,8,5,5,8,Comum,Normal
+297030,25-Sala 1,D 5,D,5,8,6,5,6,Comum,Normal
+297031,25-Sala 1,D 6,D,6,8,7,5,6,Comum,Normal
+297032,25-Sala 1,D 7,D,7,8,8,5,4,Comum,Normal
+297033,25-Sala 1,D 8,D,8,8,9,5,4,Comum,Normal
+297034,25-Sala 1,D 9,D,9,8,10,5,2,Comum,Normal
+297035,25-Sala 1,D 10,D,10,8,11,5,2,Comum,Normal
+297036,25-Sala 1,D 11,D,11,8,13,5,0,Comum,Normal
+297037,25-Sala 1,D 12,D,12,8,14,5,2,Comum,Normal
+297038,25-Sala 1,D 13,D,13,8,15,5,2,Comum,Normal
+297039,25-Sala 1,D 14,D,14,8,16,5,4,Comum,Normal
+297040,25-Sala 1,D 15,D,15,8,17,5,4,Comum,Normal
+297041,25-Sala 1,D 16,D,16,8,18,5,6,Comum,Normal
+297042,25-Sala 1,D 17,D,17,8,19,5,6,Comum,Normal
+297043,25-Sala 1,D 18,D,18,8,20,5,8,Comum,Normal
+297044,25-Sala 1,D 19,D,19,8,21,5,8,Comum,Normal
+297045,25-Sala 1,D 20,D,20,8,22,5,10,Comum,Normal
+297046,25-Sala 1,D 21,D,21,8,23,5,10,Comum,Normal
+297049,25-Sala 1,C 1,C,1,9,2,4,10,Comum,Normal
+297050,25-Sala 1,C 2,C,2,9,3,4,10,Comum,Normal
+297051,25-Sala 1,C 3,C,3,9,4,4,8,Comum,Normal
+297052,25-Sala 1,C 4,C,4,9,5,4,8,Comum,Normal
+297053,25-Sala 1,C 5,C,5,9,6,4,6,Comum,Normal
+297054,25-Sala 1,C 6,C,6,9,7,4,6,Comum,Normal
+297055,25-Sala 1,C 7,C,7,9,8,4,4,Comum,Normal
+297056,25-Sala 1,C 8,C,8,9,9,4,4,Comum,Normal
+297057,25-Sala 1,C 9,C,9,9,10,4,2,Comum,Normal
+297058,25-Sala 1,C 10,C,10,9,11,4,2,Comum,Normal
+297059,25-Sala 1,C 11,C,11,9,13,4,0,Comum,Normal
+297060,25-Sala 1,C 12,C,12,9,14,4,2,Comum,Normal
+297061,25-Sala 1,C 13,C,13,9,15,4,2,Comum,Normal
+297062,25-Sala 1,C 14,C,14,9,16,4,4,Comum,Normal
+297063,25-Sala 1,C 15,C,15,9,17,4,4,Comum,Normal
+297064,25-Sala 1,C 16,C,16,9,18,4,6,Comum,Normal
+297065,25-Sala 1,C 17,C,17,9,19,4,6,Comum,Normal
+297066,25-Sala 1,C 18,C,18,9,20,4,8,Comum,Normal
+297067,25-Sala 1,C 19,C,19,9,21,4,8,Comum,Normal
+297068,25-Sala 1,C 20,C,20,9,22,4,10,Comum,Normal
+297069,25-Sala 1,C 21,C,21,9,23,4,10,Comum,Normal
+297072,25-Sala 1,B 1,B,1,10,2,3,10,Comum,Normal
+297073,25-Sala 1,B 2,B,2,10,3,3,10,Comum,Normal
+297074,25-Sala 1,B 3,B,3,10,4,3,8,Comum,Normal
+297075,25-Sala 1,B 4,B,4,10,5,3,8,Comum,Normal
+297076,25-Sala 1,B 5,B,5,10,6,3,6,Comum,Normal
+297077,25-Sala 1,B 6,B,6,10,7,3,6,Comum,Normal
+297078,25-Sala 1,B 7,B,7,10,8,3,4,Comum,Normal
+297079,25-Sala 1,B 8,B,8,10,9,3,4,Comum,Normal
+297080,25-Sala 1,B 9,B,9,10,10,3,2,Comum,Normal
+297081,25-Sala 1,B 10,B,10,10,11,3,2,Comum,Normal
+297082,25-Sala 1,B 11,B,11,10,13,3,0,Comum,Normal
+297083,25-Sala 1,B 12,B,12,10,14,3,2,Comum,Normal
+297084,25-Sala 1,B 13,B,13,10,15,3,2,Comum,Normal
+297085,25-Sala 1,B 14,B,14,10,16,3,4,Comum,Normal
+297086,25-Sala 1,B 15,B,15,10,17,3,4,Comum,Normal
+297087,25-Sala 1,B 16,B,16,10,18,3,6,Comum,Normal
+297088,25-Sala 1,B 17,B,17,10,19,3,6,Comum,Normal
+297089,25-Sala 1,B 18,B,18,10,20,3,8,Comum,Normal
+297090,25-Sala 1,B 19,B,19,10,21,3,8,Comum,Normal
+297091,25-Sala 1,B 20,B,20,10,22,3,10,Comum,Normal
+297092,25-Sala 1,B 21,B,21,10,23,3,10,Comum,Normal
+297095,25-Sala 1,A 1,A,1,11,2,2,10,Comum,Normal
+297096,25-Sala 1,A 2,A,2,11,3,2,10,Comum,Normal
+297097,25-Sala 1,A 3,A,3,11,4,2,8,Comum,Normal
+297098,25-Sala 1,A 4,A,4,11,5,2,8,Comum,Normal
+297099,25-Sala 1,A 5,A,5,11,6,2,6,Comum,Normal
+297100,25-Sala 1,A 6,A,6,11,7,2,6,Comum,Normal
+297101,25-Sala 1,A 7,A,7,11,8,2,4,Comum,Normal
+297102,25-Sala 1,A 8,A,8,11,9,2,4,Comum,Normal
+297103,25-Sala 1,A 9,A,9,11,10,2,2,Comum,Normal
+297104,25-Sala 1,A 10,A,10,11,11,2,2,Comum,Normal
+297105,25-Sala 1,A 11,A,11,11,13,2,0,Comum,Normal
+297106,25-Sala 1,A 12,A,12,11,14,2,2,Comum,Normal
+297107,25-Sala 1,A 13,A,13,11,15,2,2,Comum,Normal
+297108,25-Sala 1,A 14,A,14,11,16,2,4,Comum,Normal
+297109,25-Sala 1,A 15,A,15,11,17,2,4,Comum,Normal
+297110,25-Sala 1,A 16,A,16,11,18,2,6,Comum,Normal
+297111,25-Sala 1,A 17,A,17,11,19,2,6,Comum,Normal
+297112,25-Sala 1,A 18,A,18,11,20,2,8,Comum,Normal
+297113,25-Sala 1,A 19,A,19,11,21,2,8,Comum,Normal
+297114,25-Sala 1,A 20,A,20,11,22,2,10,Comum,Normal
+297115,25-Sala 1,A 21,A,21,11,23,2,10,Comum,Normal
+297123,25-Sala 2,N 6,N,6,2,7,16,5,Casal,Namoradeira Simples
+297124,25-Sala 2,N 7,N,7,2,8,16,4,Casal,Namoradeira Simples
+297125,25-Sala 2,N 8,N,8,2,9,16,3,Casal,Namoradeira Simples
+297126,25-Sala 2,N 9,N,9,2,10,16,2,Casal,Namoradeira Simples
+297127,25-Sala 2,N 10,N,10,2,11,16,1,Casal,Namoradeira Simples
+297128,25-Sala 2,N 11,N,11,2,12,16,0,Casal,Namoradeira Simples
+297129,25-Sala 2,N 12,N,12,2,13,16,1,Casal,Namoradeira Simples
+297130,25-Sala 2,N 13,N,13,2,14,16,2,Casal,Namoradeira Simples
+297131,25-Sala 2,N 14,N,14,2,15,16,3,Casal,Namoradeira Simples
+297132,25-Sala 2,N 15,N,15,2,16,16,4,Casal,Namoradeira Simples
+297133,25-Sala 2,N 16,N,16,2,17,16,5,Casal,Namoradeira Simples
+297134,25-Sala 2,N 17,N,17,2,18,16,6,Casal,Namoradeira Simples
+297135,25-Sala 2,N 18,N,18,2,19,16,7,Casal,Namoradeira Simples
+297136,25-Sala 2,N 19,N,19,2,20,16,8,Casal,Namoradeira Simples
+297137,25-Sala 2,N 20,N,20,2,21,16,9,Casal,Namoradeira Simples
+297138,25-Sala 2,N 21,N,21,2,22,16,10,Casal,Namoradeira Simples
+297141,25-Sala 2,M 6,M,6,3,7,15,5,Casal,Namoradeira Simples
+297142,25-Sala 2,M 7,M,7,3,8,15,4,Casal,Namoradeira Simples
+297143,25-Sala 2,M 8,M,8,3,9,15,3,Casal,Namoradeira Simples
+297144,25-Sala 2,M 9,M,9,3,10,15,2,Casal,Namoradeira Simples
+297145,25-Sala 2,M 10,M,10,3,11,15,1,Casal,Namoradeira Simples
+297146,25-Sala 2,M 11,M,11,3,13,15,1,Casal,Namoradeira Simples
+297147,25-Sala 2,M 12,M,12,3,14,15,2,Casal,Namoradeira Simples
+297148,25-Sala 2,M 13,M,13,3,15,15,3,Casal,Namoradeira Simples
+297149,25-Sala 2,M 14,M,14,3,16,15,4,Casal,Namoradeira Simples
+297150,25-Sala 2,M 15,M,15,3,17,15,5,Casal,Namoradeira Simples
+297151,25-Sala 2,M 16,M,16,3,18,15,6,Casal,Namoradeira Simples
+297152,25-Sala 2,M 17,M,17,3,19,15,7,Casal,Namoradeira Simples
+297153,25-Sala 2,M 18,M,18,3,20,15,8,Casal,Namoradeira Simples
+297154,25-Sala 2,M 19,M,19,3,21,15,9,Casal,Namoradeira Simples
+297157,25-Sala 2,L 5,L,5,4,6,14,6,Comum,Normal
+297158,25-Sala 2,L 6,L,6,4,7,14,5,Comum,Normal
+297159,25-Sala 2,L 7,L,7,4,8,14,4,Comum,Normal
+297160,25-Sala 2,L 8,L,8,4,9,14,3,Comum,Normal
+297161,25-Sala 2,L 9,L,9,4,10,14,2,Comum,Normal
+297162,25-Sala 2,L 10,L,10,4,11,14,1,Comum,Normal
+297163,25-Sala 2,L 11,L,11,4,13,14,1,Comum,Normal
+297164,25-Sala 2,L 12,L,12,4,14,14,2,Comum,Normal
+297165,25-Sala 2,L 13,L,13,4,15,14,3,Comum,Normal
+297166,25-Sala 2,L 14,L,14,4,16,14,4,Comum,Normal
+297167,25-Sala 2,L 15,L,15,4,17,14,5,Comum,Normal
+297168,25-Sala 2,L 16,L,16,4,18,14,6,Comum,Normal
+297169,25-Sala 2,L 17,L,17,4,19,14,7,Comum,Normal
+297170,25-Sala 2,L 18,L,18,4,20,14,8,Comum,Normal
+297171,25-Sala 2,L 19,L,19,4,21,14,9,Comum,Normal
+297172,25-Sala 2,L 20,L,20,4,22,14,10,Comum,Normal
+297175,25-Sala 2,k 5,k,5,5,6,13,6,Comum,Normal
+297176,25-Sala 2,k 6,k,6,5,7,13,5,Comum,Normal
+297177,25-Sala 2,k 7,k,7,5,8,13,4,Comum,Normal
+297178,25-Sala 2,k 8,k,8,5,9,13,3,Comum,Normal
+297179,25-Sala 2,k 9,k,9,5,10,13,2,Comum,Normal
+297180,25-Sala 2,k 10,k,10,5,11,13,1,Comum,Normal
+297181,25-Sala 2,k 11,k,11,5,13,13,1,Comum,Normal
+297182,25-Sala 2,k 12,k,12,5,14,13,2,Comum,Normal
+297183,25-Sala 2,k 13,k,13,5,15,13,3,Comum,Normal
+297184,25-Sala 2,k 14,k,14,5,16,13,4,Comum,Normal
+297185,25-Sala 2,k 15,k,15,5,17,13,5,Comum,Normal
+297186,25-Sala 2,k 16,k,16,5,18,13,6,Comum,Normal
+297187,25-Sala 2,k 17,k,17,5,19,13,7,Comum,Normal
+297188,25-Sala 2,k 18,k,18,5,20,13,8,Comum,Normal
+297189,25-Sala 2,k 19,k,19,5,21,13,9,Comum,Normal
+297190,25-Sala 2,k 20,k,20,5,22,13,10,Comum,Normal
+297193,25-Sala 2,J 5,J,5,6,6,12,6,Comum,Normal
+297194,25-Sala 2,J 6,J,6,6,7,12,5,Comum,Normal
+297195,25-Sala 2,J 7,J,7,6,8,12,4,Comum,Normal
+297196,25-Sala 2,J 8,J,8,6,9,12,3,Comum,Normal
+297197,25-Sala 2,J 9,J,9,6,10,12,2,Comum,Normal
+297198,25-Sala 2,J 10,J,10,6,11,12,1,Comum,Normal
+297199,25-Sala 2,J 11,J,11,6,13,12,1,Comum,Normal
+297200,25-Sala 2,J 12,J,12,6,14,12,2,Comum,Normal
+297201,25-Sala 2,J 13,J,13,6,15,12,3,Comum,Normal
+297202,25-Sala 2,J 14,J,14,6,16,12,4,Comum,Normal
+297203,25-Sala 2,J 15,J,15,6,17,12,5,Comum,Normal
+297204,25-Sala 2,J 16,J,16,6,18,12,6,Comum,Normal
+297205,25-Sala 2,J 17,J,17,6,19,12,7,Comum,Normal
+297206,25-Sala 2,J 18,J,18,6,20,12,8,Comum,Normal
+297207,25-Sala 2,J 19,J,19,6,21,12,9,Comum,Normal
+297208,25-Sala 2,J 20,J,20,6,22,12,10,Comum,Normal
+297211,25-Sala 2,I 5,I,5,7,8,11,4,Par esquerdo,SuperSeat Esquerda
+297212,25-Sala 2,I 6,I,6,7,9,11,3,Par direito,SuperSeat Direita
+297213,25-Sala 2,I 7,I,7,7,10,11,2,Par esquerdo,SuperSeat Esquerda
+297214,25-Sala 2,I 8,I,8,7,11,11,1,Par direito,SuperSeat Direita
+297215,25-Sala 2,I 9,I,9,7,13,11,1,Par esquerdo,SuperSeat Esquerda
+297216,25-Sala 2,I 10,I,10,7,14,11,2,Par direito,SuperSeat Direita
+297217,25-Sala 2,I 11,I,11,7,15,11,3,Par esquerdo,SuperSeat Esquerda
+297218,25-Sala 2,I 12,I,12,7,16,11,4,Par direito,SuperSeat Direita
+297219,25-Sala 2,I 13,I,13,7,17,11,5,Par esquerdo,SuperSeat Esquerda
+297220,25-Sala 2,I 14,I,14,7,18,11,6,Par direito,SuperSeat Direita
+297221,25-Sala 2,I 15,I,15,7,19,11,7,SuperSeat,SuperSeat
+297224,25-Sala 2,H 5,H,5,8,8,10,4,Par esquerdo,SuperSeat Esquerda
+297225,25-Sala 2,H 6,H,6,8,9,10,3,Par direito,SuperSeat Direita
+297226,25-Sala 2,H 7,H,7,8,10,10,2,Par esquerdo,SuperSeat Esquerda
+297227,25-Sala 2,H 8,H,8,8,11,10,1,Par direito,SuperSeat Direita
+297228,25-Sala 2,H 9,H,9,8,13,10,1,Par esquerdo,SuperSeat Esquerda
+297229,25-Sala 2,H 10,H,10,8,14,10,2,Par direito,SuperSeat Direita
+297230,25-Sala 2,H 11,H,11,8,15,10,3,Par esquerdo,SuperSeat Esquerda
+297231,25-Sala 2,H 12,H,12,8,16,10,4,Par direito,SuperSeat Direita
+297232,25-Sala 2,H 13,H,13,8,17,10,5,Par esquerdo,SuperSeat Esquerda
+297233,25-Sala 2,H 14,H,14,8,18,10,6,Par direito,SuperSeat Direita
+297234,25-Sala 2,H 15,H,15,8,19,10,7,SuperSeat,SuperSeat
+297237,25-Sala 2,G 6,G,6,9,7,9,5,Obeso,Obeso
+297238,25-Sala 2,G 7,G,7,9,8,9,4,Acompanhante,Acompanhante
+297239,25-Sala 2,G 8,G,8,9,9,9,3,Comum,Normal
+297240,25-Sala 2,G 9,G,9,9,10,9,2,Comum,Normal
+297241,25-Sala 2,G 10,G,10,9,11,9,1,Comum,Normal
+297242,25-Sala 2,G 11,G,11,9,13,9,1,Comum,Normal
+297243,25-Sala 2,G 12,G,12,9,14,9,2,Comum,Normal
+297244,25-Sala 2,G 13,G,13,9,15,9,3,Comum,Normal
+297245,25-Sala 2,G 14,G,14,9,16,9,4,Comum,Normal
+297246,25-Sala 2,G 15,G,15,9,17,9,5,Comum,Normal
+297247,25-Sala 2,G 16,G,16,9,18,9,6,Comum,Normal
+297248,25-Sala 2,G 17,G,17,9,19,9,7,Comum,Normal
+297249,25-Sala 2,G 18,G,18,9,20,9,8,Acompanhante,Acompanhante
+297250,25-Sala 2,G 19,G,19,9,21,9,9,Obeso,Obeso
+297253,25-Sala 2,F 5,F,5,10,6,8,6,Comum,Normal
+297254,25-Sala 2,F 6,F,6,10,7,8,5,Comum,Normal
+297255,25-Sala 2,F 7,F,7,10,8,8,4,Comum,Normal
+297256,25-Sala 2,F 8,F,8,10,9,8,3,Acompanhante,Acompanhante
+297257,25-Sala 2,F 9,F,9,10,10,8,2,Cadeirante,Cadeirante
+297258,25-Sala 2,F 12,F,12,10,14,8,2,Cadeirante,Cadeirante
+297259,25-Sala 2,F 13,F,13,10,15,8,3,Acompanhante,Acompanhante
+297260,25-Sala 2,F 14,F,14,10,16,8,4,Comum,Normal
+297261,25-Sala 2,F 15,F,15,10,17,8,5,Comum,Normal
+297262,25-Sala 2,F 16,F,16,10,18,8,6,Comum,Normal
+297263,25-Sala 2,F 17,F,17,10,19,8,7,Comum,Normal
+297264,25-Sala 2,F 18,F,18,10,20,8,8,Comum,Normal
+297265,25-Sala 2,F 19,F,19,10,21,8,9,Comum,Normal
+297266,25-Sala 2,F 20,F,20,10,22,8,10,Comum,Normal
+297269,25-Sala 2,E 1,E,1,12,2,6,10,Comum,Normal
+297270,25-Sala 2,E 2,E,2,12,3,6,9,Comum,Normal
+297271,25-Sala 2,E 3,E,3,12,4,6,8,Comum,Normal
+297272,25-Sala 2,E 4,E,4,12,5,6,7,Comum,Normal
+297273,25-Sala 2,E 5,E,5,12,6,6,6,Comum,Normal
+297274,25-Sala 2,E 6,E,6,12,7,6,5,Comum,Normal
+297275,25-Sala 2,E 7,E,7,12,8,6,4,Comum,Normal
+297276,25-Sala 2,E 8,E,8,12,9,6,3,Comum,Normal
+297277,25-Sala 2,E 9,E,9,12,10,6,2,Comum,Normal
+297278,25-Sala 2,E 10,E,10,12,11,6,1,Comum,Normal
+297279,25-Sala 2,E 11,E,11,12,13,6,1,Comum,Normal
+297280,25-Sala 2,E 12,E,12,12,14,6,2,Comum,Normal
+297281,25-Sala 2,E 13,E,13,12,15,6,3,Comum,Normal
+297282,25-Sala 2,E 14,E,14,12,16,6,4,Comum,Normal
+297283,25-Sala 2,E 15,E,15,12,17,6,5,Comum,Normal
+297284,25-Sala 2,E 16,E,16,12,18,6,6,Comum,Normal
+297285,25-Sala 2,E 17,E,17,12,19,6,7,Comum,Normal
+297286,25-Sala 2,E 18,E,18,12,20,6,8,Comum,Normal
+297287,25-Sala 2,E 19,E,19,12,21,6,9,Comum,Normal
+297288,25-Sala 2,E 20,E,20,12,22,6,10,Comum,Normal
+297291,25-Sala 2,D 1,D,1,13,2,5,10,Comum,Normal
+297292,25-Sala 2,D 2,D,2,13,3,5,9,Comum,Normal
+297293,25-Sala 2,D 3,D,3,13,4,5,8,Comum,Normal
+297294,25-Sala 2,D 4,D,4,13,5,5,7,Comum,Normal
+297295,25-Sala 2,D 5,D,5,13,6,5,6,Comum,Normal
+297296,25-Sala 2,D 6,D,6,13,7,5,5,Comum,Normal
+297297,25-Sala 2,D 7,D,7,13,8,5,4,Comum,Normal
+297298,25-Sala 2,D 8,D,8,13,9,5,3,Comum,Normal
+297299,25-Sala 2,D 9,D,9,13,10,5,2,Comum,Normal
+297300,25-Sala 2,D 10,D,10,13,11,5,1,Comum,Normal
+297301,25-Sala 2,D 11,D,11,13,13,5,1,Comum,Normal
+297302,25-Sala 2,D 12,D,12,13,14,5,2,Comum,Normal
+297303,25-Sala 2,D 13,D,13,13,15,5,3,Comum,Normal
+297304,25-Sala 2,D 14,D,14,13,16,5,4,Comum,Normal
+297305,25-Sala 2,D 15,D,15,13,17,5,5,Comum,Normal
+297306,25-Sala 2,D 16,D,16,13,18,5,6,Comum,Normal
+297307,25-Sala 2,D 17,D,17,13,19,5,7,Comum,Normal
+297308,25-Sala 2,D 18,D,18,13,20,5,8,Comum,Normal
+297309,25-Sala 2,D 19,D,19,13,21,5,9,Comum,Normal
+297310,25-Sala 2,D 20,D,20,13,22,5,10,Comum,Normal
+297313,25-Sala 2,C 1,C,1,14,2,4,10,Comum,Normal
+297314,25-Sala 2,C 2,C,2,14,3,4,9,Comum,Normal
+297315,25-Sala 2,C 3,C,3,14,4,4,8,Comum,Normal
+297316,25-Sala 2,C 4,C,4,14,5,4,7,Comum,Normal
+297317,25-Sala 2,C 5,C,5,14,6,4,6,Comum,Normal
+297318,25-Sala 2,C 6,C,6,14,7,4,5,Comum,Normal
+297319,25-Sala 2,C 7,C,7,14,8,4,4,Comum,Normal
+297320,25-Sala 2,C 8,C,8,14,9,4,3,Comum,Normal
+297321,25-Sala 2,C 9,C,9,14,10,4,2,Comum,Normal
+297322,25-Sala 2,C 10,C,10,14,11,4,1,Comum,Normal
+297323,25-Sala 2,C 11,C,11,14,13,4,1,Comum,Normal
+297324,25-Sala 2,C 12,C,12,14,14,4,2,Comum,Normal
+297325,25-Sala 2,C 13,C,13,14,15,4,3,Comum,Normal
+297326,25-Sala 2,C 14,C,14,14,16,4,4,Comum,Normal
+297327,25-Sala 2,C 15,C,15,14,17,4,5,Comum,Normal
+297328,25-Sala 2,C 16,C,16,14,18,4,6,Comum,Normal
+297329,25-Sala 2,C 17,C,17,14,19,4,7,Comum,Normal
+297330,25-Sala 2,C 18,C,18,14,20,4,8,Comum,Normal
+297331,25-Sala 2,C 19,C,19,14,21,4,9,Comum,Normal
+297332,25-Sala 2,C 20,C,20,14,22,4,10,Comum,Normal
+297335,25-Sala 2,B 1,B,1,15,2,3,10,Comum,Normal
+297336,25-Sala 2,B 2,B,2,15,3,3,9,Comum,Normal
+297337,25-Sala 2,B 3,B,3,15,4,3,8,Comum,Normal
+297338,25-Sala 2,B 4,B,4,15,5,3,7,Comum,Normal
+297339,25-Sala 2,B 5,B,5,15,6,3,6,Comum,Normal
+297340,25-Sala 2,B 6,B,6,15,7,3,5,Comum,Normal
+297341,25-Sala 2,B 7,B,7,15,8,3,4,Comum,Normal
+297342,25-Sala 2,B 8,B,8,15,9,3,3,Comum,Normal
+297343,25-Sala 2,B 9,B,9,15,10,3,2,Comum,Normal
+297344,25-Sala 2,B 10,B,10,15,11,3,1,Comum,Normal
+297345,25-Sala 2,B 11,B,11,15,13,3,1,Comum,Normal
+297346,25-Sala 2,B 12,B,12,15,14,3,2,Comum,Normal
+297347,25-Sala 2,B 13,B,13,15,15,3,3,Comum,Normal
+297348,25-Sala 2,B 14,B,14,15,16,3,4,Comum,Normal
+297349,25-Sala 2,B 15,B,15,15,17,3,5,Comum,Normal
+297350,25-Sala 2,B 16,B,16,15,18,3,6,Comum,Normal
+297351,25-Sala 2,B 17,B,17,15,19,3,7,Comum,Normal
+297352,25-Sala 2,B 18,B,18,15,20,3,8,Comum,Normal
+297353,25-Sala 2,B 19,B,19,15,21,3,9,Comum,Normal
+297354,25-Sala 2,B 20,B,20,15,22,3,10,Comum,Normal
+297357,25-Sala 2,A 1,A,1,16,2,2,10,Comum,Normal
+297358,25-Sala 2,A 2,A,2,16,3,2,9,Comum,Normal
+297359,25-Sala 2,A 3,A,3,16,4,2,8,Comum,Normal
+297360,25-Sala 2,A 4,A,4,16,5,2,7,Comum,Normal
+297361,25-Sala 2,A 5,A,5,16,6,2,6,Comum,Normal
+297362,25-Sala 2,A 6,A,6,16,7,2,5,Comum,Normal
+297363,25-Sala 2,A 7,A,7,16,8,2,4,Comum,Normal
+297364,25-Sala 2,A 8,A,8,16,9,2,3,Comum,Normal
+297365,25-Sala 2,A 9,A,9,16,10,2,2,Comum,Normal
+297366,25-Sala 2,A 10,A,10,16,11,2,1,Comum,Normal
+297367,25-Sala 2,A 11,A,11,16,13,2,1,Comum,Normal
+297368,25-Sala 2,A 12,A,12,16,14,2,2,Comum,Normal
+297369,25-Sala 2,A 13,A,13,16,15,2,3,Comum,Normal
+297370,25-Sala 2,A 14,A,14,16,16,2,4,Comum,Normal
+297371,25-Sala 2,A 15,A,15,16,17,2,5,Comum,Normal
+297372,25-Sala 2,A 16,A,16,16,18,2,6,Comum,Normal
+297373,25-Sala 2,A 17,A,17,16,19,2,7,Comum,Normal
+297374,25-Sala 2,A 18,A,18,16,20,2,8,Comum,Normal
+297375,25-Sala 2,A 19,A,19,16,21,2,9,Comum,Normal
+297376,25-Sala 2,A 20,A,20,16,22,2,10,Comum,Normal
+297384,25-Sala 3,O 1,O,1,2,2,17,14,Casal,Namoradeira Simples
+297385,25-Sala 3,O 2,O,2,2,3,17,14,Casal,Namoradeira Simples
+297386,25-Sala 3,O 3,O,3,2,4,17,12,Casal,Namoradeira Simples
+297387,25-Sala 3,O 4,O,4,2,5,17,12,Casal,Namoradeira Simples
+297388,25-Sala 3,O 5,O,5,2,6,17,10,Casal,Namoradeira Simples
+297389,25-Sala 3,O 6,O,6,2,7,17,10,Casal,Namoradeira Simples
+297390,25-Sala 3,O 7,O,7,2,8,17,8,Casal,Namoradeira Simples
+297391,25-Sala 3,O 8,O,8,2,9,17,8,Casal,Namoradeira Simples
+297392,25-Sala 3,O 9,O,9,2,10,17,6,Casal,Namoradeira Simples
+297393,25-Sala 3,O 10,O,10,2,11,17,6,Casal,Namoradeira Simples
+297394,25-Sala 3,O 11,O,11,2,12,17,4,Casal,Namoradeira Simples
+297395,25-Sala 3,O 12,O,12,2,13,17,4,Casal,Namoradeira Simples
+297396,25-Sala 3,O 13,O,13,2,14,17,2,Casal,Namoradeira Simples
+297397,25-Sala 3,O 14,O,14,2,15,17,2,Casal,Namoradeira Simples
+297398,25-Sala 3,O 15,O,15,2,16,17,0,Casal,Namoradeira Simples
+297399,25-Sala 3,O 16,O,16,2,17,17,0,Casal,Namoradeira Simples
+297400,25-Sala 3,O 17,O,17,2,18,17,2,Casal,Namoradeira Simples
+297401,25-Sala 3,O 18,O,18,2,19,17,2,Casal,Namoradeira Simples
+297402,25-Sala 3,O 19,O,19,2,20,17,4,Casal,Namoradeira Simples
+297403,25-Sala 3,O 20,O,20,2,21,17,4,Casal,Namoradeira Simples
+297404,25-Sala 3,O 21,O,21,2,22,17,6,Casal,Namoradeira Simples
+297405,25-Sala 3,O 22,O,22,2,23,17,6,Casal,Namoradeira Simples
+297406,25-Sala 3,O 23,O,23,2,24,17,8,Casal,Namoradeira Simples
+297407,25-Sala 3,O 24,O,24,2,25,17,8,Casal,Namoradeira Simples
+297408,25-Sala 3,O 25,O,25,2,26,17,10,Casal,Namoradeira Simples
+297411,25-Sala 3,N 2,N,2,3,3,16,14,Casal,Namoradeira Simples
+297412,25-Sala 3,N 3,N,3,3,4,16,12,Casal,Namoradeira Simples
+297413,25-Sala 3,N 4,N,4,3,5,16,12,Casal,Namoradeira Simples
+297414,25-Sala 3,N 5,N,5,3,6,16,10,Casal,Namoradeira Simples
+297415,25-Sala 3,N 6,N,6,3,7,16,10,Casal,Namoradeira Simples
+297416,25-Sala 3,N 7,N,7,3,8,16,8,Casal,Namoradeira Simples
+297417,25-Sala 3,N 8,N,8,3,9,16,8,Casal,Namoradeira Simples
+297418,25-Sala 3,N 9,N,9,3,10,16,6,Casal,Namoradeira Simples
+297419,25-Sala 3,N 10,N,10,3,11,16,6,Casal,Namoradeira Simples
+297420,25-Sala 3,N 11,N,11,3,12,16,4,Casal,Namoradeira Simples
+297421,25-Sala 3,N 12,N,12,3,13,16,4,Casal,Namoradeira Simples
+297422,25-Sala 3,N 13,N,13,3,14,16,2,Casal,Namoradeira Simples
+297423,25-Sala 3,N 14,N,14,3,15,16,2,Casal,Namoradeira Simples
+297424,25-Sala 3,N 15,N,15,3,17,16,0,Casal,Namoradeira Simples
+297425,25-Sala 3,N 16,N,16,3,18,16,2,Casal,Namoradeira Simples
+297426,25-Sala 3,N 17,N,17,3,19,16,2,Casal,Namoradeira Simples
+297427,25-Sala 3,N 18,N,18,3,20,16,4,Casal,Namoradeira Simples
+297428,25-Sala 3,N 19,N,19,3,21,16,4,Casal,Namoradeira Simples
+297429,25-Sala 3,N 20,N,20,3,22,16,6,Casal,Namoradeira Simples
+297430,25-Sala 3,N 21,N,21,3,23,16,6,Casal,Namoradeira Simples
+297431,25-Sala 3,N 22,N,22,3,24,16,8,Casal,Namoradeira Simples
+297432,25-Sala 3,N 23,N,23,3,25,16,8,Casal,Namoradeira Simples
+297433,25-Sala 3,N 24,N,24,3,26,16,10,Casal,Namoradeira Simples
+297436,25-Sala 3,M 1,M,1,4,2,15,14,Comum,Normal
+297437,25-Sala 3,M 2,M,2,4,3,15,14,Comum,Normal
+297438,25-Sala 3,M 3,M,3,4,4,15,12,Comum,Normal
+297439,25-Sala 3,M 4,M,4,4,5,15,12,Comum,Normal
+297440,25-Sala 3,M 5,M,5,4,6,15,10,Comum,Normal
+297441,25-Sala 3,M 6,M,6,4,7,15,10,Comum,Normal
+297442,25-Sala 3,M 7,M,7,4,8,15,8,Comum,Normal
+297443,25-Sala 3,M 8,M,8,4,9,15,8,Comum,Normal
+297444,25-Sala 3,M 9,M,9,4,10,15,6,Comum,Normal
+297445,25-Sala 3,M 10,M,10,4,11,15,6,Comum,Normal
+297446,25-Sala 3,M 11,M,11,4,12,15,4,Comum,Normal
+297447,25-Sala 3,M 12,M,12,4,13,15,4,Comum,Normal
+297448,25-Sala 3,M 13,M,13,4,14,15,2,Comum,Normal
+297449,25-Sala 3,M 14,M,14,4,15,15,2,Comum,Normal
+297450,25-Sala 3,M 15,M,15,4,17,15,0,Comum,Normal
+297451,25-Sala 3,M 16,M,16,4,18,15,2,Comum,Normal
+297452,25-Sala 3,M 17,M,17,4,19,15,2,Comum,Normal
+297453,25-Sala 3,M 18,M,18,4,20,15,4,Comum,Normal
+297454,25-Sala 3,M 19,M,19,4,21,15,4,Comum,Normal
+297455,25-Sala 3,M 20,M,20,4,22,15,6,Comum,Normal
+297456,25-Sala 3,M 21,M,21,4,23,15,6,Comum,Normal
+297457,25-Sala 3,M 22,M,22,4,24,15,8,Comum,Normal
+297458,25-Sala 3,M 23,M,23,4,25,15,8,Comum,Normal
+297459,25-Sala 3,M 24,M,24,4,26,15,10,Comum,Normal
+297460,25-Sala 3,M 25,M,25,4,27,15,10,Comum,Normal
+297463,25-Sala 3,L 1,L,1,5,2,14,14,SuperSeat,SuperSeat
+297464,25-Sala 3,L 2,L,2,5,3,14,14,SuperSeat,SuperSeat
+297465,25-Sala 3,L 3,L,3,5,5,14,12,SuperSeat,SuperSeat
+297466,25-Sala 3,L 4,L,4,5,6,14,10,SuperSeat,SuperSeat
+297467,25-Sala 3,L 5,L,5,5,8,14,8,SuperSeat,SuperSeat
+297468,25-Sala 3,L 6,L,6,5,9,14,8,SuperSeat,SuperSeat
+297469,25-Sala 3,L 7,L,7,5,11,14,6,SuperSeat,SuperSeat
+297470,25-Sala 3,L 8,L,8,5,12,14,4,SuperSeat,SuperSeat
+297471,25-Sala 3,L 9,L,9,5,14,14,2,SuperSeat,SuperSeat
+297472,25-Sala 3,L 10,L,10,5,15,14,2,SuperSeat,SuperSeat
+297473,25-Sala 3,L 11,L,11,5,17,14,0,SuperSeat,SuperSeat
+297474,25-Sala 3,L 12,L,12,5,18,14,2,SuperSeat,SuperSeat
+297475,25-Sala 3,L 13,L,13,5,20,14,4,SuperSeat,SuperSeat
+297476,25-Sala 3,L 14,L,14,5,21,14,4,SuperSeat,SuperSeat
+297477,25-Sala 3,L 15,L,15,5,23,14,6,SuperSeat,SuperSeat
+297478,25-Sala 3,L 16,L,16,5,24,14,8,SuperSeat,SuperSeat
+297479,25-Sala 3,L 17,L,17,5,26,14,10,SuperSeat,SuperSeat
+297482,25-Sala 3,k 1,k,1,6,2,13,14,SuperSeat,SuperSeat
+297483,25-Sala 3,k 2,k,2,6,3,13,14,SuperSeat,SuperSeat
+297484,25-Sala 3,k 3,k,3,6,5,13,12,SuperSeat,SuperSeat
+297485,25-Sala 3,k 4,k,4,6,6,13,10,SuperSeat,SuperSeat
+297486,25-Sala 3,k 5,k,5,6,8,13,8,SuperSeat,SuperSeat
+297487,25-Sala 3,k 6,k,6,6,9,13,8,SuperSeat,SuperSeat
+297488,25-Sala 3,k 7,k,7,6,11,13,6,SuperSeat,SuperSeat
+297489,25-Sala 3,k 8,k,8,6,12,13,4,SuperSeat,SuperSeat
+297490,25-Sala 3,k 9,k,9,6,14,13,2,SuperSeat,SuperSeat
+297491,25-Sala 3,k 10,k,10,6,15,13,2,SuperSeat,SuperSeat
+297492,25-Sala 3,k 11,k,11,6,17,13,0,SuperSeat,SuperSeat
+297493,25-Sala 3,k 12,k,12,6,18,13,2,SuperSeat,SuperSeat
+297494,25-Sala 3,k 13,k,13,6,20,13,4,SuperSeat,SuperSeat
+297495,25-Sala 3,k 14,k,14,6,21,13,4,SuperSeat,SuperSeat
+297496,25-Sala 3,k 15,k,15,6,23,13,6,SuperSeat,SuperSeat
+297497,25-Sala 3,k 16,k,16,6,24,13,8,SuperSeat,SuperSeat
+297498,25-Sala 3,k 17,k,17,6,26,13,10,SuperSeat,SuperSeat
+297501,25-Sala 3,J 2,J,2,7,3,12,14,Obeso,Obeso
+297502,25-Sala 3,J 3,J,3,7,4,12,12,Acompanhante,Acompanhante
+297503,25-Sala 3,J 4,J,4,7,5,12,12,Comum,Normal
+297504,25-Sala 3,J 5,J,5,7,6,12,10,Comum,Normal
+297505,25-Sala 3,J 6,J,6,7,7,12,10,Comum,Normal
+297506,25-Sala 3,J 7,J,7,7,8,12,8,Comum,Normal
+297507,25-Sala 3,J 8,J,8,7,9,12,8,Comum,Normal
+297508,25-Sala 3,J 9,J,9,7,10,12,6,Comum,Normal
+297509,25-Sala 3,J 10,J,10,7,11,12,6,Comum,Normal
+297510,25-Sala 3,J 11,J,11,7,12,12,4,Comum,Normal
+297511,25-Sala 3,J 12,J,12,7,13,12,4,Comum,Normal
+297512,25-Sala 3,J 13,J,13,7,14,12,2,Comum,Normal
+297513,25-Sala 3,J 14,J,14,7,15,12,2,Comum,Normal
+297514,25-Sala 3,J 15,J,15,7,17,12,0,Comum,Normal
+297515,25-Sala 3,J 16,J,16,7,18,12,2,Comum,Normal
+297516,25-Sala 3,J 17,J,17,7,19,12,2,Comum,Normal
+297517,25-Sala 3,J 18,J,18,7,20,12,4,Comum,Normal
+297518,25-Sala 3,J 19,J,19,7,21,12,4,Comum,Normal
+297519,25-Sala 3,J 20,J,20,7,22,12,6,Comum,Normal
+297520,25-Sala 3,J 21,J,21,7,23,12,6,Comum,Normal
+297521,25-Sala 3,J 22,J,22,7,24,12,8,Comum,Normal
+297522,25-Sala 3,J 23,J,23,7,25,12,8,Acompanhante,Acompanhante de Cadeirante
+297523,25-Sala 3,J 24,J,24,7,26,12,10,Obeso,Obeso
+297526,25-Sala 3,I 1,I,1,8,2,11,14,Comum,Normal
+297527,25-Sala 3,I 2,I,2,8,3,11,14,Comum,Normal
+297528,25-Sala 3,I 3,I,3,8,4,11,12,Comum,Normal
+297529,25-Sala 3,I 4,I,4,8,5,11,12,Comum,Normal
+297530,25-Sala 3,I 5,I,5,8,6,11,10,Comum,Normal
+297531,25-Sala 3,I 6,I,6,8,7,11,10,Comum,Normal
+297532,25-Sala 3,I 7,I,7,8,8,11,8,Comum,Normal
+297533,25-Sala 3,I 8,I,8,8,9,11,8,Comum,Normal
+297534,25-Sala 3,I 9,I,9,8,10,11,6,Comum,Normal
+297535,25-Sala 3,I 10,I,10,8,11,11,6,Comum,Normal
+297536,25-Sala 3,I 11,I,11,8,12,11,4,Comum,Normal
+297537,25-Sala 3,I 12,I,12,8,13,11,4,Acompanhante,Acompanhante
+297538,25-Sala 3,I 13,I,13,8,14,11,2,Cadeirante,Cadeirante
+297539,25-Sala 3,I 16,I,16,8,18,11,2,Cadeirante,Cadeirante
+297540,25-Sala 3,I 17,I,17,8,19,11,2,Acompanhante,Acompanhante de Cadeirante
+297541,25-Sala 3,I 18,I,18,8,20,11,4,Comum,Normal
+297542,25-Sala 3,I 19,I,19,8,21,11,4,Comum,Normal
+297543,25-Sala 3,I 20,I,20,8,22,11,6,Comum,Normal
+297544,25-Sala 3,I 21,I,21,8,23,11,6,Comum,Normal
+297545,25-Sala 3,I 22,I,22,8,24,11,8,Comum,Normal
+297546,25-Sala 3,I 23,I,23,8,25,11,8,Comum,Normal
+297547,25-Sala 3,I 24,I,24,8,26,11,10,Comum,Normal
+297548,25-Sala 3,I 25,I,25,8,27,11,10,Comum,Normal
+297551,25-Sala 3,H 2,H,2,10,3,9,14,Obeso,Obeso
+297552,25-Sala 3,H 3,H,3,10,4,9,12,Acompanhante,Acompanhante
+297553,25-Sala 3,H 4,H,4,10,5,9,12,Comum,Normal
+297554,25-Sala 3,H 5,H,5,10,6,9,10,Comum,Normal
+297555,25-Sala 3,H 6,H,6,10,7,9,10,Comum,Normal
+297556,25-Sala 3,H 7,H,7,10,8,9,8,Comum,Normal
+297557,25-Sala 3,H 8,H,8,10,9,9,8,Comum,Normal
+297558,25-Sala 3,H 9,H,9,10,10,9,6,Comum,Normal
+297559,25-Sala 3,H 10,H,10,10,11,9,6,Comum,Normal
+297560,25-Sala 3,H 11,H,11,10,12,9,4,Comum,Normal
+297561,25-Sala 3,H 12,H,12,10,13,9,4,Comum,Normal
+297562,25-Sala 3,H 13,H,13,10,14,9,2,Comum,Normal
+297563,25-Sala 3,H 14,H,14,10,15,9,2,Comum,Normal
+297564,25-Sala 3,H 15,H,15,10,17,9,0,Comum,Normal
+297565,25-Sala 3,H 16,H,16,10,18,9,2,Comum,Normal
+297566,25-Sala 3,H 17,H,17,10,19,9,2,Comum,Normal
+297567,25-Sala 3,H 18,H,18,10,20,9,4,Comum,Normal
+297568,25-Sala 3,H 19,H,19,10,21,9,4,Comum,Normal
+297569,25-Sala 3,H 20,H,20,10,22,9,6,Comum,Normal
+297570,25-Sala 3,H 21,H,21,10,23,9,6,Comum,Normal
+297571,25-Sala 3,H 22,H,22,10,24,9,8,Comum,Normal
+297572,25-Sala 3,H 23,H,23,10,25,9,8,Comum,Normal
+297573,25-Sala 3,H 24,H,24,10,26,9,10,Comum,Normal
+297574,25-Sala 3,H 25,H,25,10,27,9,10,Comum,Normal
+297575,25-Sala 3,H 26,H,26,10,28,9,12,Comum,Normal
+297576,25-Sala 3,H 27,H,27,10,29,9,12,Acompanhante,Acompanhante de Cadeirante
+297577,25-Sala 3,H 28,H,28,10,30,9,14,Obeso,Obeso
+297580,25-Sala 3,G 1,G,1,11,2,8,14,Comum,Normal
+297581,25-Sala 3,G 2,G,2,11,3,8,14,Comum,Normal
+297582,25-Sala 3,G 3,G,3,11,4,8,12,Comum,Normal
+297583,25-Sala 3,G 4,G,4,11,5,8,12,Comum,Normal
+297584,25-Sala 3,G 5,G,5,11,6,8,10,Comum,Normal
+297585,25-Sala 3,G 6,G,6,11,7,8,10,Comum,Normal
+297586,25-Sala 3,G 7,G,7,11,8,8,8,Comum,Normal
+297587,25-Sala 3,G 8,G,8,11,9,8,8,Comum,Normal
+297588,25-Sala 3,G 9,G,9,11,10,8,6,Comum,Normal
+297589,25-Sala 3,G 10,G,10,11,11,8,6,Comum,Normal
+297590,25-Sala 3,G 11,G,11,11,12,8,4,Comum,Normal
+297591,25-Sala 3,G 12,G,12,11,13,8,4,Comum,Normal
+297592,25-Sala 3,G 13,G,13,11,14,8,2,Comum,Normal
+297593,25-Sala 3,G 14,G,14,11,15,8,2,Comum,Normal
+297594,25-Sala 3,G 15,G,15,11,17,8,0,Comum,Normal
+297595,25-Sala 3,G 16,G,16,11,18,8,2,Comum,Normal
+297596,25-Sala 3,G 17,G,17,11,19,8,2,Comum,Normal
+297597,25-Sala 3,G 18,G,18,11,20,8,4,Comum,Normal
+297598,25-Sala 3,G 19,G,19,11,21,8,4,Comum,Normal
+297599,25-Sala 3,G 20,G,20,11,22,8,6,Comum,Normal
+297600,25-Sala 3,G 21,G,21,11,23,8,6,Comum,Normal
+297601,25-Sala 3,G 22,G,22,11,24,8,8,Comum,Normal
+297602,25-Sala 3,G 23,G,23,11,25,8,8,Comum,Normal
+297603,25-Sala 3,G 24,G,24,11,26,8,10,Comum,Normal
+297604,25-Sala 3,G 25,G,25,11,27,8,10,Comum,Normal
+297605,25-Sala 3,G 26,G,26,11,28,8,12,Comum,Normal
+297606,25-Sala 3,G 27,G,27,11,29,8,12,Comum,Normal
+297607,25-Sala 3,G 28,G,28,11,30,8,14,Comum,Normal
+297608,25-Sala 3,G 29,G,29,11,31,8,14,Comum,Normal
+297611,25-Sala 3,F 1,F,1,12,2,7,14,Comum,Normal
+297612,25-Sala 3,F 2,F,2,12,3,7,14,Comum,Normal
+297613,25-Sala 3,F 3,F,3,12,4,7,12,Comum,Normal
+297614,25-Sala 3,F 4,F,4,12,5,7,12,Comum,Normal
+297615,25-Sala 3,F 5,F,5,12,6,7,10,Comum,Normal
+297616,25-Sala 3,F 6,F,6,12,7,7,10,Comum,Normal
+297617,25-Sala 3,F 7,F,7,12,8,7,8,Comum,Normal
+297618,25-Sala 3,F 8,F,8,12,9,7,8,Comum,Normal
+297619,25-Sala 3,F 9,F,9,12,10,7,6,Comum,Normal
+297620,25-Sala 3,F 10,F,10,12,11,7,6,Comum,Normal
+297621,25-Sala 3,F 11,F,11,12,12,7,4,Comum,Normal
+297622,25-Sala 3,F 12,F,12,12,13,7,4,Comum,Normal
+297623,25-Sala 3,F 13,F,13,12,14,7,2,Comum,Normal
+297624,25-Sala 3,F 14,F,14,12,15,7,2,Comum,Normal
+297625,25-Sala 3,F 15,F,15,12,17,7,0,Comum,Normal
+297626,25-Sala 3,F 16,F,16,12,18,7,2,Comum,Normal
+297627,25-Sala 3,F 17,F,17,12,19,7,2,Comum,Normal
+297628,25-Sala 3,F 18,F,18,12,20,7,4,Comum,Normal
+297629,25-Sala 3,F 19,F,19,12,21,7,4,Comum,Normal
+297630,25-Sala 3,F 20,F,20,12,22,7,6,Comum,Normal
+297631,25-Sala 3,F 21,F,21,12,23,7,6,Comum,Normal
+297632,25-Sala 3,F 22,F,22,12,24,7,8,Comum,Normal
+297633,25-Sala 3,F 23,F,23,12,25,7,8,Comum,Normal
+297634,25-Sala 3,F 24,F,24,12,26,7,10,Comum,Normal
+297635,25-Sala 3,F 25,F,25,12,27,7,10,Comum,Normal
+297636,25-Sala 3,F 26,F,26,12,28,7,12,Comum,Normal
+297637,25-Sala 3,F 27,F,27,12,29,7,12,Comum,Normal
+297638,25-Sala 3,F 28,F,28,12,30,7,14,Comum,Normal
+297639,25-Sala 3,F 29,F,29,12,31,7,14,Comum,Normal
+297642,25-Sala 3,E 1,E,1,13,2,6,14,Comum,Normal
+297643,25-Sala 3,E 2,E,2,13,3,6,14,Comum,Normal
+297644,25-Sala 3,E 3,E,3,13,4,6,12,Comum,Normal
+297645,25-Sala 3,E 4,E,4,13,5,6,12,Comum,Normal
+297646,25-Sala 3,E 5,E,5,13,6,6,10,Comum,Normal
+297647,25-Sala 3,E 6,E,6,13,7,6,10,Comum,Normal
+297648,25-Sala 3,E 7,E,7,13,8,6,8,Comum,Normal
+297649,25-Sala 3,E 8,E,8,13,9,6,8,Comum,Normal
+297650,25-Sala 3,E 9,E,9,13,10,6,6,Comum,Normal
+297651,25-Sala 3,E 10,E,10,13,11,6,6,Comum,Normal
+297652,25-Sala 3,E 11,E,11,13,12,6,4,Comum,Normal
+297653,25-Sala 3,E 12,E,12,13,13,6,4,Comum,Normal
+297654,25-Sala 3,E 13,E,13,13,14,6,2,Comum,Normal
+297655,25-Sala 3,E 14,E,14,13,15,6,2,Comum,Normal
+297656,25-Sala 3,E 15,E,15,13,17,6,0,Comum,Normal
+297657,25-Sala 3,E 16,E,16,13,18,6,2,Comum,Normal
+297658,25-Sala 3,E 17,E,17,13,19,6,2,Comum,Normal
+297659,25-Sala 3,E 18,E,18,13,20,6,4,Comum,Normal
+297660,25-Sala 3,E 19,E,19,13,21,6,4,Comum,Normal
+297661,25-Sala 3,E 20,E,20,13,22,6,6,Comum,Normal
+297662,25-Sala 3,E 21,E,21,13,23,6,6,Comum,Normal
+297663,25-Sala 3,E 22,E,22,13,24,6,8,Comum,Normal
+297664,25-Sala 3,E 23,E,23,13,25,6,8,Comum,Normal
+297665,25-Sala 3,E 24,E,24,13,26,6,10,Comum,Normal
+297666,25-Sala 3,E 25,E,25,13,27,6,10,Comum,Normal
+297667,25-Sala 3,E 26,E,26,13,28,6,12,Comum,Normal
+297668,25-Sala 3,E 27,E,27,13,29,6,12,Comum,Normal
+297669,25-Sala 3,E 28,E,28,13,30,6,14,Comum,Normal
+297670,25-Sala 3,E 29,E,29,13,31,6,14,Comum,Normal
+297673,25-Sala 3,D 1,D,1,14,2,5,14,Comum,Normal
+297674,25-Sala 3,D 2,D,2,14,3,5,14,Comum,Normal
+297675,25-Sala 3,D 3,D,3,14,4,5,12,Comum,Normal
+297676,25-Sala 3,D 4,D,4,14,5,5,12,Comum,Normal
+297677,25-Sala 3,D 5,D,5,14,6,5,10,Comum,Normal
+297678,25-Sala 3,D 6,D,6,14,7,5,10,Comum,Normal
+297679,25-Sala 3,D 7,D,7,14,8,5,8,Comum,Normal
+297680,25-Sala 3,D 8,D,8,14,9,5,8,Comum,Normal
+297681,25-Sala 3,D 9,D,9,14,10,5,6,Comum,Normal
+297682,25-Sala 3,D 10,D,10,14,11,5,6,Comum,Normal
+297683,25-Sala 3,D 11,D,11,14,12,5,4,Comum,Normal
+297684,25-Sala 3,D 12,D,12,14,13,5,4,Comum,Normal
+297685,25-Sala 3,D 13,D,13,14,14,5,2,Comum,Normal
+297686,25-Sala 3,D 14,D,14,14,15,5,2,Comum,Normal
+297687,25-Sala 3,D 15,D,15,14,17,5,0,Comum,Normal
+297688,25-Sala 3,D 16,D,16,14,18,5,2,Comum,Normal
+297689,25-Sala 3,D 17,D,17,14,19,5,2,Comum,Normal
+297690,25-Sala 3,D 18,D,18,14,20,5,4,Comum,Normal
+297691,25-Sala 3,D 19,D,19,14,21,5,4,Comum,Normal
+297692,25-Sala 3,D 20,D,20,14,22,5,6,Comum,Normal
+297693,25-Sala 3,D 21,D,21,14,23,5,6,Comum,Normal
+297694,25-Sala 3,D 22,D,22,14,24,5,8,Comum,Normal
+297695,25-Sala 3,D 23,D,23,14,25,5,8,Comum,Normal
+297696,25-Sala 3,D 24,D,24,14,26,5,10,Comum,Normal
+297697,25-Sala 3,D 25,D,25,14,27,5,10,Comum,Normal
+297698,25-Sala 3,D 26,D,26,14,28,5,12,Comum,Normal
+297699,25-Sala 3,D 27,D,27,14,29,5,12,Comum,Normal
+297700,25-Sala 3,D 28,D,28,14,30,5,14,Comum,Normal
+297701,25-Sala 3,D 29,D,29,14,31,5,14,Comum,Normal
+297704,25-Sala 3,C 1,C,1,15,2,4,14,Comum,Normal
+297705,25-Sala 3,C 2,C,2,15,3,4,14,Comum,Normal
+297706,25-Sala 3,C 3,C,3,15,4,4,12,Comum,Normal
+297707,25-Sala 3,C 4,C,4,15,5,4,12,Comum,Normal
+297708,25-Sala 3,C 5,C,5,15,6,4,10,Comum,Normal
+297709,25-Sala 3,C 6,C,6,15,7,4,10,Comum,Normal
+297710,25-Sala 3,C 7,C,7,15,8,4,8,Comum,Normal
+297711,25-Sala 3,C 8,C,8,15,9,4,8,Comum,Normal
+297712,25-Sala 3,C 9,C,9,15,10,4,6,Comum,Normal
+297713,25-Sala 3,C 10,C,10,15,11,4,6,Comum,Normal
+297714,25-Sala 3,C 11,C,11,15,12,4,4,Comum,Normal
+297715,25-Sala 3,C 12,C,12,15,13,4,4,Comum,Normal
+297716,25-Sala 3,C 13,C,13,15,14,4,2,Comum,Normal
+297717,25-Sala 3,C 14,C,14,15,15,4,2,Comum,Normal
+297718,25-Sala 3,C 15,C,15,15,17,4,0,Comum,Normal
+297719,25-Sala 3,C 16,C,16,15,18,4,2,Comum,Normal
+297720,25-Sala 3,C 17,C,17,15,19,4,2,Comum,Normal
+297721,25-Sala 3,C 18,C,18,15,20,4,4,Comum,Normal
+297722,25-Sala 3,C 19,C,19,15,21,4,4,Comum,Normal
+297723,25-Sala 3,C 20,C,20,15,22,4,6,Comum,Normal
+297724,25-Sala 3,C 21,C,21,15,23,4,6,Comum,Normal
+297725,25-Sala 3,C 22,C,22,15,24,4,8,Comum,Normal
+297726,25-Sala 3,C 23,C,23,15,25,4,8,Comum,Normal
+297727,25-Sala 3,C 24,C,24,15,26,4,10,Comum,Normal
+297728,25-Sala 3,C 25,C,25,15,27,4,10,Comum,Normal
+297729,25-Sala 3,C 26,C,26,15,28,4,12,Comum,Normal
+297730,25-Sala 3,C 27,C,27,15,29,4,12,Comum,Normal
+297731,25-Sala 3,C 28,C,28,15,30,4,14,Comum,Normal
+297732,25-Sala 3,C 29,C,29,15,31,4,14,Comum,Normal
+297735,25-Sala 3,B 4,B,4,16,5,3,12,Comum,Normal
+297736,25-Sala 3,B 5,B,5,16,6,3,10,Comum,Normal
+297737,25-Sala 3,B 6,B,6,16,7,3,10,Comum,Normal
+297738,25-Sala 3,B 7,B,7,16,8,3,8,Comum,Normal
+297739,25-Sala 3,B 8,B,8,16,9,3,8,Comum,Normal
+297740,25-Sala 3,B 9,B,9,16,10,3,6,Comum,Normal
+297741,25-Sala 3,B 10,B,10,16,11,3,6,Comum,Normal
+297742,25-Sala 3,B 11,B,11,16,12,3,4,Comum,Normal
+297743,25-Sala 3,B 12,B,12,16,13,3,4,Comum,Normal
+297744,25-Sala 3,B 13,B,13,16,14,3,2,Comum,Normal
+297745,25-Sala 3,B 14,B,14,16,15,3,2,Comum,Normal
+297746,25-Sala 3,B 15,B,15,16,17,3,0,Comum,Normal
+297747,25-Sala 3,B 16,B,16,16,18,3,2,Comum,Normal
+297748,25-Sala 3,B 17,B,17,16,19,3,2,Comum,Normal
+297749,25-Sala 3,B 18,B,18,16,20,3,4,Comum,Normal
+297750,25-Sala 3,B 19,B,19,16,21,3,4,Comum,Normal
+297751,25-Sala 3,B 20,B,20,16,22,3,6,Comum,Normal
+297752,25-Sala 3,B 21,B,21,16,23,3,6,Comum,Normal
+297753,25-Sala 3,B 22,B,22,16,24,3,8,Comum,Normal
+297754,25-Sala 3,B 23,B,23,16,25,3,8,Comum,Normal
+297755,25-Sala 3,B 24,B,24,16,26,3,10,Comum,Normal
+297756,25-Sala 3,B 25,B,25,16,27,3,10,Comum,Normal
+297757,25-Sala 3,B 26,B,26,16,28,3,12,Comum,Normal
+297760,25-Sala 3,A 7,A,7,17,8,2,8,Comum,Normal
+297761,25-Sala 3,A 8,A,8,17,9,2,8,Comum,Normal
+297762,25-Sala 3,A 9,A,9,17,10,2,6,Comum,Normal
+297763,25-Sala 3,A 10,A,10,17,11,2,6,Comum,Normal
+297764,25-Sala 3,A 11,A,11,17,12,2,4,Comum,Normal
+297765,25-Sala 3,A 12,A,12,17,13,2,4,Comum,Normal
+297766,25-Sala 3,A 13,A,13,17,14,2,2,Comum,Normal
+297767,25-Sala 3,A 14,A,14,17,15,2,2,Comum,Normal
+297768,25-Sala 3,A 15,A,15,17,17,2,0,Comum,Normal
+297769,25-Sala 3,A 16,A,16,17,18,2,2,Comum,Normal
+297770,25-Sala 3,A 17,A,17,17,19,2,2,Comum,Normal
+297771,25-Sala 3,A 18,A,18,17,20,2,4,Comum,Normal
+297772,25-Sala 3,A 19,A,19,17,21,2,4,Comum,Normal
+297773,25-Sala 3,A 20,A,20,17,22,2,6,Comum,Normal
+297774,25-Sala 3,A 21,A,21,17,23,2,6,Comum,Normal
+297775,25-Sala 3,A 22,A,22,17,24,2,8,Comum,Normal
+297776,25-Sala 3,A 23,A,23,17,25,2,8,Comum,Normal
+297784,25-Sala 4,O 1,O,1,2,2,16,14,Casal,Namoradeira Simples
+297785,25-Sala 4,O 2,O,2,2,3,16,14,Casal,Namoradeira Simples
+297786,25-Sala 4,O 3,O,3,2,4,16,12,Casal,Namoradeira Simples
+297787,25-Sala 4,O 4,O,4,2,5,16,12,Casal,Namoradeira Simples
+297788,25-Sala 4,O 5,O,5,2,6,16,10,Casal,Namoradeira Simples
+297789,25-Sala 4,O 6,O,6,2,7,16,10,Casal,Namoradeira Simples
+297790,25-Sala 4,O 7,O,7,2,8,16,8,Casal,Namoradeira Simples
+297791,25-Sala 4,O 8,O,8,2,9,16,8,Casal,Namoradeira Simples
+297792,25-Sala 4,O 9,O,9,2,10,16,6,Casal,Namoradeira Simples
+297793,25-Sala 4,O 10,O,10,2,11,16,6,Casal,Namoradeira Simples
+297794,25-Sala 4,O 11,O,11,2,12,16,4,Casal,Namoradeira Simples
+297795,25-Sala 4,O 12,O,12,2,13,16,4,Casal,Namoradeira Simples
+297796,25-Sala 4,O 13,O,13,2,14,16,2,Casal,Namoradeira Simples
+297797,25-Sala 4,O 14,O,14,2,15,16,2,Casal,Namoradeira Simples
+297798,25-Sala 4,O 15,O,15,2,16,16,0,Casal,Namoradeira Simples
+297799,25-Sala 4,O 16,O,16,2,17,16,0,Casal,Namoradeira Simples
+297800,25-Sala 4,O 17,O,17,2,18,16,2,Casal,Namoradeira Simples
+297801,25-Sala 4,O 18,O,18,2,19,16,2,Casal,Namoradeira Simples
+297802,25-Sala 4,O 19,O,19,2,20,16,4,Casal,Namoradeira Simples
+297803,25-Sala 4,O 20,O,20,2,21,16,4,Casal,Namoradeira Simples
+297804,25-Sala 4,O 21,O,21,2,22,16,6,Casal,Namoradeira Simples
+297805,25-Sala 4,O 22,O,22,2,23,16,6,Casal,Namoradeira Simples
+297806,25-Sala 4,O 23,O,23,2,24,16,8,Casal,Namoradeira Simples
+297807,25-Sala 4,O 24,O,24,2,25,16,8,Casal,Namoradeira Simples
+297808,25-Sala 4,O 25,O,25,2,26,16,10,Casal,Namoradeira Simples
+297811,25-Sala 4,N 2,N,2,3,3,15,14,Casal,Namoradeira Simples
+297812,25-Sala 4,N 3,N,3,3,4,15,12,Casal,Namoradeira Simples
+297813,25-Sala 4,N 4,N,4,3,5,15,12,Casal,Namoradeira Simples
+297814,25-Sala 4,N 5,N,5,3,6,15,10,Casal,Namoradeira Simples
+297815,25-Sala 4,N 6,N,6,3,7,15,10,Casal,Namoradeira Simples
+297816,25-Sala 4,N 7,N,7,3,8,15,8,Casal,Namoradeira Simples
+297817,25-Sala 4,N 8,N,8,3,9,15,8,Casal,Namoradeira Simples
+297818,25-Sala 4,N 9,N,9,3,10,15,6,Casal,Namoradeira Simples
+297819,25-Sala 4,N 10,N,10,3,11,15,6,Casal,Namoradeira Simples
+297820,25-Sala 4,N 11,N,11,3,12,15,4,Casal,Namoradeira Simples
+297821,25-Sala 4,N 12,N,12,3,13,15,4,Casal,Namoradeira Simples
+297822,25-Sala 4,N 13,N,13,3,14,15,2,Casal,Namoradeira Simples
+297823,25-Sala 4,N 14,N,14,3,15,15,2,Casal,Namoradeira Simples
+297824,25-Sala 4,N 15,N,15,3,17,15,0,Casal,Namoradeira Simples
+297825,25-Sala 4,N 16,N,16,3,18,15,2,Casal,Namoradeira Simples
+297826,25-Sala 4,N 17,N,17,3,19,15,2,Casal,Namoradeira Simples
+297827,25-Sala 4,N 18,N,18,3,20,15,4,Casal,Namoradeira Simples
+297828,25-Sala 4,N 19,N,19,3,21,15,4,Casal,Namoradeira Simples
+297829,25-Sala 4,N 20,N,20,3,22,15,6,Casal,Namoradeira Simples
+297830,25-Sala 4,N 21,N,21,3,23,15,6,Casal,Namoradeira Simples
+297831,25-Sala 4,N 22,N,22,3,24,15,8,Casal,Namoradeira Simples
+297832,25-Sala 4,N 23,N,23,3,25,15,8,Casal,Namoradeira Simples
+297833,25-Sala 4,N 24,N,24,3,26,15,10,Casal,Namoradeira Simples
+297836,25-Sala 4,M 1,M,1,4,2,14,14,Comum,Normal
+297837,25-Sala 4,M 2,M,2,4,3,14,14,Comum,Normal
+297838,25-Sala 4,M 3,M,3,4,4,14,12,Comum,Normal
+297839,25-Sala 4,M 4,M,4,4,5,14,12,Comum,Normal
+297840,25-Sala 4,M 5,M,5,4,6,14,10,Comum,Normal
+297841,25-Sala 4,M 6,M,6,4,7,14,10,Comum,Normal
+297842,25-Sala 4,M 7,M,7,4,8,14,8,Comum,Normal
+297843,25-Sala 4,M 8,M,8,4,9,14,8,Comum,Normal
+297844,25-Sala 4,M 9,M,9,4,10,14,6,Comum,Normal
+297845,25-Sala 4,M 10,M,10,4,11,14,6,Comum,Normal
+297846,25-Sala 4,M 11,M,11,4,12,14,4,Comum,Normal
+297847,25-Sala 4,M 12,M,12,4,13,14,4,Comum,Normal
+297848,25-Sala 4,M 13,M,13,4,14,14,2,Comum,Normal
+297849,25-Sala 4,M 14,M,14,4,15,14,2,Comum,Normal
+297850,25-Sala 4,M 15,M,15,4,17,14,0,Comum,Normal
+297851,25-Sala 4,M 16,M,16,4,18,14,2,Comum,Normal
+297852,25-Sala 4,M 17,M,17,4,19,14,2,Comum,Normal
+297853,25-Sala 4,M 18,M,18,4,20,14,4,Comum,Normal
+297854,25-Sala 4,M 19,M,19,4,21,14,4,Comum,Normal
+297855,25-Sala 4,M 20,M,20,4,22,14,6,Comum,Normal
+297856,25-Sala 4,M 21,M,21,4,23,14,6,Comum,Normal
+297857,25-Sala 4,M 22,M,22,4,24,14,8,Comum,Normal
+297858,25-Sala 4,M 23,M,23,4,25,14,8,Comum,Normal
+297859,25-Sala 4,M 24,M,24,4,26,14,10,Comum,Normal
+297860,25-Sala 4,M 25,M,25,4,27,14,10,Comum,Normal
+297863,25-Sala 4,L 1,L,1,5,2,13,14,Comum,Normal
+297864,25-Sala 4,L 2,L,2,5,3,13,14,Comum,Normal
+297865,25-Sala 4,L 3,L,3,5,4,13,12,Comum,Normal
+297866,25-Sala 4,L 4,L,4,5,5,13,12,Comum,Normal
+297867,25-Sala 4,L 5,L,5,5,6,13,10,Comum,Normal
+297868,25-Sala 4,L 6,L,6,5,7,13,10,Comum,Normal
+297869,25-Sala 4,L 7,L,7,5,8,13,8,Comum,Normal
+297870,25-Sala 4,L 8,L,8,5,9,13,8,Comum,Normal
+297871,25-Sala 4,L 9,L,9,5,10,13,6,Comum,Normal
+297872,25-Sala 4,L 10,L,10,5,11,13,6,Comum,Normal
+297873,25-Sala 4,L 11,L,11,5,12,13,4,Comum,Normal
+297874,25-Sala 4,L 12,L,12,5,13,13,4,Comum,Normal
+297875,25-Sala 4,L 13,L,13,5,14,13,2,Comum,Normal
+297876,25-Sala 4,L 14,L,14,5,15,13,2,Comum,Normal
+297877,25-Sala 4,L 15,L,15,5,17,13,0,Comum,Normal
+297878,25-Sala 4,L 16,L,16,5,18,13,2,Comum,Normal
+297879,25-Sala 4,L 17,L,17,5,19,13,2,Comum,Normal
+297880,25-Sala 4,L 18,L,18,5,20,13,4,Comum,Normal
+297881,25-Sala 4,L 19,L,19,5,21,13,4,Comum,Normal
+297882,25-Sala 4,L 20,L,20,5,22,13,6,Comum,Normal
+297883,25-Sala 4,L 21,L,21,5,23,13,6,Comum,Normal
+297884,25-Sala 4,L 22,L,22,5,24,13,8,Comum,Normal
+297885,25-Sala 4,L 23,L,23,5,25,13,8,Comum,Normal
+297886,25-Sala 4,L 24,L,24,5,26,13,10,Comum,Normal
+297887,25-Sala 4,L 25,L,25,5,27,13,10,Comum,Normal
+297890,25-Sala 4,k 1,k,1,6,2,12,14,Comum,Normal
+297891,25-Sala 4,k 2,k,2,6,3,12,14,Comum,Normal
+297892,25-Sala 4,k 3,k,3,6,4,12,12,Comum,Normal
+297893,25-Sala 4,k 4,k,4,6,5,12,12,Comum,Normal
+297894,25-Sala 4,k 5,k,5,6,6,12,10,Comum,Normal
+297895,25-Sala 4,k 6,k,6,6,7,12,10,Comum,Normal
+297896,25-Sala 4,k 7,k,7,6,8,12,8,Comum,Normal
+297897,25-Sala 4,k 8,k,8,6,9,12,8,Comum,Normal
+297898,25-Sala 4,k 9,k,9,6,10,12,6,Comum,Normal
+297899,25-Sala 4,k 10,k,10,6,11,12,6,Comum,Normal
+297900,25-Sala 4,k 11,k,11,6,12,12,4,Comum,Normal
+297901,25-Sala 4,k 12,k,12,6,13,12,4,Comum,Normal
+297902,25-Sala 4,k 13,k,13,6,14,12,2,Comum,Normal
+297903,25-Sala 4,k 14,k,14,6,15,12,2,Comum,Normal
+297904,25-Sala 4,k 15,k,15,6,17,12,0,Comum,Normal
+297905,25-Sala 4,k 16,k,16,6,18,12,2,Comum,Normal
+297906,25-Sala 4,k 17,k,17,6,19,12,2,Comum,Normal
+297907,25-Sala 4,k 18,k,18,6,20,12,4,Comum,Normal
+297908,25-Sala 4,k 19,k,19,6,21,12,4,Comum,Normal
+297909,25-Sala 4,k 20,k,20,6,22,12,6,Comum,Normal
+297910,25-Sala 4,k 21,k,21,6,23,12,6,Comum,Normal
+297911,25-Sala 4,k 22,k,22,6,24,12,8,Comum,Normal
+297912,25-Sala 4,k 23,k,23,6,25,12,8,Comum,Normal
+297913,25-Sala 4,k 24,k,24,6,26,12,10,Comum,Normal
+297914,25-Sala 4,k 25,k,25,6,27,12,10,Comum,Normal
+297917,25-Sala 4,J 2,J,2,7,3,11,14,Obeso,Obeso
+297918,25-Sala 4,J 3,J,3,7,4,11,12,Acompanhante,Acompanhante de Cadeirante
+297919,25-Sala 4,J 4,J,4,7,5,11,12,Comum,Normal
+297920,25-Sala 4,J 5,J,5,7,6,11,10,Comum,Normal
+297921,25-Sala 4,J 6,J,6,7,7,11,10,Comum,Normal
+297922,25-Sala 4,J 7,J,7,7,8,11,8,Comum,Normal
+297923,25-Sala 4,J 8,J,8,7,9,11,8,Comum,Normal
+297924,25-Sala 4,J 9,J,9,7,10,11,6,Comum,Normal
+297925,25-Sala 4,J 10,J,10,7,11,11,6,Comum,Normal
+297926,25-Sala 4,J 11,J,11,7,12,11,4,Comum,Normal
+297927,25-Sala 4,J 12,J,12,7,13,11,4,Comum,Normal
+297928,25-Sala 4,J 13,J,13,7,14,11,2,Comum,Normal
+297929,25-Sala 4,J 14,J,14,7,15,11,2,Comum,Normal
+297930,25-Sala 4,J 15,J,15,7,17,11,0,Comum,Normal
+297931,25-Sala 4,J 16,J,16,7,18,11,2,Comum,Normal
+297932,25-Sala 4,J 17,J,17,7,19,11,2,Comum,Normal
+297933,25-Sala 4,J 18,J,18,7,20,11,4,Comum,Normal
+297934,25-Sala 4,J 19,J,19,7,21,11,4,Comum,Normal
+297935,25-Sala 4,J 20,J,20,7,22,11,6,Comum,Normal
+297936,25-Sala 4,J 21,J,21,7,23,11,6,Comum,Normal
+297937,25-Sala 4,J 22,J,22,7,24,11,8,Comum,Normal
+297938,25-Sala 4,J 23,J,23,7,25,11,8,Acompanhante,Acompanhante de Cadeirante
+297939,25-Sala 4,J 24,J,24,7,26,11,10,Obeso,Obeso
+297942,25-Sala 4,I 2,I,2,8,3,10,14,Comum,Normal
+297943,25-Sala 4,I 3,I,3,8,4,10,12,Acompanhante,Acompanhante de Cadeirante
+297944,25-Sala 4,I 4,I,4,8,5,10,12,Cadeirante,Cadeirante
+297945,25-Sala 4,I 6,I,6,8,7,10,10,Comum,Normal
+297946,25-Sala 4,I 7,I,7,8,8,10,8,Acompanhante,Acompanhante de Cadeirante
+297947,25-Sala 4,I 8,I,8,8,9,10,8,Cadeirante,Cadeirante
+297948,25-Sala 4,I 10,I,10,8,11,10,6,Cadeirante,Cadeirante
+297949,25-Sala 4,I 11,I,11,8,12,10,4,Acompanhante,Acompanhante de Cadeirante
+297950,25-Sala 4,I 12,I,12,8,13,10,4,Acompanhante,Acompanhante de Cadeirante
+297951,25-Sala 4,I 13,I,13,8,14,10,2,Cadeirante,Cadeirante
+297952,25-Sala 4,I 16,I,16,8,18,10,2,Cadeirante,Cadeirante
+297953,25-Sala 4,I 17,I,17,8,19,10,2,Acompanhante,Acompanhante de Cadeirante
+297954,25-Sala 4,I 18,I,18,8,20,10,4,Acompanhante,Acompanhante de Cadeirante
+297955,25-Sala 4,I 19,I,19,8,21,10,4,Cadeirante,Cadeirante
+297956,25-Sala 4,I 21,I,21,8,23,10,6,Cadeirante,Cadeirante
+297957,25-Sala 4,I 22,I,22,8,24,10,8,Acompanhante,Acompanhante de Cadeirante
+297958,25-Sala 4,I 23,I,23,8,25,10,8,Comum,Normal
+297959,25-Sala 4,I 24,I,24,8,26,10,10,Comum,Normal
+297962,25-Sala 4,H 2,H,2,10,3,8,14,Obeso,Obeso
+297963,25-Sala 4,H 3,H,3,10,4,8,12,Acompanhante,Acompanhante de Cadeirante
+297964,25-Sala 4,H 4,H,4,10,5,8,12,Comum,Normal
+297965,25-Sala 4,H 5,H,5,10,6,8,10,Comum,Normal
+297966,25-Sala 4,H 6,H,6,10,7,8,10,Comum,Normal
+297967,25-Sala 4,H 7,H,7,10,8,8,8,Comum,Normal
+297968,25-Sala 4,H 8,H,8,10,9,8,8,Comum,Normal
+297969,25-Sala 4,H 9,H,9,10,10,8,6,Comum,Normal
+297970,25-Sala 4,H 10,H,10,10,11,8,6,Comum,Normal
+297971,25-Sala 4,H 11,H,11,10,12,8,4,Comum,Normal
+297972,25-Sala 4,H 12,H,12,10,13,8,4,Comum,Normal
+297973,25-Sala 4,H 13,H,13,10,14,8,2,Comum,Normal
+297974,25-Sala 4,H 14,H,14,10,15,8,2,Comum,Normal
+297975,25-Sala 4,H 15,H,15,10,17,8,0,Comum,Normal
+297976,25-Sala 4,H 16,H,16,10,18,8,2,Comum,Normal
+297977,25-Sala 4,H 17,H,17,10,19,8,2,Comum,Normal
+297978,25-Sala 4,H 18,H,18,10,20,8,4,Comum,Normal
+297979,25-Sala 4,H 19,H,19,10,21,8,4,Comum,Normal
+297980,25-Sala 4,H 20,H,20,10,22,8,6,Comum,Normal
+297981,25-Sala 4,H 21,H,21,10,23,8,6,Comum,Normal
+297982,25-Sala 4,H 22,H,22,10,24,8,8,Comum,Normal
+297983,25-Sala 4,H 23,H,23,10,25,8,8,Comum,Normal
+297984,25-Sala 4,H 24,H,24,10,26,8,10,Comum,Normal
+297985,25-Sala 4,H 25,H,25,10,27,8,10,Comum,Normal
+297986,25-Sala 4,H 26,H,26,10,28,8,12,Comum,Normal
+297987,25-Sala 4,H 27,H,27,10,29,8,12,Acompanhante,Acompanhante de Cadeirante
+297988,25-Sala 4,H 28,H,28,10,30,8,14,Obeso,Obeso
+297991,25-Sala 4,G 1,G,1,11,2,7,14,Comum,Normal
+297992,25-Sala 4,G 2,G,2,11,3,7,14,Comum,Normal
+297993,25-Sala 4,G 3,G,3,11,4,7,12,Comum,Normal
+297994,25-Sala 4,G 4,G,4,11,5,7,12,Comum,Normal
+297995,25-Sala 4,G 5,G,5,11,6,7,10,Comum,Normal
+297996,25-Sala 4,G 6,G,6,11,7,7,10,Comum,Normal
+297997,25-Sala 4,G 7,G,7,11,8,7,8,Comum,Normal
+297998,25-Sala 4,G 8,G,8,11,9,7,8,Comum,Normal
+297999,25-Sala 4,G 9,G,9,11,10,7,6,Comum,Normal
+298000,25-Sala 4,G 10,G,10,11,11,7,6,Comum,Normal
+298001,25-Sala 4,G 11,G,11,11,12,7,4,Comum,Normal
+298002,25-Sala 4,G 12,G,12,11,13,7,4,Comum,Normal
+298003,25-Sala 4,G 13,G,13,11,14,7,2,Comum,Normal
+298004,25-Sala 4,G 14,G,14,11,15,7,2,Comum,Normal
+298005,25-Sala 4,G 15,G,15,11,17,7,0,Comum,Normal
+298006,25-Sala 4,G 16,G,16,11,18,7,2,Comum,Normal
+298007,25-Sala 4,G 17,G,17,11,19,7,2,Comum,Normal
+298008,25-Sala 4,G 18,G,18,11,20,7,4,Comum,Normal
+298009,25-Sala 4,G 19,G,19,11,21,7,4,Comum,Normal
+298010,25-Sala 4,G 20,G,20,11,22,7,6,Comum,Normal
+298011,25-Sala 4,G 21,G,21,11,23,7,6,Comum,Normal
+298012,25-Sala 4,G 22,G,22,11,24,7,8,Comum,Normal
+298013,25-Sala 4,G 23,G,23,11,25,7,8,Comum,Normal
+298014,25-Sala 4,G 24,G,24,11,26,7,10,Comum,Normal
+298015,25-Sala 4,G 25,G,25,11,27,7,10,Comum,Normal
+298016,25-Sala 4,G 26,G,26,11,28,7,12,Comum,Normal
+298017,25-Sala 4,G 27,G,27,11,29,7,12,Comum,Normal
+298018,25-Sala 4,G 28,G,28,11,30,7,14,Comum,Normal
+298019,25-Sala 4,G 29,G,29,11,31,7,14,Comum,Normal
+298022,25-Sala 4,F 1,F,1,12,2,6,14,Comum,Normal
+298023,25-Sala 4,F 2,F,2,12,3,6,14,Comum,Normal
+298024,25-Sala 4,F 3,F,3,12,4,6,12,Comum,Normal
+298025,25-Sala 4,F 4,F,4,12,5,6,12,Comum,Normal
+298026,25-Sala 4,F 5,F,5,12,6,6,10,Comum,Normal
+298027,25-Sala 4,F 6,F,6,12,7,6,10,Comum,Normal
+298028,25-Sala 4,F 7,F,7,12,8,6,8,Comum,Normal
+298029,25-Sala 4,F 8,F,8,12,9,6,8,Comum,Normal
+298030,25-Sala 4,F 9,F,9,12,10,6,6,Comum,Normal
+298031,25-Sala 4,F 10,F,10,12,11,6,6,Comum,Normal
+298032,25-Sala 4,F 11,F,11,12,12,6,4,Comum,Normal
+298033,25-Sala 4,F 12,F,12,12,13,6,4,Comum,Normal
+298034,25-Sala 4,F 13,F,13,12,14,6,2,Comum,Normal
+298035,25-Sala 4,F 14,F,14,12,15,6,2,Comum,Normal
+298036,25-Sala 4,F 15,F,15,12,17,6,0,Comum,Normal
+298037,25-Sala 4,F 16,F,16,12,18,6,2,Comum,Normal
+298038,25-Sala 4,F 17,F,17,12,19,6,2,Comum,Normal
+298039,25-Sala 4,F 18,F,18,12,20,6,4,Comum,Normal
+298040,25-Sala 4,F 19,F,19,12,21,6,4,Comum,Normal
+298041,25-Sala 4,F 20,F,20,12,22,6,6,Comum,Normal
+298042,25-Sala 4,F 21,F,21,12,23,6,6,Comum,Normal
+298043,25-Sala 4,F 22,F,22,12,24,6,8,Comum,Normal
+298044,25-Sala 4,F 23,F,23,12,25,6,8,Comum,Normal
+298045,25-Sala 4,F 24,F,24,12,26,6,10,Comum,Normal
+298046,25-Sala 4,F 25,F,25,12,27,6,10,Comum,Normal
+298047,25-Sala 4,F 26,F,26,12,28,6,12,Comum,Normal
+298048,25-Sala 4,F 27,F,27,12,29,6,12,Comum,Normal
+298049,25-Sala 4,F 28,F,28,12,30,6,14,Comum,Normal
+298050,25-Sala 4,F 29,F,29,12,31,6,14,Comum,Normal
+298053,25-Sala 4,E 1,E,1,13,2,5,14,Comum,Normal
+298054,25-Sala 4,E 2,E,2,13,3,5,14,Comum,Normal
+298055,25-Sala 4,E 3,E,3,13,4,5,12,Comum,Normal
+298056,25-Sala 4,E 4,E,4,13,5,5,12,Comum,Normal
+298057,25-Sala 4,E 5,E,5,13,6,5,10,Comum,Normal
+298058,25-Sala 4,E 6,E,6,13,7,5,10,Comum,Normal
+298059,25-Sala 4,E 7,E,7,13,8,5,8,Comum,Normal
+298060,25-Sala 4,E 8,E,8,13,9,5,8,Comum,Normal
+298061,25-Sala 4,E 9,E,9,13,10,5,6,Comum,Normal
+298062,25-Sala 4,E 10,E,10,13,11,5,6,Comum,Normal
+298063,25-Sala 4,E 11,E,11,13,12,5,4,Comum,Normal
+298064,25-Sala 4,E 12,E,12,13,13,5,4,Comum,Normal
+298065,25-Sala 4,E 13,E,13,13,14,5,2,Comum,Normal
+298066,25-Sala 4,E 14,E,14,13,15,5,2,Comum,Normal
+298067,25-Sala 4,E 15,E,15,13,17,5,0,Comum,Normal
+298068,25-Sala 4,E 16,E,16,13,18,5,2,Comum,Normal
+298069,25-Sala 4,E 17,E,17,13,19,5,2,Comum,Normal
+298070,25-Sala 4,E 18,E,18,13,20,5,4,Comum,Normal
+298071,25-Sala 4,E 19,E,19,13,21,5,4,Comum,Normal
+298072,25-Sala 4,E 20,E,20,13,22,5,6,Comum,Normal
+298073,25-Sala 4,E 21,E,21,13,23,5,6,Comum,Normal
+298074,25-Sala 4,E 22,E,22,13,24,5,8,Comum,Normal
+298075,25-Sala 4,E 23,E,23,13,25,5,8,Comum,Normal
+298076,25-Sala 4,E 24,E,24,13,26,5,10,Comum,Normal
+298077,25-Sala 4,E 25,E,25,13,27,5,10,Comum,Normal
+298078,25-Sala 4,E 26,E,26,13,28,5,12,Comum,Normal
+298079,25-Sala 4,E 27,E,27,13,29,5,12,Comum,Normal
+298080,25-Sala 4,E 28,E,28,13,30,5,14,Comum,Normal
+298081,25-Sala 4,E 29,E,29,13,31,5,14,Comum,Normal
+298084,25-Sala 4,D 2,D,2,14,3,4,14,Comum,Normal
+298085,25-Sala 4,D 3,D,3,14,4,4,12,Comum,Normal
+298086,25-Sala 4,D 4,D,4,14,5,4,12,Comum,Normal
+298087,25-Sala 4,D 5,D,5,14,6,4,10,Comum,Normal
+298088,25-Sala 4,D 6,D,6,14,7,4,10,Comum,Normal
+298089,25-Sala 4,D 7,D,7,14,8,4,8,Comum,Normal
+298090,25-Sala 4,D 8,D,8,14,9,4,8,Comum,Normal
+298091,25-Sala 4,D 9,D,9,14,10,4,6,Comum,Normal
+298092,25-Sala 4,D 10,D,10,14,11,4,6,Comum,Normal
+298093,25-Sala 4,D 11,D,11,14,12,4,4,Comum,Normal
+298094,25-Sala 4,D 12,D,12,14,13,4,4,Comum,Normal
+298095,25-Sala 4,D 13,D,13,14,14,4,2,Comum,Normal
+298096,25-Sala 4,D 14,D,14,14,15,4,2,Comum,Normal
+298097,25-Sala 4,D 15,D,15,14,17,4,0,Comum,Normal
+298098,25-Sala 4,D 16,D,16,14,18,4,2,Comum,Normal
+298099,25-Sala 4,D 17,D,17,14,19,4,2,Comum,Normal
+298100,25-Sala 4,D 18,D,18,14,20,4,4,Comum,Normal
+298101,25-Sala 4,D 19,D,19,14,21,4,4,Comum,Normal
+298102,25-Sala 4,D 20,D,20,14,22,4,6,Comum,Normal
+298103,25-Sala 4,D 21,D,21,14,23,4,6,Comum,Normal
+298104,25-Sala 4,D 22,D,22,14,24,4,8,Comum,Normal
+298105,25-Sala 4,D 23,D,23,14,25,4,8,Comum,Normal
+298106,25-Sala 4,D 24,D,24,14,26,4,10,Comum,Normal
+298107,25-Sala 4,D 25,D,25,14,27,4,10,Comum,Normal
+298108,25-Sala 4,D 26,D,26,14,28,4,12,Comum,Normal
+298109,25-Sala 4,D 27,D,27,14,29,4,12,Comum,Normal
+298110,25-Sala 4,D 28,D,28,14,30,4,14,Comum,Normal
+298113,25-Sala 4,C 4,C,4,15,5,3,12,Comum,Normal
+298114,25-Sala 4,C 5,C,5,15,6,3,10,Comum,Normal
+298115,25-Sala 4,C 6,C,6,15,7,3,10,Comum,Normal
+298116,25-Sala 4,C 7,C,7,15,8,3,8,Comum,Normal
+298117,25-Sala 4,C 8,C,8,15,9,3,8,Comum,Normal
+298118,25-Sala 4,C 9,C,9,15,10,3,6,Comum,Normal
+298119,25-Sala 4,C 10,C,10,15,11,3,6,Comum,Normal
+298120,25-Sala 4,C 11,C,11,15,12,3,4,Comum,Normal
+298121,25-Sala 4,C 12,C,12,15,13,3,4,Comum,Normal
+298122,25-Sala 4,C 13,C,13,15,14,3,2,Comum,Normal
+298123,25-Sala 4,C 14,C,14,15,15,3,2,Comum,Normal
+298124,25-Sala 4,C 15,C,15,15,17,3,0,Comum,Normal
+298125,25-Sala 4,C 16,C,16,15,18,3,2,Comum,Normal
+298126,25-Sala 4,C 17,C,17,15,19,3,2,Comum,Normal
+298127,25-Sala 4,C 18,C,18,15,20,3,4,Comum,Normal
+298128,25-Sala 4,C 19,C,19,15,21,3,4,Comum,Normal
+298129,25-Sala 4,C 20,C,20,15,22,3,6,Comum,Normal
+298130,25-Sala 4,C 21,C,21,15,23,3,6,Comum,Normal
+298131,25-Sala 4,C 22,C,22,15,24,3,8,Comum,Normal
+298132,25-Sala 4,C 23,C,23,15,25,3,8,Comum,Normal
+298133,25-Sala 4,C 24,C,24,15,26,3,10,Comum,Normal
+298134,25-Sala 4,C 25,C,25,15,27,3,10,Comum,Normal
+298135,25-Sala 4,C 26,C,26,15,28,3,12,Comum,Normal
+298138,25-Sala 4,B 5,B,5,16,6,2,10,Comum,Normal
+298139,25-Sala 4,B 6,B,6,16,7,2,10,Comum,Normal
+298140,25-Sala 4,B 7,B,7,16,8,2,8,Comum,Normal
+298141,25-Sala 4,B 8,B,8,16,9,2,8,Comum,Normal
+298142,25-Sala 4,B 9,B,9,16,10,2,6,Comum,Normal
+298143,25-Sala 4,B 10,B,10,16,11,2,6,Comum,Normal
+298144,25-Sala 4,B 11,B,11,16,12,2,4,Comum,Normal
+298145,25-Sala 4,B 12,B,12,16,13,2,4,Comum,Normal
+298146,25-Sala 4,B 13,B,13,16,14,2,2,Comum,Normal
+298147,25-Sala 4,B 14,B,14,16,15,2,2,Comum,Normal
+298148,25-Sala 4,B 15,B,15,16,17,2,0,Comum,Normal
+298149,25-Sala 4,B 16,B,16,16,18,2,2,Comum,Normal
+298150,25-Sala 4,B 17,B,17,16,19,2,2,Comum,Normal
+298151,25-Sala 4,B 18,B,18,16,20,2,4,Comum,Normal
+298152,25-Sala 4,B 19,B,19,16,21,2,4,Comum,Normal
+298153,25-Sala 4,B 20,B,20,16,22,2,6,Comum,Normal
+298154,25-Sala 4,B 21,B,21,16,23,2,6,Comum,Normal
+298155,25-Sala 4,B 22,B,22,16,24,2,8,Comum,Normal
+298156,25-Sala 4,B 23,B,23,16,25,2,8,Comum,Normal
+298157,25-Sala 4,B 24,B,24,16,26,2,10,Comum,Normal
+298165,25-Sala 5,O 1,O,1,2,2,17,12,Comum,Normal
+298166,25-Sala 5,O 2,O,2,2,3,17,10,Comum,Normal
+298167,25-Sala 5,O 3,O,3,2,4,17,10,Comum,Normal
+298168,25-Sala 5,O 4,O,4,2,5,17,8,Comum,Normal
+298169,25-Sala 5,O 5,O,5,2,6,17,8,Comum,Normal
+298170,25-Sala 5,O 6,O,6,2,7,17,6,Comum,Normal
+298171,25-Sala 5,O 7,O,7,2,8,17,6,Comum,Normal
+298172,25-Sala 5,O 8,O,8,2,9,17,4,Comum,Normal
+298173,25-Sala 5,O 9,O,9,2,10,17,4,Comum,Normal
+298174,25-Sala 5,O 10,O,10,2,11,17,2,Comum,Normal
+298175,25-Sala 5,O 11,O,11,2,12,17,2,Comum,Normal
+298176,25-Sala 5,O 12,O,12,2,13,17,0,Comum,Normal
+298177,25-Sala 5,O 13,O,13,2,14,17,0,Comum,Normal
+298178,25-Sala 5,O 14,O,14,2,15,17,2,Comum,Normal
+298179,25-Sala 5,O 15,O,15,2,16,17,2,Comum,Normal
+298180,25-Sala 5,O 16,O,16,2,17,17,4,Comum,Normal
+298181,25-Sala 5,O 17,O,17,2,18,17,4,Comum,Normal
+298182,25-Sala 5,O 18,O,18,2,19,17,6,Comum,Normal
+298183,25-Sala 5,O 19,O,19,2,20,17,6,Comum,Normal
+298184,25-Sala 5,O 20,O,20,2,21,17,8,Comum,Normal
+298185,25-Sala 5,O 21,O,21,2,22,17,8,Comum,Normal
+298188,25-Sala 5,N 1,N,1,3,2,16,12,Comum,Normal
+298189,25-Sala 5,N 2,N,2,3,3,16,10,Comum,Normal
+298190,25-Sala 5,N 3,N,3,3,4,16,10,Comum,Normal
+298191,25-Sala 5,N 4,N,4,3,5,16,8,Comum,Normal
+298192,25-Sala 5,N 5,N,5,3,6,16,8,Comum,Normal
+298193,25-Sala 5,N 6,N,6,3,7,16,6,Comum,Normal
+298194,25-Sala 5,N 7,N,7,3,8,16,6,Comum,Normal
+298195,25-Sala 5,N 8,N,8,3,9,16,4,Comum,Normal
+298196,25-Sala 5,N 9,N,9,3,10,16,4,Comum,Normal
+298197,25-Sala 5,N 10,N,10,3,11,16,2,Comum,Normal
+298198,25-Sala 5,N 11,N,11,3,12,16,2,Comum,Normal
+298199,25-Sala 5,N 12,N,12,3,14,16,0,Comum,Normal
+298200,25-Sala 5,N 13,N,13,3,15,16,2,Comum,Normal
+298201,25-Sala 5,N 14,N,14,3,16,16,2,Comum,Normal
+298202,25-Sala 5,N 15,N,15,3,17,16,4,Comum,Normal
+298203,25-Sala 5,N 16,N,16,3,18,16,4,Comum,Normal
+298204,25-Sala 5,N 17,N,17,3,19,16,6,Comum,Normal
+298205,25-Sala 5,N 18,N,18,3,20,16,6,Comum,Normal
+298208,25-Sala 5,M 1,M,1,4,2,15,12,Comum,Normal
+298209,25-Sala 5,M 2,M,2,4,3,15,10,Comum,Normal
+298210,25-Sala 5,M 3,M,3,4,4,15,10,Comum,Normal
+298211,25-Sala 5,M 4,M,4,4,5,15,8,Comum,Normal
+298212,25-Sala 5,M 5,M,5,4,6,15,8,Comum,Normal
+298213,25-Sala 5,M 6,M,6,4,7,15,6,Comum,Normal
+298214,25-Sala 5,M 7,M,7,4,8,15,6,Comum,Normal
+298215,25-Sala 5,M 8,M,8,4,9,15,4,Comum,Normal
+298216,25-Sala 5,M 9,M,9,4,10,15,4,Comum,Normal
+298217,25-Sala 5,M 10,M,10,4,11,15,2,Comum,Normal
+298218,25-Sala 5,M 11,M,11,4,12,15,2,Comum,Normal
+298219,25-Sala 5,M 12,M,12,4,14,15,0,Comum,Normal
+298220,25-Sala 5,M 13,M,13,4,15,15,2,Comum,Normal
+298221,25-Sala 5,M 14,M,14,4,16,15,2,Comum,Normal
+298222,25-Sala 5,M 15,M,15,4,17,15,4,Comum,Normal
+298223,25-Sala 5,M 16,M,16,4,18,15,4,Comum,Normal
+298224,25-Sala 5,M 17,M,17,4,19,15,6,Comum,Normal
+298225,25-Sala 5,M 18,M,18,4,20,15,6,Comum,Normal
+298228,25-Sala 5,L 1,L,1,5,2,14,12,Comum,Normal
+298229,25-Sala 5,L 2,L,2,5,3,14,10,Comum,Normal
+298230,25-Sala 5,L 3,L,3,5,4,14,10,Comum,Normal
+298231,25-Sala 5,L 4,L,4,5,5,14,8,Comum,Normal
+298232,25-Sala 5,L 5,L,5,5,6,14,8,Comum,Normal
+298233,25-Sala 5,L 6,L,6,5,7,14,6,Comum,Normal
+298234,25-Sala 5,L 7,L,7,5,8,14,6,Comum,Normal
+298235,25-Sala 5,L 8,L,8,5,9,14,4,Comum,Normal
+298236,25-Sala 5,L 9,L,9,5,10,14,4,Comum,Normal
+298237,25-Sala 5,L 10,L,10,5,11,14,2,Comum,Normal
+298238,25-Sala 5,L 11,L,11,5,12,14,2,Comum,Normal
+298239,25-Sala 5,L 12,L,12,5,14,14,0,Comum,Normal
+298240,25-Sala 5,L 13,L,13,5,15,14,2,Comum,Normal
+298241,25-Sala 5,L 14,L,14,5,16,14,2,Comum,Normal
+298242,25-Sala 5,L 15,L,15,5,17,14,4,Comum,Normal
+298243,25-Sala 5,L 16,L,16,5,18,14,4,Comum,Normal
+298244,25-Sala 5,L 17,L,17,5,19,14,6,Comum,Normal
+298245,25-Sala 5,L 18,L,18,5,20,14,6,Comum,Normal
+298248,25-Sala 5,k 1,k,1,6,2,13,12,Comum,Normal
+298249,25-Sala 5,k 2,k,2,6,3,13,10,Comum,Normal
+298250,25-Sala 5,k 3,k,3,6,4,13,10,Comum,Normal
+298251,25-Sala 5,k 4,k,4,6,5,13,8,Comum,Normal
+298252,25-Sala 5,k 5,k,5,6,6,13,8,Comum,Normal
+298253,25-Sala 5,k 6,k,6,6,7,13,6,Comum,Normal
+298254,25-Sala 5,k 7,k,7,6,8,13,6,Comum,Normal
+298255,25-Sala 5,k 8,k,8,6,9,13,4,Comum,Normal
+298256,25-Sala 5,k 9,k,9,6,10,13,4,Comum,Normal
+298257,25-Sala 5,k 10,k,10,6,11,13,2,Comum,Normal
+298258,25-Sala 5,k 11,k,11,6,12,13,2,Comum,Normal
+298259,25-Sala 5,k 12,k,12,6,14,13,0,Comum,Normal
+298260,25-Sala 5,k 13,k,13,6,15,13,2,Comum,Normal
+298261,25-Sala 5,k 14,k,14,6,16,13,2,Comum,Normal
+298262,25-Sala 5,k 15,k,15,6,17,13,4,Comum,Normal
+298263,25-Sala 5,k 16,k,16,6,18,13,4,Comum,Normal
+298264,25-Sala 5,k 17,k,17,6,19,13,6,Comum,Normal
+298265,25-Sala 5,k 18,k,18,6,20,13,6,Comum,Normal
+298268,25-Sala 5,J 1,J,1,7,2,12,12,SuperSeat,SuperSeat
+298269,25-Sala 5,J 2,J,2,7,3,12,10,SuperSeat,SuperSeat
+298270,25-Sala 5,J 3,J,3,7,5,12,8,SuperSeat,SuperSeat
+298271,25-Sala 5,J 4,J,4,7,6,12,8,SuperSeat,SuperSeat
+298272,25-Sala 5,J 5,J,5,7,8,12,6,SuperSeat,SuperSeat
+298273,25-Sala 5,J 6,J,6,7,9,12,4,SuperSeat,SuperSeat
+298274,25-Sala 5,J 7,J,7,7,11,12,2,SuperSeat,SuperSeat
+298275,25-Sala 5,J 8,J,8,7,12,12,2,SuperSeat,SuperSeat
+298276,25-Sala 5,J 9,J,9,7,14,12,0,SuperSeat,SuperSeat
+298277,25-Sala 5,J 10,J,10,7,15,12,2,SuperSeat,SuperSeat
+298278,25-Sala 5,J 11,J,11,7,17,12,4,SuperSeat,SuperSeat
+298279,25-Sala 5,J 12,J,12,7,18,12,4,SuperSeat,SuperSeat
+298280,25-Sala 5,J 13,J,13,7,20,12,6,SuperSeat,SuperSeat
+298283,25-Sala 5,I 1,I,1,8,2,11,12,SuperSeat,SuperSeat
+298284,25-Sala 5,I 2,I,2,8,3,11,10,SuperSeat,SuperSeat
+298285,25-Sala 5,I 3,I,3,8,5,11,8,SuperSeat,SuperSeat
+298286,25-Sala 5,I 4,I,4,8,6,11,8,SuperSeat,SuperSeat
+298287,25-Sala 5,I 5,I,5,8,8,11,6,SuperSeat,SuperSeat
+298288,25-Sala 5,I 6,I,6,8,9,11,4,SuperSeat,SuperSeat
+298289,25-Sala 5,I 7,I,7,8,11,11,2,SuperSeat,SuperSeat
+298290,25-Sala 5,I 8,I,8,8,12,11,2,SuperSeat,SuperSeat
+298291,25-Sala 5,I 9,I,9,8,14,11,0,SuperSeat,SuperSeat
+298292,25-Sala 5,I 10,I,10,8,15,11,2,SuperSeat,SuperSeat
+298293,25-Sala 5,I 11,I,11,8,17,11,4,SuperSeat,SuperSeat
+298294,25-Sala 5,I 12,I,12,8,18,11,4,SuperSeat,SuperSeat
+298295,25-Sala 5,I 13,I,13,8,20,11,6,SuperSeat,SuperSeat
+298298,25-Sala 5,H 2,H,2,9,3,10,10,Obeso,Obeso
+298299,25-Sala 5,H 3,H,3,9,4,10,10,Acompanhante,Acompanhante
+298300,25-Sala 5,H 4,H,4,9,5,10,8,Comum,Normal
+298301,25-Sala 5,H 5,H,5,9,6,10,8,Comum,Normal
+298302,25-Sala 5,H 6,H,6,9,7,10,6,Comum,Normal
+298303,25-Sala 5,H 7,H,7,9,8,10,6,Comum,Normal
+298304,25-Sala 5,H 8,H,8,9,9,10,4,Comum,Normal
+298305,25-Sala 5,H 9,H,9,9,10,10,4,Acompanhante,Acompanhante
+298306,25-Sala 5,H 10,H,10,9,11,10,2,Obeso,Obeso
+298307,25-Sala 5,H 12,H,12,9,14,10,0,Comum,Normal
+298308,25-Sala 5,H 13,H,13,9,15,10,2,Comum,Normal
+298309,25-Sala 5,H 14,H,14,9,16,10,2,Comum,Normal
+298310,25-Sala 5,H 15,H,15,9,17,10,4,Comum,Normal
+298311,25-Sala 5,H 16,H,16,9,18,10,4,Acompanhante,Acompanhante
+298312,25-Sala 5,H 17,H,17,9,19,10,6,Obeso,Obeso
+298315,25-Sala 5,G 1,G,1,10,2,9,12,Comum,Normal
+298316,25-Sala 5,G 2,G,2,10,3,9,10,Comum,Normal
+298317,25-Sala 5,G 3,G,3,10,4,9,10,Comum,Normal
+298318,25-Sala 5,G 4,G,4,10,5,9,8,Comum,Normal
+298319,25-Sala 5,G 5,G,5,10,6,9,8,Comum,Normal
+298320,25-Sala 5,G 6,G,6,10,7,9,6,Comum,Normal
+298321,25-Sala 5,G 7,G,7,10,8,9,6,Comum,Normal
+298322,25-Sala 5,G 8,G,8,10,9,9,4,Comum,Normal
+298323,25-Sala 5,G 9,G,9,10,10,9,4,Acompanhante,Acompanhante
+298324,25-Sala 5,G 10,G,10,10,11,9,2,Cadeirante,Cadeirante
+298325,25-Sala 5,G 13,G,13,10,15,9,2,Cadeirante,Cadeirante
+298326,25-Sala 5,G 14,G,14,10,16,9,2,Acompanhante,Acompanhante
+298327,25-Sala 5,G 15,G,15,10,17,9,4,Comum,Normal
+298328,25-Sala 5,G 16,G,16,10,18,9,4,Comum,Normal
+298329,25-Sala 5,G 17,G,17,10,19,9,6,Comum,Normal
+298330,25-Sala 5,G 18,G,18,10,20,9,6,Comum,Normal
+298333,25-Sala 5,F 1,F,1,12,2,7,12,Comum,Normal
+298334,25-Sala 5,F 2,F,2,12,3,7,10,Comum,Normal
+298335,25-Sala 5,F 3,F,3,12,4,7,10,Comum,Normal
+298336,25-Sala 5,F 4,F,4,12,5,7,8,Comum,Normal
+298337,25-Sala 5,F 5,F,5,12,6,7,8,Comum,Normal
+298338,25-Sala 5,F 6,F,6,12,7,7,6,Comum,Normal
+298339,25-Sala 5,F 7,F,7,12,8,7,6,Comum,Normal
+298340,25-Sala 5,F 8,F,8,12,9,7,4,Comum,Normal
+298341,25-Sala 5,F 9,F,9,12,10,7,4,Comum,Normal
+298342,25-Sala 5,F 10,F,10,12,11,7,2,Comum,Normal
+298343,25-Sala 5,F 11,F,11,12,12,7,2,Comum,Normal
+298344,25-Sala 5,F 12,F,12,12,14,7,0,Comum,Normal
+298345,25-Sala 5,F 13,F,13,12,15,7,2,Comum,Normal
+298346,25-Sala 5,F 14,F,14,12,16,7,2,Comum,Normal
+298347,25-Sala 5,F 15,F,15,12,17,7,4,Comum,Normal
+298348,25-Sala 5,F 16,F,16,12,18,7,4,Comum,Normal
+298349,25-Sala 5,F 17,F,17,12,19,7,6,Comum,Normal
+298350,25-Sala 5,F 18,F,18,12,20,7,6,Comum,Normal
+298351,25-Sala 5,F 19,F,19,12,21,7,8,Comum,Normal
+298352,25-Sala 5,F 20,F,20,12,22,7,8,Comum,Normal
+298353,25-Sala 5,F 21,F,21,12,23,7,10,Comum,Normal
+298354,25-Sala 5,F 22,F,22,12,24,7,10,Comum,Normal
+298355,25-Sala 5,F 23,F,23,12,25,7,12,Comum,Normal
+298358,25-Sala 5,E 1,E,1,13,2,6,12,Comum,Normal
+298359,25-Sala 5,E 2,E,2,13,3,6,10,Comum,Normal
+298360,25-Sala 5,E 3,E,3,13,4,6,10,Comum,Normal
+298361,25-Sala 5,E 4,E,4,13,5,6,8,Comum,Normal
+298362,25-Sala 5,E 5,E,5,13,6,6,8,Comum,Normal
+298363,25-Sala 5,E 6,E,6,13,7,6,6,Comum,Normal
+298364,25-Sala 5,E 7,E,7,13,8,6,6,Comum,Normal
+298365,25-Sala 5,E 8,E,8,13,9,6,4,Comum,Normal
+298366,25-Sala 5,E 9,E,9,13,10,6,4,Comum,Normal
+298367,25-Sala 5,E 10,E,10,13,11,6,2,Comum,Normal
+298368,25-Sala 5,E 11,E,11,13,12,6,2,Comum,Normal
+298369,25-Sala 5,E 12,E,12,13,14,6,0,Comum,Normal
+298370,25-Sala 5,E 13,E,13,13,15,6,2,Comum,Normal
+298371,25-Sala 5,E 14,E,14,13,16,6,2,Comum,Normal
+298372,25-Sala 5,E 15,E,15,13,17,6,4,Comum,Normal
+298373,25-Sala 5,E 16,E,16,13,18,6,4,Comum,Normal
+298374,25-Sala 5,E 17,E,17,13,19,6,6,Comum,Normal
+298375,25-Sala 5,E 18,E,18,13,20,6,6,Comum,Normal
+298376,25-Sala 5,E 19,E,19,13,21,6,8,Comum,Normal
+298377,25-Sala 5,E 20,E,20,13,22,6,8,Comum,Normal
+298378,25-Sala 5,E 21,E,21,13,23,6,10,Comum,Normal
+298379,25-Sala 5,E 22,E,22,13,24,6,10,Comum,Normal
+298380,25-Sala 5,E 23,E,23,13,25,6,12,Comum,Normal
+298383,25-Sala 5,D 1,D,1,14,2,5,12,Comum,Normal
+298384,25-Sala 5,D 2,D,2,14,3,5,10,Comum,Normal
+298385,25-Sala 5,D 3,D,3,14,4,5,10,Comum,Normal
+298386,25-Sala 5,D 4,D,4,14,5,5,8,Comum,Normal
+298387,25-Sala 5,D 5,D,5,14,6,5,8,Comum,Normal
+298388,25-Sala 5,D 6,D,6,14,7,5,6,Comum,Normal
+298389,25-Sala 5,D 7,D,7,14,8,5,6,Comum,Normal
+298390,25-Sala 5,D 8,D,8,14,9,5,4,Comum,Normal
+298391,25-Sala 5,D 9,D,9,14,10,5,4,Comum,Normal
+298392,25-Sala 5,D 10,D,10,14,11,5,2,Comum,Normal
+298393,25-Sala 5,D 11,D,11,14,12,5,2,Comum,Normal
+298394,25-Sala 5,D 12,D,12,14,14,5,0,Comum,Normal
+298395,25-Sala 5,D 13,D,13,14,15,5,2,Comum,Normal
+298396,25-Sala 5,D 14,D,14,14,16,5,2,Comum,Normal
+298397,25-Sala 5,D 15,D,15,14,17,5,4,Comum,Normal
+298398,25-Sala 5,D 16,D,16,14,18,5,4,Comum,Normal
+298399,25-Sala 5,D 17,D,17,14,19,5,6,Comum,Normal
+298400,25-Sala 5,D 18,D,18,14,20,5,6,Comum,Normal
+298401,25-Sala 5,D 19,D,19,14,21,5,8,Comum,Normal
+298402,25-Sala 5,D 20,D,20,14,22,5,8,Comum,Normal
+298403,25-Sala 5,D 21,D,21,14,23,5,10,Comum,Normal
+298404,25-Sala 5,D 22,D,22,14,24,5,10,Comum,Normal
+298405,25-Sala 5,D 23,D,23,14,25,5,12,Comum,Normal
+298408,25-Sala 5,C 1,C,1,15,2,4,12,Comum,Normal
+298409,25-Sala 5,C 2,C,2,15,3,4,10,Comum,Normal
+298410,25-Sala 5,C 3,C,3,15,4,4,10,Comum,Normal
+298411,25-Sala 5,C 4,C,4,15,5,4,8,Comum,Normal
+298412,25-Sala 5,C 5,C,5,15,6,4,8,Comum,Normal
+298413,25-Sala 5,C 6,C,6,15,7,4,6,Comum,Normal
+298414,25-Sala 5,C 7,C,7,15,8,4,6,Comum,Normal
+298415,25-Sala 5,C 8,C,8,15,9,4,4,Comum,Normal
+298416,25-Sala 5,C 9,C,9,15,10,4,4,Comum,Normal
+298417,25-Sala 5,C 10,C,10,15,11,4,2,Comum,Normal
+298418,25-Sala 5,C 11,C,11,15,12,4,2,Comum,Normal
+298419,25-Sala 5,C 12,C,12,15,14,4,0,Comum,Normal
+298420,25-Sala 5,C 13,C,13,15,15,4,2,Comum,Normal
+298421,25-Sala 5,C 14,C,14,15,16,4,2,Comum,Normal
+298422,25-Sala 5,C 15,C,15,15,17,4,4,Comum,Normal
+298423,25-Sala 5,C 16,C,16,15,18,4,4,Comum,Normal
+298424,25-Sala 5,C 17,C,17,15,19,4,6,Comum,Normal
+298425,25-Sala 5,C 18,C,18,15,20,4,6,Comum,Normal
+298426,25-Sala 5,C 19,C,19,15,21,4,8,Comum,Normal
+298427,25-Sala 5,C 20,C,20,15,22,4,8,Comum,Normal
+298428,25-Sala 5,C 21,C,21,15,23,4,10,Comum,Normal
+298429,25-Sala 5,C 22,C,22,15,24,4,10,Comum,Normal
+298430,25-Sala 5,C 23,C,23,15,25,4,12,Comum,Normal
+298433,25-Sala 5,B 1,B,1,16,2,3,12,Comum,Normal
+298434,25-Sala 5,B 2,B,2,16,3,3,10,Comum,Normal
+298435,25-Sala 5,B 3,B,3,16,4,3,10,Comum,Normal
+298436,25-Sala 5,B 4,B,4,16,5,3,8,Comum,Normal
+298437,25-Sala 5,B 5,B,5,16,6,3,8,Comum,Normal
+298438,25-Sala 5,B 6,B,6,16,7,3,6,Comum,Normal
+298439,25-Sala 5,B 7,B,7,16,8,3,6,Comum,Normal
+298440,25-Sala 5,B 8,B,8,16,9,3,4,Comum,Normal
+298441,25-Sala 5,B 9,B,9,16,10,3,4,Comum,Normal
+298442,25-Sala 5,B 10,B,10,16,11,3,2,Comum,Normal
+298443,25-Sala 5,B 11,B,11,16,12,3,2,Comum,Normal
+298444,25-Sala 5,B 12,B,12,16,14,3,0,Comum,Normal
+298445,25-Sala 5,B 13,B,13,16,15,3,2,Comum,Normal
+298446,25-Sala 5,B 14,B,14,16,16,3,2,Comum,Normal
+298447,25-Sala 5,B 15,B,15,16,17,3,4,Comum,Normal
+298448,25-Sala 5,B 16,B,16,16,18,3,4,Comum,Normal
+298449,25-Sala 5,B 17,B,17,16,19,3,6,Comum,Normal
+298450,25-Sala 5,B 18,B,18,16,20,3,6,Comum,Normal
+298451,25-Sala 5,B 19,B,19,16,21,3,8,Comum,Normal
+298452,25-Sala 5,B 20,B,20,16,22,3,8,Comum,Normal
+298453,25-Sala 5,B 21,B,21,16,23,3,10,Comum,Normal
+298454,25-Sala 5,B 22,B,22,16,24,3,10,Comum,Normal
+298455,25-Sala 5,B 23,B,23,16,25,3,12,Comum,Normal
+298458,25-Sala 5,A 1,A,1,17,2,2,12,Comum,Normal
+298459,25-Sala 5,A 2,A,2,17,3,2,10,Comum,Normal
+298460,25-Sala 5,A 3,A,3,17,4,2,10,Comum,Normal
+298461,25-Sala 5,A 4,A,4,17,5,2,8,Comum,Normal
+298462,25-Sala 5,A 5,A,5,17,6,2,8,Comum,Normal
+298463,25-Sala 5,A 6,A,6,17,7,2,6,Comum,Normal
+298464,25-Sala 5,A 7,A,7,17,8,2,6,Comum,Normal
+298465,25-Sala 5,A 8,A,8,17,9,2,4,Comum,Normal
+298466,25-Sala 5,A 9,A,9,17,10,2,4,Comum,Normal
+298467,25-Sala 5,A 10,A,10,17,11,2,2,Comum,Normal
+298468,25-Sala 5,A 11,A,11,17,12,2,2,Comum,Normal
+298469,25-Sala 5,A 12,A,12,17,14,2,0,Comum,Normal
+298470,25-Sala 5,A 13,A,13,17,15,2,2,Comum,Normal
+298471,25-Sala 5,A 14,A,14,17,16,2,2,Comum,Normal
+298472,25-Sala 5,A 15,A,15,17,17,2,4,Comum,Normal
+298473,25-Sala 5,A 16,A,16,17,18,2,4,Comum,Normal
+298474,25-Sala 5,A 17,A,17,17,19,2,6,Comum,Normal
+298475,25-Sala 5,A 18,A,18,17,20,2,6,Comum,Normal
+298476,25-Sala 5,A 19,A,19,17,21,2,8,Comum,Normal
+298477,25-Sala 5,A 20,A,20,17,22,2,8,Comum,Normal
+298478,25-Sala 5,A 21,A,21,17,23,2,10,Comum,Normal
+298479,25-Sala 5,A 22,A,22,17,24,2,10,Comum,Normal
+298480,25-Sala 5,A 23,A,23,17,25,2,12,Comum,Normal
+298488,25-Sala 6,L 1,L,1,2,2,14,8,Casal,Namoradeira Simples
+298489,25-Sala 6,L 2,L,2,2,3,14,7,Casal,Namoradeira Simples
+298490,25-Sala 6,L 3,L,3,2,4,14,6,Casal,Namoradeira Simples
+298491,25-Sala 6,L 4,L,4,2,5,14,5,Casal,Namoradeira Simples
+298492,25-Sala 6,L 5,L,5,2,6,14,4,Casal,Namoradeira Simples
+298493,25-Sala 6,L 6,L,6,2,7,14,3,Casal,Namoradeira Simples
+298494,25-Sala 6,L 7,L,7,2,8,14,2,Casal,Namoradeira Simples
+298495,25-Sala 6,L 8,L,8,2,9,14,1,Casal,Namoradeira Simples
+298496,25-Sala 6,L 9,L,9,2,10,14,0,Casal,Namoradeira Simples
+298497,25-Sala 6,L 10,L,10,2,11,14,1,Casal,Namoradeira Simples
+298498,25-Sala 6,L 11,L,11,2,12,14,2,Casal,Namoradeira Simples
+298499,25-Sala 6,L 12,L,12,2,13,14,3,Casal,Namoradeira Simples
+298500,25-Sala 6,L 13,L,13,2,14,14,4,Casal,Namoradeira Simples
+298501,25-Sala 6,L 14,L,14,2,15,14,5,Casal,Namoradeira Simples
+298504,25-Sala 6,k 1,k,1,3,2,13,8,Casal,Namoradeira Simples
+298505,25-Sala 6,k 2,k,2,3,3,13,7,Casal,Namoradeira Simples
+298506,25-Sala 6,k 3,k,3,3,4,13,6,Casal,Namoradeira Simples
+298507,25-Sala 6,k 4,k,4,3,5,13,5,Casal,Namoradeira Simples
+298508,25-Sala 6,k 5,k,5,3,6,13,4,Casal,Namoradeira Simples
+298509,25-Sala 6,k 6,k,6,3,7,13,3,Casal,Namoradeira Simples
+298510,25-Sala 6,k 7,k,7,3,8,13,2,Casal,Namoradeira Simples
+298511,25-Sala 6,k 8,k,8,3,9,13,1,Casal,Namoradeira Simples
+298512,25-Sala 6,k 9,k,9,3,10,13,0,Casal,Namoradeira Simples
+298513,25-Sala 6,k 10,k,10,3,11,13,1,Casal,Namoradeira Simples
+298514,25-Sala 6,k 11,k,11,3,12,13,2,Casal,Namoradeira Simples
+298515,25-Sala 6,k 12,k,12,3,13,13,3,Casal,Namoradeira Simples
+298516,25-Sala 6,k 13,k,13,3,14,13,4,Casal,Namoradeira Simples
+298517,25-Sala 6,k 14,k,14,3,15,13,5,Casal,Namoradeira Simples
+298520,25-Sala 6,J 1,J,1,4,2,12,8,Comum,Normal
+298521,25-Sala 6,J 2,J,2,4,3,12,7,Comum,Normal
+298522,25-Sala 6,J 3,J,3,4,4,12,6,Comum,Normal
+298523,25-Sala 6,J 4,J,4,4,5,12,5,Comum,Normal
+298524,25-Sala 6,J 5,J,5,4,6,12,4,Comum,Normal
+298525,25-Sala 6,J 6,J,6,4,7,12,3,Comum,Normal
+298526,25-Sala 6,J 7,J,7,4,8,12,2,Comum,Normal
+298527,25-Sala 6,J 8,J,8,4,9,12,1,Comum,Normal
+298528,25-Sala 6,J 9,J,9,4,10,12,0,Comum,Normal
+298529,25-Sala 6,J 10,J,10,4,11,12,1,Comum,Normal
+298530,25-Sala 6,J 11,J,11,4,12,12,2,Comum,Normal
+298531,25-Sala 6,J 12,J,12,4,13,12,3,Comum,Normal
+298532,25-Sala 6,J 13,J,13,4,14,12,4,Comum,Normal
+298533,25-Sala 6,J 14,J,14,4,15,12,5,Comum,Normal
+298536,25-Sala 6,I 1,I,1,5,2,11,8,Comum,Normal
+298537,25-Sala 6,I 2,I,2,5,3,11,7,Comum,Normal
+298538,25-Sala 6,I 3,I,3,5,4,11,6,Comum,Normal
+298539,25-Sala 6,I 4,I,4,5,5,11,5,Comum,Normal
+298540,25-Sala 6,I 5,I,5,5,6,11,4,Comum,Normal
+298541,25-Sala 6,I 6,I,6,5,7,11,3,Comum,Normal
+298542,25-Sala 6,I 7,I,7,5,8,11,2,Comum,Normal
+298543,25-Sala 6,I 8,I,8,5,9,11,1,Comum,Normal
+298544,25-Sala 6,I 9,I,9,5,10,11,0,Comum,Normal
+298545,25-Sala 6,I 10,I,10,5,11,11,1,Comum,Normal
+298546,25-Sala 6,I 11,I,11,5,12,11,2,Comum,Normal
+298547,25-Sala 6,I 12,I,12,5,13,11,3,Comum,Normal
+298548,25-Sala 6,I 13,I,13,5,14,11,4,Comum,Normal
+298549,25-Sala 6,I 14,I,14,5,15,11,5,Comum,Normal
+298552,25-Sala 6,H 1,H,1,6,2,10,8,Comum,Normal
+298553,25-Sala 6,H 2,H,2,6,3,10,7,Comum,Normal
+298554,25-Sala 6,H 3,H,3,6,4,10,6,Comum,Normal
+298555,25-Sala 6,H 4,H,4,6,5,10,5,Comum,Normal
+298556,25-Sala 6,H 5,H,5,6,6,10,4,Comum,Normal
+298557,25-Sala 6,H 6,H,6,6,7,10,3,Comum,Normal
+298558,25-Sala 6,H 7,H,7,6,8,10,2,Comum,Normal
+298559,25-Sala 6,H 8,H,8,6,9,10,1,Comum,Normal
+298560,25-Sala 6,H 9,H,9,6,10,10,0,Comum,Normal
+298561,25-Sala 6,H 10,H,10,6,11,10,1,Comum,Normal
+298562,25-Sala 6,H 11,H,11,6,12,10,2,Comum,Normal
+298563,25-Sala 6,H 12,H,12,6,13,10,3,Comum,Normal
+298564,25-Sala 6,H 13,H,13,6,14,10,4,Comum,Normal
+298565,25-Sala 6,H 14,H,14,6,15,10,5,Comum,Normal
+298568,25-Sala 6,G 1,G,1,7,2,9,8,Comum,Normal
+298569,25-Sala 6,G 2,G,2,7,3,9,7,Comum,Normal
+298570,25-Sala 6,G 3,G,3,7,4,9,6,Comum,Normal
+298571,25-Sala 6,G 4,G,4,7,5,9,5,Comum,Normal
+298572,25-Sala 6,G 5,G,5,7,6,9,4,Comum,Normal
+298573,25-Sala 6,G 6,G,6,7,7,9,3,Comum,Normal
+298574,25-Sala 6,G 7,G,7,7,8,9,2,Comum,Normal
+298575,25-Sala 6,G 8,G,8,7,9,9,1,Comum,Normal
+298576,25-Sala 6,G 9,G,9,7,10,9,0,Comum,Normal
+298577,25-Sala 6,G 10,G,10,7,11,9,1,Comum,Normal
+298578,25-Sala 6,G 11,G,11,7,12,9,2,Comum,Normal
+298579,25-Sala 6,G 12,G,12,7,13,9,3,Comum,Normal
+298580,25-Sala 6,G 13,G,13,7,14,9,4,Comum,Normal
+298581,25-Sala 6,G 14,G,14,7,15,9,5,Comum,Normal
+298584,25-Sala 6,F 2,F,2,8,3,8,7,Obeso,Obeso
+298585,25-Sala 6,F 3,F,3,8,4,8,6,Acompanhante,Acompanhante
+298586,25-Sala 6,F 4,F,4,8,5,8,5,Comum,Normal
+298587,25-Sala 6,F 5,F,5,8,6,8,4,Comum,Normal
+298588,25-Sala 6,F 6,F,6,8,7,8,3,Comum,Normal
+298589,25-Sala 6,F 7,F,7,8,8,8,2,Comum,Normal
+298590,25-Sala 6,F 8,F,8,8,9,8,1,Comum,Normal
+298591,25-Sala 6,F 9,F,9,8,10,8,0,Comum,Normal
+298592,25-Sala 6,F 10,F,10,8,11,8,1,Comum,Normal
+298593,25-Sala 6,F 11,F,11,8,12,8,2,Comum,Normal
+298594,25-Sala 6,F 12,F,12,8,13,8,3,Acompanhante,Acompanhante
+298595,25-Sala 6,F 13,F,13,8,14,8,4,Obeso,Obeso
+298598,25-Sala 6,E 1,E,1,9,2,7,8,Comum,Normal
+298599,25-Sala 6,E 2,E,2,9,3,7,7,Comum,Normal
+298600,25-Sala 6,E 3,E,3,9,4,7,6,Comum,Normal
+298601,25-Sala 6,E 4,E,4,9,5,7,5,Comum,Normal
+298602,25-Sala 6,E 5,E,5,9,6,7,4,Comum,Normal
+298603,25-Sala 6,E 6,E,6,9,7,7,3,Comum,Normal
+298604,25-Sala 6,E 7,E,7,9,8,7,2,Acompanhante,Acompanhante
+298605,25-Sala 6,E 8,E,8,9,9,7,1,Cadeirante,Cadeirante
+298606,25-Sala 6,E 10,E,10,9,11,7,1,Cadeirante,Cadeirante
+298607,25-Sala 6,E 11,E,11,9,12,7,2,Acompanhante,Acompanhante
+298608,25-Sala 6,E 12,E,12,9,13,7,3,Comum,Normal
+298609,25-Sala 6,E 13,E,13,9,14,7,4,Comum,Normal
+298610,25-Sala 6,E 14,E,14,9,15,7,5,Comum,Normal
+298613,25-Sala 6,D 1,D,1,11,2,5,8,Comum,Normal
+298614,25-Sala 6,D 2,D,2,11,3,5,7,Comum,Normal
+298615,25-Sala 6,D 3,D,3,11,4,5,6,Comum,Normal
+298616,25-Sala 6,D 4,D,4,11,5,5,5,Comum,Normal
+298617,25-Sala 6,D 5,D,5,11,6,5,4,Comum,Normal
+298618,25-Sala 6,D 6,D,6,11,7,5,3,Comum,Normal
+298619,25-Sala 6,D 7,D,7,11,8,5,2,Comum,Normal
+298620,25-Sala 6,D 8,D,8,11,9,5,1,Comum,Normal
+298621,25-Sala 6,D 9,D,9,11,11,5,1,Comum,Normal
+298622,25-Sala 6,D 10,D,10,11,12,5,2,Comum,Normal
+298623,25-Sala 6,D 11,D,11,11,13,5,3,Comum,Normal
+298624,25-Sala 6,D 12,D,12,11,14,5,4,Comum,Normal
+298625,25-Sala 6,D 13,D,13,11,15,5,5,Comum,Normal
+298626,25-Sala 6,D 14,D,14,11,16,5,6,Comum,Normal
+298627,25-Sala 6,D 15,D,15,11,17,5,7,Comum,Normal
+298628,25-Sala 6,D 16,D,16,11,18,5,8,Comum,Normal
+298631,25-Sala 6,C 1,C,1,12,2,4,8,Comum,Normal
+298632,25-Sala 6,C 2,C,2,12,3,4,7,Comum,Normal
+298633,25-Sala 6,C 3,C,3,12,4,4,6,Comum,Normal
+298634,25-Sala 6,C 4,C,4,12,5,4,5,Comum,Normal
+298635,25-Sala 6,C 5,C,5,12,6,4,4,Comum,Normal
+298636,25-Sala 6,C 6,C,6,12,7,4,3,Comum,Normal
+298637,25-Sala 6,C 7,C,7,12,8,4,2,Comum,Normal
+298638,25-Sala 6,C 8,C,8,12,9,4,1,Comum,Normal
+298639,25-Sala 6,C 9,C,9,12,11,4,1,Comum,Normal
+298640,25-Sala 6,C 10,C,10,12,12,4,2,Comum,Normal
+298641,25-Sala 6,C 11,C,11,12,13,4,3,Comum,Normal
+298642,25-Sala 6,C 12,C,12,12,14,4,4,Comum,Normal
+298643,25-Sala 6,C 13,C,13,12,15,4,5,Comum,Normal
+298644,25-Sala 6,C 14,C,14,12,16,4,6,Comum,Normal
+298645,25-Sala 6,C 15,C,15,12,17,4,7,Comum,Normal
+298646,25-Sala 6,C 16,C,16,12,18,4,8,Comum,Normal
+298649,25-Sala 6,B 1,B,1,13,2,3,8,Comum,Normal
+298650,25-Sala 6,B 2,B,2,13,3,3,7,Comum,Normal
+298651,25-Sala 6,B 3,B,3,13,4,3,6,Comum,Normal
+298652,25-Sala 6,B 4,B,4,13,5,3,5,Comum,Normal
+298653,25-Sala 6,B 5,B,5,13,6,3,4,Comum,Normal
+298654,25-Sala 6,B 6,B,6,13,7,3,3,Comum,Normal
+298655,25-Sala 6,B 7,B,7,13,8,3,2,Comum,Normal
+298656,25-Sala 6,B 8,B,8,13,9,3,1,Comum,Normal
+298657,25-Sala 6,B 9,B,9,13,11,3,1,Comum,Normal
+298658,25-Sala 6,B 10,B,10,13,12,3,2,Comum,Normal
+298659,25-Sala 6,B 11,B,11,13,13,3,3,Comum,Normal
+298660,25-Sala 6,B 12,B,12,13,14,3,4,Comum,Normal
+298661,25-Sala 6,B 13,B,13,13,15,3,5,Comum,Normal
+298662,25-Sala 6,B 14,B,14,13,16,3,6,Comum,Normal
+298663,25-Sala 6,B 15,B,15,13,17,3,7,Comum,Normal
+298664,25-Sala 6,B 16,B,16,13,18,3,8,Comum,Normal
+298667,25-Sala 6,A 1,A,1,14,2,2,8,Comum,Normal
+298668,25-Sala 6,A 2,A,2,14,3,2,7,Comum,Normal
+298669,25-Sala 6,A 3,A,3,14,4,2,6,Comum,Normal
+298670,25-Sala 6,A 4,A,4,14,5,2,5,Comum,Normal
+298671,25-Sala 6,A 5,A,5,14,6,2,4,Comum,Normal
+298672,25-Sala 6,A 6,A,6,14,7,2,3,Comum,Normal
+298673,25-Sala 6,A 7,A,7,14,8,2,2,Comum,Normal
+298674,25-Sala 6,A 8,A,8,14,9,2,1,Comum,Normal
+298675,25-Sala 6,A 9,A,9,14,11,2,1,Comum,Normal
+298676,25-Sala 6,A 10,A,10,14,12,2,2,Comum,Normal
+298677,25-Sala 6,A 11,A,11,14,13,2,3,Comum,Normal
+298678,25-Sala 6,A 12,A,12,14,14,2,4,Comum,Normal
+298679,25-Sala 6,A 13,A,13,14,15,2,5,Comum,Normal
+298680,25-Sala 6,A 14,A,14,14,16,2,6,Comum,Normal
+298681,25-Sala 6,A 15,A,15,14,17,2,7,Comum,Normal
+298682,25-Sala 6,A 16,A,16,14,18,2,8,Comum,Normal
+298871,25-Sala 8,I 4,I,4,2,7,11,5,VipCoupleLeft,Vip Namoradeira Esquerda
+298872,25-Sala 8,I 5,I,5,2,8,11,4,VipCoupleRight,Vip Namoradeira Direita
+298873,25-Sala 8,I 6,I,6,2,9,11,3,VipCoupleLeft,Vip Namoradeira Esquerda
+298874,25-Sala 8,I 7,I,7,2,10,11,2,VipCoupleRight,Vip Namoradeira Direita
+298875,25-Sala 8,I 8,I,8,2,11,11,1,VipCoupleLeft,Vip Namoradeira Esquerda
+298876,25-Sala 8,I 9,I,9,2,12,11,0,VipCoupleRight,Vip Namoradeira Direita
+298877,25-Sala 8,I 10,I,10,2,13,11,1,VipCoupleLeft,Vip Namoradeira Esquerda
+298878,25-Sala 8,I 11,I,11,2,14,11,2,VipCoupleRight,Vip Namoradeira Direita
+298879,25-Sala 8,I 12,I,12,2,15,11,3,VipCoupleLeft,Vip Namoradeira Esquerda
+298880,25-Sala 8,I 13,I,13,2,16,11,4,VipCoupleRight,Vip Namoradeira Direita
+298881,25-Sala 8,I 14,I,14,2,17,11,5,VipCoupleLeft,Vip Namoradeira Esquerda
+298882,25-Sala 8,I 15,I,15,2,18,11,6,VipCoupleRight,Vip Namoradeira Direita
+298885,25-Sala 8,H 4,H,4,3,5,10,7,VipCoupleLeft,Vip Namoradeira Esquerda
+298886,25-Sala 8,H 5,H,5,3,6,10,6,VipCoupleRight,Vip Namoradeira Direita
+298887,25-Sala 8,H 6,H,6,3,9,10,3,VipCoupleLeft,Vip Namoradeira Esquerda
+298888,25-Sala 8,H 7,H,7,3,10,10,2,VipCoupleRight,Vip Namoradeira Direita
+298889,25-Sala 8,H 8,H,8,3,11,10,1,VipCoupleLeft,Vip Namoradeira Esquerda
+298890,25-Sala 8,H 9,H,9,3,12,10,0,VipCoupleRight,Vip Namoradeira Direita
+298891,25-Sala 8,H 10,H,10,3,13,10,1,VipCoupleLeft,Vip Namoradeira Esquerda
+298892,25-Sala 8,H 11,H,11,3,14,10,2,VipCoupleRight,Vip Namoradeira Direita
+298893,25-Sala 8,H 12,H,12,3,15,10,3,Vip,Vip
+298894,25-Sala 8,H 13,H,13,3,18,10,6,VipCoupleLeft,Vip Namoradeira Esquerda
+298895,25-Sala 8,H 14,H,14,3,19,10,7,VipCoupleRight,Vip Namoradeira Direita
+298896,25-Sala 8,H 15,H,15,3,20,10,8,Vip,Vip
+298899,25-Sala 8,G 1,G,1,4,2,9,10,Vip,Vip
+298900,25-Sala 8,G 2,G,2,4,3,9,9,VipCoupleLeft,Vip Namoradeira Esquerda
+298901,25-Sala 8,G 3,G,3,4,4,9,8,VipCoupleRight,Vip Namoradeira Direita
+298902,25-Sala 8,G 4,G,4,4,5,9,7,VipCoupleLeft,Vip Namoradeira Esquerda
+298903,25-Sala 8,G 5,G,5,4,6,9,6,VipCoupleRight,Vip Namoradeira Direita
+298904,25-Sala 8,G 6,G,6,4,9,9,3,VipCoupleLeft,Vip Namoradeira Esquerda
+298905,25-Sala 8,G 7,G,7,4,10,9,2,VipCoupleRight,Vip Namoradeira Direita
+298906,25-Sala 8,G 8,G,8,4,11,9,1,VipCoupleLeft,Vip Namoradeira Esquerda
+298907,25-Sala 8,G 9,G,9,4,12,9,0,VipCoupleRight,Vip Namoradeira Direita
+298908,25-Sala 8,G 10,G,10,4,13,9,1,VipCoupleLeft,Vip Namoradeira Esquerda
+298909,25-Sala 8,G 11,G,11,4,14,9,2,VipCoupleRight,Vip Namoradeira Direita
+298910,25-Sala 8,G 12,G,12,4,15,9,3,Vip,Vip
+298911,25-Sala 8,G 13,G,13,4,18,9,6,VipCoupleLeft,Vip Namoradeira Esquerda
+298912,25-Sala 8,G 14,G,14,4,19,9,7,VipCoupleRight,Vip Namoradeira Direita
+298913,25-Sala 8,G 15,G,15,4,20,9,8,VipCoupleLeft,Vip Namoradeira Esquerda
+298914,25-Sala 8,G 16,G,16,4,21,9,9,VipCoupleRight,Vip Namoradeira Direita
+298915,25-Sala 8,G 17,G,17,4,22,9,10,Vip,Vip
+298918,25-Sala 8,F 2,F,2,5,3,8,9,VipCoupleLeft,Vip Namoradeira Esquerda
+298919,25-Sala 8,F 3,F,3,5,4,8,8,VipCoupleRight,Vip Namoradeira Direita
+298920,25-Sala 8,F 4,F,4,5,5,8,7,VipCoupleLeft,Vip Namoradeira Esquerda
+298921,25-Sala 8,F 5,F,5,5,6,8,6,VipCoupleRight,Vip Namoradeira Direita
+298922,25-Sala 8,F 6,F,6,5,9,8,3,VipCoupleLeft,Vip Namoradeira Esquerda
+298923,25-Sala 8,F 7,F,7,5,10,8,2,VipCoupleRight,Vip Namoradeira Direita
+298924,25-Sala 8,F 8,F,8,5,11,8,1,VipCoupleLeft,Vip Namoradeira Esquerda
+298925,25-Sala 8,F 9,F,9,5,12,8,0,VipCoupleRight,Vip Namoradeira Direita
+298926,25-Sala 8,F 10,F,10,5,13,8,1,VipCoupleLeft,Vip Namoradeira Esquerda
+298927,25-Sala 8,F 11,F,11,5,14,8,2,VipCoupleRight,Vip Namoradeira Direita
+298928,25-Sala 8,F 12,F,12,5,15,8,3,Vip,Vip
+298929,25-Sala 8,F 13,F,13,5,18,8,6,VipCoupleLeft,Vip Namoradeira Esquerda
+298930,25-Sala 8,F 14,F,14,5,19,8,7,VipCoupleRight,Vip Namoradeira Direita
+298931,25-Sala 8,F 15,F,15,5,20,8,8,VipCoupleLeft,Vip Namoradeira Esquerda
+298932,25-Sala 8,F 16,F,16,5,21,8,9,VipCoupleRight,Vip Namoradeira Direita
+298935,25-Sala 8,E 2,E,2,6,3,7,9,VipCoupleLeft,Vip Namoradeira Esquerda
+298936,25-Sala 8,E 3,E,3,6,4,7,8,VipCoupleRight,Vip Namoradeira Direita
+298937,25-Sala 8,E 4,E,4,6,5,7,7,VipCoupleLeft,Vip Namoradeira Esquerda
+298938,25-Sala 8,E 5,E,5,6,6,7,6,VipCoupleRight,Vip Namoradeira Direita
+298939,25-Sala 8,E 6,E,6,6,9,7,3,VipCoupleLeft,Vip Namoradeira Esquerda
+298940,25-Sala 8,E 7,E,7,6,10,7,2,VipCoupleRight,Vip Namoradeira Direita
+298941,25-Sala 8,E 8,E,8,6,11,7,1,VipCoupleLeft,Vip Namoradeira Esquerda
+298942,25-Sala 8,E 9,E,9,6,12,7,0,VipCoupleRight,Vip Namoradeira Direita
+298943,25-Sala 8,E 10,E,10,6,13,7,1,VipCoupleLeft,Vip Namoradeira Esquerda
+298944,25-Sala 8,E 11,E,11,6,14,7,2,VipCoupleRight,Vip Namoradeira Direita
+298945,25-Sala 8,E 12,E,12,6,15,7,3,Vip,Vip
+298946,25-Sala 8,E 13,E,13,6,18,7,6,VipCoupleLeft,Vip Namoradeira Esquerda
+298947,25-Sala 8,E 14,E,14,6,19,7,7,VipCoupleRight,Vip Namoradeira Direita
+298948,25-Sala 8,E 15,E,15,6,20,7,8,VipCoupleLeft,Vip Namoradeira Esquerda
+298949,25-Sala 8,E 16,E,16,6,21,7,9,VipCoupleRight,Vip Namoradeira Direita
+298952,25-Sala 8,D 2,D,2,7,3,6,9,VipCoupleLeft,Vip Namoradeira Esquerda
+298953,25-Sala 8,D 3,D,3,7,4,6,8,VipCoupleRight,Vip Namoradeira Direita
+298954,25-Sala 8,D 4,D,4,7,5,6,7,VipCoupleLeft,Vip Namoradeira Esquerda
+298955,25-Sala 8,D 5,D,5,7,6,6,6,VipCoupleRight,Vip Namoradeira Direita
+298956,25-Sala 8,D 6,D,6,7,9,6,3,VipCoupleLeft,Vip Namoradeira Esquerda
+298957,25-Sala 8,D 7,D,7,7,10,6,2,VipCoupleRight,Vip Namoradeira Direita
+298958,25-Sala 8,D 8,D,8,7,11,6,1,VipCoupleLeft,Vip Namoradeira Esquerda
+298959,25-Sala 8,D 9,D,9,7,12,6,0,VipCoupleRight,Vip Namoradeira Direita
+298960,25-Sala 8,D 10,D,10,7,13,6,1,VipCoupleLeft,Vip Namoradeira Esquerda
+298961,25-Sala 8,D 11,D,11,7,14,6,2,VipCoupleRight,Vip Namoradeira Direita
+298962,25-Sala 8,D 12,D,12,7,15,6,3,Vip,Vip
+298963,25-Sala 8,D 13,D,13,7,18,6,6,VipCoupleLeft,Vip Namoradeira Esquerda
+298964,25-Sala 8,D 14,D,14,7,19,6,7,VipCoupleRight,Vip Namoradeira Direita
+298965,25-Sala 8,D 15,D,15,7,20,6,8,VipCoupleLeft,Vip Namoradeira Esquerda
+298966,25-Sala 8,D 16,D,16,7,21,6,9,VipCoupleRight,Vip Namoradeira Direita
+298969,25-Sala 8,C 2,C,2,8,3,5,9,VipCoupleLeft,Vip Namoradeira Esquerda
+298970,25-Sala 8,C 3,C,3,8,4,5,8,VipCoupleRight,Vip Namoradeira Direita
+298971,25-Sala 8,C 4,C,4,8,5,5,7,VipCoupleLeft,Vip Namoradeira Esquerda
+298972,25-Sala 8,C 5,C,5,8,6,5,6,VipCoupleRight,Vip Namoradeira Direita
+298973,25-Sala 8,C 6,C,6,8,9,5,3,Vip,Vip
+298974,25-Sala 8,C 7,C,7,8,10,5,2,Acompanhante,Acompanhante de Cadeirante
+298975,25-Sala 8,C 8,C,8,8,11,5,1,Cadeirante,Cadeirante
+298976,25-Sala 8,C 9,C,9,8,13,5,1,Cadeirante,Cadeirante
+298977,25-Sala 8,C 10,C,10,8,14,5,2,Acompanhante,Acompanhante
+298978,25-Sala 8,C 11,C,11,8,15,5,3,Vip,Vip
+298979,25-Sala 8,C 13,C,13,8,18,5,6,VipCoupleLeft,Vip Namoradeira Esquerda
+298980,25-Sala 8,C 14,C,14,8,19,5,7,VipCoupleRight,Vip Namoradeira Direita
+298981,25-Sala 8,C 15,C,15,8,20,5,8,VipCoupleLeft,Vip Namoradeira Esquerda
+298982,25-Sala 8,C 16,C,16,8,21,5,9,VipCoupleRight,Vip Namoradeira Direita
+298985,25-Sala 8,B 2,B,2,10,4,3,8,ChaiseLeft,Chaise Longue Esquerda
+298986,25-Sala 8,B 3,B,3,10,5,3,7,ChaiseRight,Chaise Longue Direita
+298987,25-Sala 8,B 4,B,4,10,7,3,5,ChaiseLeft,Chaise Longue Esquerda
+298988,25-Sala 8,B 5,B,5,10,8,3,4,ChaiseRight,Chaise Longue Direita
+298989,25-Sala 8,B 6,B,6,10,10,3,2,ChaiseLeft,Chaise Longue Esquerda
+298990,25-Sala 8,B 7,B,7,10,11,3,1,ChaiseRight,Chaise Longue Direita
+298991,25-Sala 8,B 8,B,8,10,13,3,1,ChaiseLeft,Chaise Longue Esquerda
+298992,25-Sala 8,B 9,B,9,10,14,3,2,ChaiseRight,Chaise Longue Direita
+298993,25-Sala 8,B 10,B,10,10,16,3,4,ChaiseLeft,Chaise Longue Esquerda
+298994,25-Sala 8,B 11,B,11,10,17,3,5,ChaiseRight,Chaise Longue Direita
+298995,25-Sala 8,B 12,B,12,10,19,3,7,ChaiseLeft,Chaise Longue Esquerda
+298996,25-Sala 8,B 13,B,13,10,20,3,8,ChaiseRight,Chaise Longue Direita
+298999,25-Sala 8,A 2,A,2,11,4,2,8,ChaiseLeft,Chaise Longue Esquerda
+299000,25-Sala 8,A 3,A,3,11,5,2,7,ChaiseRight,Chaise Longue Direita
+299001,25-Sala 8,A 4,A,4,11,7,2,5,ChaiseLeft,Chaise Longue Esquerda
+299002,25-Sala 8,A 5,A,5,11,8,2,4,ChaiseRight,Chaise Longue Direita
+299003,25-Sala 8,A 6,A,6,11,10,2,2,ChaiseLeft,Chaise Longue Esquerda
+299004,25-Sala 8,A 7,A,7,11,11,2,1,ChaiseRight,Chaise Longue Direita
+299005,25-Sala 8,A 8,A,8,11,13,2,1,ChaiseLeft,Chaise Longue Esquerda
+299006,25-Sala 8,A 9,A,9,11,14,2,2,ChaiseRight,Chaise Longue Direita
+299007,25-Sala 8,A 10,A,10,11,16,2,4,ChaiseLeft,Chaise Longue Esquerda
+299008,25-Sala 8,A 11,A,11,11,17,2,5,ChaiseRight,Chaise Longue Direita
+299009,25-Sala 8,A 12,A,12,11,19,2,7,ChaiseLeft,Chaise Longue Esquerda
+299010,25-Sala 8,A 13,A,13,11,20,2,8,ChaiseRight,Chaise Longue Direita
+299019,25-Sala 9,F 1,F,1,2,3,8,6,Vip,Vip
+299020,25-Sala 9,F 2,F,2,2,4,8,5,Vip,Vip
+299021,25-Sala 9,F 3,F,3,2,5,8,4,Vip,Vip
+299022,25-Sala 9,F 4,F,4,2,6,8,3,Vip,Vip
+299023,25-Sala 9,F 5,F,5,2,7,8,2,Vip,Vip
+299024,25-Sala 9,F 6,F,6,2,8,8,1,Vip,Vip
+299025,25-Sala 9,F 7,F,7,2,9,8,0,Vip,Vip
+299026,25-Sala 9,F 8,F,8,2,10,8,1,Vip,Vip
+299027,25-Sala 9,F 9,F,9,2,11,8,2,Vip,Vip
+299028,25-Sala 9,F 10,F,10,2,12,8,3,Vip,Vip
+299029,25-Sala 9,F 11,F,11,2,13,8,4,Vip,Vip
+299030,25-Sala 9,F 12,F,12,2,14,8,5,Vip,Vip
+299031,25-Sala 9,F 13,F,13,2,15,8,6,Vip,Vip
+299032,25-Sala 9,F 14,F,14,2,16,8,7,Vip,Vip
+299035,25-Sala 9,E 2,E,2,3,4,7,5,Vip,Vip
+299036,25-Sala 9,E 3,E,3,3,5,7,4,Vip,Vip
+299037,25-Sala 9,E 4,E,4,3,6,7,3,Vip,Vip
+299038,25-Sala 9,E 5,E,5,3,7,7,2,Vip,Vip
+299039,25-Sala 9,E 8,E,8,3,10,7,1,Vip,Vip
+299040,25-Sala 9,E 9,E,9,3,11,7,2,Vip,Vip
+299041,25-Sala 9,E 10,E,10,3,12,7,3,Vip,Vip
+299042,25-Sala 9,E 11,E,11,3,13,7,4,Vip,Vip
+299043,25-Sala 9,E 12,E,12,3,14,7,5,Vip,Vip
+299044,25-Sala 9,E 13,E,13,3,15,7,6,Vip,Vip
+299047,25-Sala 9,D 2,D,2,4,4,6,5,Vip,Vip
+299048,25-Sala 9,D 3,D,3,4,5,6,4,Vip,Vip
+299049,25-Sala 9,D 4,D,4,4,6,6,3,Vip,Vip
+299050,25-Sala 9,D 5,D,5,4,7,6,2,Vip,Vip
+299051,25-Sala 9,D 8,D,8,4,10,6,1,Vip,Vip
+299052,25-Sala 9,D 9,D,9,4,11,6,2,Vip,Vip
+299053,25-Sala 9,D 10,D,10,4,12,6,3,Vip,Vip
+299054,25-Sala 9,D 11,D,11,4,13,6,4,Vip,Vip
+299055,25-Sala 9,D 12,D,12,4,14,6,5,Vip,Vip
+299056,25-Sala 9,D 13,D,13,4,15,6,6,Vip,Vip
+299059,25-Sala 9,C 2,C,2,5,4,5,5,Vip,Vip
+299060,25-Sala 9,C 3,C,3,5,5,5,4,Vip,Vip
+299061,25-Sala 9,C 4,C,4,5,6,5,3,Vip,Vip
+299062,25-Sala 9,C 5,C,5,5,7,5,2,Vip,Vip
+299063,25-Sala 9,C 8,C,8,5,10,5,1,Vip,Vip
+299064,25-Sala 9,C 9,C,9,5,11,5,2,Acompanhante,Acompanhante de Cadeirante
+299065,25-Sala 9,C 10,C,10,5,12,5,3,Cadeirante,Cadeirante
+299066,25-Sala 9,C 12,C,12,5,14,5,5,Cadeirante,Cadeirante
+299067,25-Sala 9,C 13,C,13,5,15,5,6,Acompanhante,Acompanhante de Cadeirante
+299070,25-Sala 9,B 1,B,1,7,2,3,7,ChaiseLeft,Chaise Longue Esquerda
+299071,25-Sala 9,B 2,B,2,7,3,3,6,ChaiseLeft,Chaise Longue Esquerda
+299072,25-Sala 9,B 3,B,3,7,5,3,4,ChaiseLeft,Chaise Longue Esquerda
+299073,25-Sala 9,B 4,B,4,7,6,3,3,ChaiseLeft,Chaise Longue Esquerda
+299074,25-Sala 9,B 5,B,5,7,8,3,1,ChaiseLeft,Chaise Longue Esquerda
+299075,25-Sala 9,B 6,B,6,7,9,3,0,ChaiseLeft,Chaise Longue Esquerda
+299076,25-Sala 9,B 7,B,7,7,11,3,2,ChaiseLeft,Chaise Longue Esquerda
+299077,25-Sala 9,B 8,B,8,7,12,3,3,ChaiseLeft,Chaise Longue Esquerda
+299078,25-Sala 9,B 9,B,9,7,14,3,5,ChaiseLeft,Chaise Longue Esquerda
+299079,25-Sala 9,B 10,B,10,7,15,3,6,ChaiseLeft,Chaise Longue Esquerda
+299082,25-Sala 9,A 1,A,1,8,2,2,7,ChaiseLeft,Chaise Longue Esquerda
+299083,25-Sala 9,A 2,A,2,8,3,2,6,ChaiseLeft,Chaise Longue Esquerda
+299084,25-Sala 9,A 3,A,3,8,5,2,4,ChaiseLeft,Chaise Longue Esquerda
+299085,25-Sala 9,A 4,A,4,8,6,2,3,ChaiseLeft,Chaise Longue Esquerda
+299086,25-Sala 9,A 5,A,5,8,8,2,1,ChaiseLeft,Chaise Longue Esquerda
+299087,25-Sala 9,A 6,A,6,8,9,2,0,ChaiseLeft,Chaise Longue Esquerda
+299088,25-Sala 9,A 7,A,7,8,11,2,2,ChaiseLeft,Chaise Longue Esquerda
+299089,25-Sala 9,A 8,A,8,8,12,2,3,ChaiseLeft,Chaise Longue Esquerda
+299090,25-Sala 9,A 9,A,9,8,14,2,5,ChaiseLeft,Chaise Longue Esquerda
+299091,25-Sala 9,A 10,A,10,8,15,2,6,ChaiseLeft,Chaise Longue Esquerda
+299290,25-Sala 11,I 1,I,1,2,5,11,6,MotionSimulator,Simulador de Movimento
+299291,25-Sala 11,I 2,I,2,2,6,11,6,MotionSimulator,Simulador de Movimento
+299292,25-Sala 11,I 3,I,3,2,7,11,4,MotionSimulator,Simulador de Movimento
+299293,25-Sala 11,I 4,I,4,2,8,11,4,MotionSimulator,Simulador de Movimento
+299294,25-Sala 11,I 5,I,5,2,10,11,2,MotionSimulator,Simulador de Movimento
+299295,25-Sala 11,I 6,I,6,2,11,11,0,MotionSimulator,Simulador de Movimento
+299296,25-Sala 11,I 7,I,7,2,12,11,0,MotionSimulator,Simulador de Movimento
+299297,25-Sala 11,I 8,I,8,2,13,11,2,MotionSimulator,Simulador de Movimento
+299298,25-Sala 11,I 9,I,9,2,15,11,4,MotionSimulator,Simulador de Movimento
+299299,25-Sala 11,I 10,I,10,2,16,11,4,MotionSimulator,Simulador de Movimento
+299300,25-Sala 11,I 11,I,11,2,17,11,6,MotionSimulator,Simulador de Movimento
+299301,25-Sala 11,I 12,I,12,2,18,11,6,MotionSimulator,Simulador de Movimento
+299304,25-Sala 11,H 1,H,1,3,5,10,6,MotionSimulator,Simulador de Movimento
+299305,25-Sala 11,H 2,H,2,3,6,10,6,MotionSimulator,Simulador de Movimento
+299306,25-Sala 11,H 3,H,3,3,7,10,4,MotionSimulator,Simulador de Movimento
+299307,25-Sala 11,H 4,H,4,3,8,10,4,MotionSimulator,Simulador de Movimento
+299308,25-Sala 11,H 5,H,5,3,10,10,2,MotionSimulator,Simulador de Movimento
+299309,25-Sala 11,H 6,H,6,3,11,10,0,MotionSimulator,Simulador de Movimento
+299310,25-Sala 11,H 7,H,7,3,12,10,0,MotionSimulator,Simulador de Movimento
+299311,25-Sala 11,H 8,H,8,3,13,10,2,MotionSimulator,Simulador de Movimento
+299312,25-Sala 11,H 9,H,9,3,15,10,4,MotionSimulator,Simulador de Movimento
+299313,25-Sala 11,H 10,H,10,3,16,10,4,MotionSimulator,Simulador de Movimento
+299314,25-Sala 11,H 11,H,11,3,17,10,6,MotionSimulator,Simulador de Movimento
+299315,25-Sala 11,H 12,H,12,3,18,10,6,MotionSimulator,Simulador de Movimento
+299318,25-Sala 11,G 1,G,1,4,5,9,6,MotionSimulator,Simulador de Movimento
+299319,25-Sala 11,G 2,G,2,4,6,9,6,MotionSimulator,Simulador de Movimento
+299320,25-Sala 11,G 3,G,3,4,7,9,4,MotionSimulator,Simulador de Movimento
+299321,25-Sala 11,G 4,G,4,4,8,9,4,MotionSimulator,Simulador de Movimento
+299322,25-Sala 11,G 5,G,5,4,10,9,2,MotionSimulator,Simulador de Movimento
+299323,25-Sala 11,G 6,G,6,4,11,9,0,MotionSimulator,Simulador de Movimento
+299324,25-Sala 11,G 7,G,7,4,12,9,0,MotionSimulator,Simulador de Movimento
+299325,25-Sala 11,G 8,G,8,4,13,9,2,MotionSimulator,Simulador de Movimento
+299326,25-Sala 11,G 9,G,9,4,15,9,4,MotionSimulator,Simulador de Movimento
+299327,25-Sala 11,G 10,G,10,4,16,9,4,MotionSimulator,Simulador de Movimento
+299328,25-Sala 11,G 11,G,11,4,17,9,6,MotionSimulator,Simulador de Movimento
+299329,25-Sala 11,G 12,G,12,4,18,9,6,MotionSimulator,Simulador de Movimento
+299332,25-Sala 11,F 1,F,1,5,5,8,6,MotionSimulator,Simulador de Movimento
+299333,25-Sala 11,F 2,F,2,5,6,8,6,MotionSimulator,Simulador de Movimento
+299334,25-Sala 11,F 3,F,3,5,7,8,4,MotionSimulator,Simulador de Movimento
+299335,25-Sala 11,F 4,F,4,5,8,8,4,MotionSimulator,Simulador de Movimento
+299336,25-Sala 11,F 5,F,5,5,10,8,2,MotionSimulator,Simulador de Movimento
+299337,25-Sala 11,F 6,F,6,5,11,8,0,MotionSimulator,Simulador de Movimento
+299338,25-Sala 11,F 7,F,7,5,12,8,0,MotionSimulator,Simulador de Movimento
+299339,25-Sala 11,F 8,F,8,5,13,8,2,MotionSimulator,Simulador de Movimento
+299340,25-Sala 11,F 9,F,9,5,15,8,4,MotionSimulator,Simulador de Movimento
+299341,25-Sala 11,F 10,F,10,5,16,8,4,MotionSimulator,Simulador de Movimento
+299342,25-Sala 11,F 11,F,11,5,17,8,6,MotionSimulator,Simulador de Movimento
+299343,25-Sala 11,F 12,F,12,5,18,8,6,MotionSimulator,Simulador de Movimento
+299346,25-Sala 11,E 1,E,1,6,5,7,6,MotionSimulator,Simulador de Movimento
+299347,25-Sala 11,E 2,E,2,6,6,7,6,MotionSimulator,Simulador de Movimento
+299348,25-Sala 11,E 3,E,3,6,7,7,4,MotionSimulator,Simulador de Movimento
+299349,25-Sala 11,E 4,E,4,6,8,7,4,MotionSimulator,Simulador de Movimento
+299350,25-Sala 11,E 5,E,5,6,10,7,2,MotionSimulator,Simulador de Movimento
+299351,25-Sala 11,E 6,E,6,6,11,7,0,MotionSimulator,Simulador de Movimento
+299352,25-Sala 11,E 7,E,7,6,12,7,0,MotionSimulator,Simulador de Movimento
+299353,25-Sala 11,E 8,E,8,6,13,7,2,MotionSimulator,Simulador de Movimento
+299354,25-Sala 11,E 9,E,9,6,15,7,4,MotionSimulator,Simulador de Movimento
+299355,25-Sala 11,E 10,E,10,6,16,7,4,MotionSimulator,Simulador de Movimento
+299356,25-Sala 11,E 11,E,11,6,17,7,6,MotionSimulator,Simulador de Movimento
+299357,25-Sala 11,E 12,E,12,6,18,7,6,MotionSimulator,Simulador de Movimento
+299360,25-Sala 11,D 1,D,1,7,5,6,6,MotionSimulator,Simulador de Movimento
+299361,25-Sala 11,D 2,D,2,7,6,6,6,MotionSimulator,Simulador de Movimento
+299362,25-Sala 11,D 3,D,3,7,7,6,4,MotionSimulator,Simulador de Movimento
+299363,25-Sala 11,D 4,D,4,7,8,6,4,MotionSimulator,Simulador de Movimento
+299364,25-Sala 11,D 5,D,5,7,10,6,2,MotionSimulator,Simulador de Movimento
+299365,25-Sala 11,D 6,D,6,7,11,6,0,MotionSimulator,Simulador de Movimento
+299366,25-Sala 11,D 7,D,7,7,12,6,0,MotionSimulator,Simulador de Movimento
+299367,25-Sala 11,D 8,D,8,7,13,6,2,MotionSimulator,Simulador de Movimento
+299368,25-Sala 11,D 9,D,9,7,15,6,4,MotionSimulator,Simulador de Movimento
+299369,25-Sala 11,D 10,D,10,7,16,6,4,MotionSimulator,Simulador de Movimento
+299370,25-Sala 11,D 11,D,11,7,17,6,6,MotionSimulator,Simulador de Movimento
+299371,25-Sala 11,D 12,D,12,7,18,6,6,MotionSimulator,Simulador de Movimento
+299374,25-Sala 11,PCR  1,PCR,1,8,5,5,6,Cadeirante,Cadeirante
+299375,25-Sala 11,C 1,C,1,8,6,5,6,MotionSimulator,Simulador de Movimento
+299376,25-Sala 11,C 2,C,2,8,7,5,4,MotionSimulator,Simulador de Movimento
+299377,25-Sala 11,C 3,C,3,8,8,5,4,MotionSimulator,Simulador de Movimento
+299378,25-Sala 11,C 4,C,4,8,9,5,2,MotionSimulator,Simulador de Movimento
+299379,25-Sala 11,PCR  2,PCR,2,8,12,5,0,Cadeirante,Cadeirante
+299380,25-Sala 11,C 5,C,5,8,13,5,2,MotionSimulator,Simulador de Movimento
+299381,25-Sala 11,C 6,C,6,8,14,5,2,MotionSimulator,Simulador de Movimento
+299382,25-Sala 11,C 7,C,7,8,15,5,4,MotionSimulator,Simulador de Movimento
+299383,25-Sala 11,C 8,C,8,8,16,5,4,MotionSimulator,Simulador de Movimento
+299384,25-Sala 11,PCR  3,PCR,3,8,17,5,6,Cadeirante,Cadeirante
+299387,25-Sala 11,B 1,B,1,10,2,3,10,MotionSimulator,Simulador de Movimento
+299388,25-Sala 11,B 2,B,2,10,3,3,8,MotionSimulator,Simulador de Movimento
+299389,25-Sala 11,B 3,B,3,10,4,3,8,MotionSimulator,Simulador de Movimento
+299390,25-Sala 11,B 4,B,4,10,5,3,6,MotionSimulator,Simulador de Movimento
+299391,25-Sala 11,B 5,B,5,10,7,3,4,MotionSimulator,Simulador de Movimento
+299392,25-Sala 11,B 6,B,6,10,8,3,4,MotionSimulator,Simulador de Movimento
+299393,25-Sala 11,B 7,B,7,10,9,3,2,MotionSimulator,Simulador de Movimento
+299394,25-Sala 11,B 8,B,8,10,10,3,2,MotionSimulator,Simulador de Movimento
+299395,25-Sala 11,B 9,B,9,10,13,3,2,MotionSimulator,Simulador de Movimento
+299396,25-Sala 11,B 10,B,10,10,14,3,2,MotionSimulator,Simulador de Movimento
+299397,25-Sala 11,B 11,B,11,10,15,3,4,MotionSimulator,Simulador de Movimento
+299398,25-Sala 11,B 12,B,12,10,16,3,4,MotionSimulator,Simulador de Movimento
+299399,25-Sala 11,B 13,B,13,10,18,3,6,MotionSimulator,Simulador de Movimento
+299400,25-Sala 11,B 14,B,14,10,19,3,8,MotionSimulator,Simulador de Movimento
+299401,25-Sala 11,B 15,B,15,10,20,3,8,MotionSimulator,Simulador de Movimento
+299402,25-Sala 11,B 16,B,16,10,21,3,10,MotionSimulator,Simulador de Movimento
+299405,25-Sala 11,A 1,A,1,11,2,2,10,MotionSimulator,Simulador de Movimento
+299406,25-Sala 11,A 2,A,2,11,3,2,8,MotionSimulator,Simulador de Movimento
+299407,25-Sala 11,A 3,A,3,11,4,2,8,MotionSimulator,Simulador de Movimento
+299408,25-Sala 11,A 4,A,4,11,5,2,6,MotionSimulator,Simulador de Movimento
+299409,25-Sala 11,A 5,A,5,11,7,2,4,MotionSimulator,Simulador de Movimento
+299410,25-Sala 11,A 6,A,6,11,8,2,4,MotionSimulator,Simulador de Movimento
+299411,25-Sala 11,A 7,A,7,11,9,2,2,MotionSimulator,Simulador de Movimento
+299412,25-Sala 11,A 8,A,8,11,10,2,2,MotionSimulator,Simulador de Movimento
+299413,25-Sala 11,A 9,A,9,11,13,2,2,MotionSimulator,Simulador de Movimento
+299414,25-Sala 11,A 10,A,10,11,14,2,2,MotionSimulator,Simulador de Movimento
+299415,25-Sala 11,A 11,A,11,11,15,2,4,MotionSimulator,Simulador de Movimento
+299416,25-Sala 11,A 12,A,12,11,16,2,4,MotionSimulator,Simulador de Movimento
+299417,25-Sala 11,A 13,A,13,11,18,2,6,MotionSimulator,Simulador de Movimento
+299418,25-Sala 11,A 14,A,14,11,19,2,8,MotionSimulator,Simulador de Movimento
+299419,25-Sala 11,A 15,A,15,11,20,2,8,MotionSimulator,Simulador de Movimento
+299420,25-Sala 11,A 16,A,16,11,21,2,10,MotionSimulator,Simulador de Movimento
+299431,25-Sala 12,N 2,N,2,2,3,16,9,Casal,Namoradeira Simples
+299432,25-Sala 12,N 3,N,3,2,4,16,8,Casal,Namoradeira Simples
+299433,25-Sala 12,N 4,N,4,2,5,16,7,Casal,Namoradeira Simples
+299434,25-Sala 12,N 5,N,5,2,6,16,6,Casal,Namoradeira Simples
+299435,25-Sala 12,N 6,N,6,2,7,16,5,Casal,Namoradeira Simples
+299436,25-Sala 12,N 7,N,7,2,8,16,4,Casal,Namoradeira Simples
+299437,25-Sala 12,N 8,N,8,2,9,16,3,Casal,Namoradeira Simples
+299438,25-Sala 12,N 9,N,9,2,10,16,2,Casal,Namoradeira Simples
+299439,25-Sala 12,N 10,N,10,2,11,16,1,Casal,Namoradeira Simples
+299440,25-Sala 12,N 11,N,11,2,12,16,0,Casal,Namoradeira Simples
+299441,25-Sala 12,N 12,N,12,2,13,16,1,Casal,Namoradeira Simples
+299442,25-Sala 12,N 13,N,13,2,14,16,2,Casal,Namoradeira Simples
+299443,25-Sala 12,N 14,N,14,2,15,16,3,Casal,Namoradeira Simples
+299444,25-Sala 12,N 15,N,15,2,16,16,4,Casal,Namoradeira Simples
+299445,25-Sala 12,N 16,N,16,2,17,16,5,Casal,Namoradeira Simples
+299446,25-Sala 12,N 17,N,17,2,18,16,6,Casal,Namoradeira Simples
+299447,25-Sala 12,N 18,N,18,2,19,16,7,Casal,Namoradeira Simples
+299448,25-Sala 12,N 19,N,19,2,20,16,8,Casal,Namoradeira Simples
+299451,25-Sala 12,M 2,M,2,3,3,15,9,Casal,Namoradeira Simples
+299452,25-Sala 12,M 3,M,3,3,4,15,8,Casal,Namoradeira Simples
+299453,25-Sala 12,M 4,M,4,3,5,15,7,Casal,Namoradeira Simples
+299454,25-Sala 12,M 5,M,5,3,6,15,6,Casal,Namoradeira Simples
+299455,25-Sala 12,M 6,M,6,3,7,15,5,Casal,Namoradeira Simples
+299456,25-Sala 12,M 7,M,7,3,8,15,4,Casal,Namoradeira Simples
+299457,25-Sala 12,M 8,M,8,3,9,15,3,Casal,Namoradeira Simples
+299458,25-Sala 12,M 9,M,9,3,10,15,2,Casal,Namoradeira Simples
+299459,25-Sala 12,M 10,M,10,3,11,15,1,Casal,Namoradeira Simples
+299460,25-Sala 12,M 11,M,11,3,13,15,1,Casal,Namoradeira Simples
+299461,25-Sala 12,M 12,M,12,3,14,15,2,Casal,Namoradeira Simples
+299462,25-Sala 12,M 13,M,13,3,15,15,3,Casal,Namoradeira Simples
+299463,25-Sala 12,M 14,M,14,3,16,15,4,Casal,Namoradeira Simples
+299464,25-Sala 12,M 15,M,15,3,17,15,5,Casal,Namoradeira Simples
+299467,25-Sala 12,L 1,L,1,4,3,14,9,SuperSeat,SuperSeat
+299468,25-Sala 12,L 2,L,2,4,4,14,8,SuperSeat,SuperSeat
+299469,25-Sala 12,L 3,L,3,4,6,14,6,SuperSeat,SuperSeat
+299470,25-Sala 12,L 4,L,4,4,7,14,5,SuperSeat,SuperSeat
+299471,25-Sala 12,L 5,L,5,4,9,14,3,SuperSeat,SuperSeat
+299472,25-Sala 12,L 6,L,6,4,10,14,2,SuperSeat,SuperSeat
+299473,25-Sala 12,L 7,L,7,4,11,14,1,SuperSeat,SuperSeat
+299474,25-Sala 12,L 8,L,8,4,13,14,1,SuperSeat,SuperSeat
+299475,25-Sala 12,L 9,L,9,4,14,14,2,SuperSeat,SuperSeat
+299476,25-Sala 12,L 10,L,10,4,16,14,4,SuperSeat,SuperSeat
+299477,25-Sala 12,L 11,L,11,4,17,14,5,SuperSeat,SuperSeat
+299480,25-Sala 12,k 1,k,1,5,3,13,9,SuperSeat,SuperSeat
+299481,25-Sala 12,k 2,k,2,5,4,13,8,SuperSeat,SuperSeat
+299482,25-Sala 12,k 3,k,3,5,6,13,6,SuperSeat,SuperSeat
+299483,25-Sala 12,k 4,k,4,5,7,13,5,SuperSeat,SuperSeat
+299484,25-Sala 12,k 5,k,5,5,9,13,3,SuperSeat,SuperSeat
+299485,25-Sala 12,k 6,k,6,5,10,13,2,SuperSeat,SuperSeat
+299486,25-Sala 12,k 7,k,7,5,11,13,1,SuperSeat,SuperSeat
+299487,25-Sala 12,k 8,k,8,5,13,13,1,SuperSeat,SuperSeat
+299488,25-Sala 12,k 9,k,9,5,14,13,2,SuperSeat,SuperSeat
+299489,25-Sala 12,k 10,k,10,5,16,13,4,SuperSeat,SuperSeat
+299490,25-Sala 12,k 11,k,11,5,17,13,5,SuperSeat,SuperSeat
+299493,25-Sala 12,J 2,J,2,6,3,12,9,Obeso,Obeso
+299494,25-Sala 12,J 3,J,3,6,4,12,8,Acompanhante,Acompanhante
+299495,25-Sala 12,J 4,J,4,6,5,12,7,Comum,Normal
+299496,25-Sala 12,J 5,J,5,6,6,12,6,Comum,Normal
+299497,25-Sala 12,J 6,J,6,6,7,12,5,Comum,Normal
+299498,25-Sala 12,J 7,J,7,6,8,12,4,Comum,Normal
+299499,25-Sala 12,J 8,J,8,6,9,12,3,Acompanhante,Acompanhante
+299500,25-Sala 12,J 9,J,9,6,10,12,2,Obeso,Obeso
+299501,25-Sala 12,J 11,J,11,6,13,12,1,Comum,Normal
+299502,25-Sala 12,J 12,J,12,6,14,12,2,Comum,Normal
+299503,25-Sala 12,J 13,J,13,6,15,12,3,Comum,Normal
+299504,25-Sala 12,J 14,J,14,6,16,12,4,Acompanhante,Acompanhante
+299505,25-Sala 12,J 15,J,15,6,17,12,5,Obeso,Obeso
+299508,25-Sala 12,I 1,I,1,7,2,11,10,Comum,Normal
+299509,25-Sala 12,I 2,I,2,7,3,11,9,Comum,Normal
+299510,25-Sala 12,I 3,I,3,7,4,11,8,Comum,Normal
+299511,25-Sala 12,I 4,I,4,7,5,11,7,Comum,Normal
+299512,25-Sala 12,I 5,I,5,7,6,11,6,Comum,Normal
+299513,25-Sala 12,I 6,I,6,7,7,11,5,Comum,Normal
+299514,25-Sala 12,I 7,I,7,7,8,11,4,Comum,Normal
+299515,25-Sala 12,I 8,I,8,7,9,11,3,Acompanhante,Acompanhante
+299516,25-Sala 12,I 9,I,9,7,10,11,2,Cadeirante,Cadeirante
+299517,25-Sala 12,I 12,I,12,7,14,11,2,Cadeirante,Cadeirante
+299518,25-Sala 12,I 13,I,13,7,15,11,3,Acompanhante,Acompanhante
+299519,25-Sala 12,I 14,I,14,7,16,11,4,Comum,Normal
+299520,25-Sala 12,I 15,I,15,7,17,11,5,Comum,Normal
+299521,25-Sala 12,I 16,I,16,7,18,11,6,Comum,Normal
+299524,25-Sala 12,H 1,H,1,9,2,9,10,Comum,Normal
+299525,25-Sala 12,H 2,H,2,9,3,9,9,Comum,Normal
+299526,25-Sala 12,H 3,H,3,9,4,9,8,Comum,Normal
+299527,25-Sala 12,H 4,H,4,9,5,9,7,Comum,Normal
+299528,25-Sala 12,H 5,H,5,9,6,9,6,Comum,Normal
+299529,25-Sala 12,H 6,H,6,9,7,9,5,Comum,Normal
+299530,25-Sala 12,H 7,H,7,9,8,9,4,Comum,Normal
+299531,25-Sala 12,H 8,H,8,9,9,9,3,Comum,Normal
+299532,25-Sala 12,H 9,H,9,9,10,9,2,Comum,Normal
+299533,25-Sala 12,H 10,H,10,9,11,9,1,Comum,Normal
+299534,25-Sala 12,H 11,H,11,9,13,9,1,Comum,Normal
+299535,25-Sala 12,H 12,H,12,9,14,9,2,Comum,Normal
+299536,25-Sala 12,H 13,H,13,9,15,9,3,Comum,Normal
+299537,25-Sala 12,H 14,H,14,9,16,9,4,Comum,Normal
+299538,25-Sala 12,H 15,H,15,9,17,9,5,Comum,Normal
+299539,25-Sala 12,H 16,H,16,9,18,9,6,Comum,Normal
+299540,25-Sala 12,H 17,H,17,9,19,9,7,Comum,Normal
+299541,25-Sala 12,H 18,H,18,9,20,9,8,Comum,Normal
+299542,25-Sala 12,H 19,H,19,9,21,9,9,Comum,Normal
+299543,25-Sala 12,H 20,H,20,9,22,9,10,Comum,Normal
+299546,25-Sala 12,G 1,G,1,10,2,8,10,Comum,Normal
+299547,25-Sala 12,G 2,G,2,10,3,8,9,Comum,Normal
+299548,25-Sala 12,G 3,G,3,10,4,8,8,Comum,Normal
+299549,25-Sala 12,G 4,G,4,10,5,8,7,Comum,Normal
+299550,25-Sala 12,G 5,G,5,10,6,8,6,Comum,Normal
+299551,25-Sala 12,G 6,G,6,10,7,8,5,Comum,Normal
+299552,25-Sala 12,G 7,G,7,10,8,8,4,Comum,Normal
+299553,25-Sala 12,G 8,G,8,10,9,8,3,Comum,Normal
+299554,25-Sala 12,G 9,G,9,10,10,8,2,Comum,Normal
+299555,25-Sala 12,G 10,G,10,10,11,8,1,Comum,Normal
+299556,25-Sala 12,G 11,G,11,10,13,8,1,Comum,Normal
+299557,25-Sala 12,G 12,G,12,10,14,8,2,Comum,Normal
+299558,25-Sala 12,G 13,G,13,10,15,8,3,Comum,Normal
+299559,25-Sala 12,G 14,G,14,10,16,8,4,Comum,Normal
+299560,25-Sala 12,G 15,G,15,10,17,8,5,Comum,Normal
+299561,25-Sala 12,G 16,G,16,10,18,8,6,Comum,Normal
+299562,25-Sala 12,G 17,G,17,10,19,8,7,Comum,Normal
+299563,25-Sala 12,G 18,G,18,10,20,8,8,Comum,Normal
+299564,25-Sala 12,G 19,G,19,10,21,8,9,Comum,Normal
+299565,25-Sala 12,G 20,G,20,10,22,8,10,Comum,Normal
+299568,25-Sala 12,F 1,F,1,11,2,7,10,Comum,Normal
+299569,25-Sala 12,F 2,F,2,11,3,7,9,Comum,Normal
+299570,25-Sala 12,F 3,F,3,11,4,7,8,Comum,Normal
+299571,25-Sala 12,F 4,F,4,11,5,7,7,Comum,Normal
+299572,25-Sala 12,F 5,F,5,11,6,7,6,Comum,Normal
+299573,25-Sala 12,F 6,F,6,11,7,7,5,Comum,Normal
+299574,25-Sala 12,F 7,F,7,11,8,7,4,Comum,Normal
+299575,25-Sala 12,F 8,F,8,11,9,7,3,Comum,Normal
+299576,25-Sala 12,F 9,F,9,11,10,7,2,Comum,Normal
+299577,25-Sala 12,F 10,F,10,11,11,7,1,Comum,Normal
+299578,25-Sala 12,F 11,F,11,11,13,7,1,Comum,Normal
+299579,25-Sala 12,F 12,F,12,11,14,7,2,Comum,Normal
+299580,25-Sala 12,F 13,F,13,11,15,7,3,Comum,Normal
+299581,25-Sala 12,F 14,F,14,11,16,7,4,Comum,Normal
+299582,25-Sala 12,F 15,F,15,11,17,7,5,Comum,Normal
+299583,25-Sala 12,F 16,F,16,11,18,7,6,Comum,Normal
+299584,25-Sala 12,F 17,F,17,11,19,7,7,Comum,Normal
+299585,25-Sala 12,F 18,F,18,11,20,7,8,Comum,Normal
+299586,25-Sala 12,F 19,F,19,11,21,7,9,Comum,Normal
+299587,25-Sala 12,F 20,F,20,11,22,7,10,Comum,Normal
+299590,25-Sala 12,E 1,E,1,12,2,6,10,Comum,Normal
+299591,25-Sala 12,E 2,E,2,12,3,6,9,Comum,Normal
+299592,25-Sala 12,E 3,E,3,12,4,6,8,Comum,Normal
+299593,25-Sala 12,E 4,E,4,12,5,6,7,Comum,Normal
+299594,25-Sala 12,E 5,E,5,12,6,6,6,Comum,Normal
+299595,25-Sala 12,E 6,E,6,12,7,6,5,Comum,Normal
+299596,25-Sala 12,E 7,E,7,12,8,6,4,Comum,Normal
+299597,25-Sala 12,E 8,E,8,12,9,6,3,Comum,Normal
+299598,25-Sala 12,E 9,E,9,12,10,6,2,Comum,Normal
+299599,25-Sala 12,E 10,E,10,12,11,6,1,Comum,Normal
+299600,25-Sala 12,E 11,E,11,12,13,6,1,Comum,Normal
+299601,25-Sala 12,E 12,E,12,12,14,6,2,Comum,Normal
+299602,25-Sala 12,E 13,E,13,12,15,6,3,Comum,Normal
+299603,25-Sala 12,E 14,E,14,12,16,6,4,Comum,Normal
+299604,25-Sala 12,E 15,E,15,12,17,6,5,Comum,Normal
+299605,25-Sala 12,E 16,E,16,12,18,6,6,Comum,Normal
+299606,25-Sala 12,E 17,E,17,12,19,6,7,Comum,Normal
+299607,25-Sala 12,E 18,E,18,12,20,6,8,Comum,Normal
+299608,25-Sala 12,E 19,E,19,12,21,6,9,Comum,Normal
+299609,25-Sala 12,E 20,E,20,12,22,6,10,Comum,Normal
+299612,25-Sala 12,D 1,D,1,13,2,5,10,Comum,Normal
+299613,25-Sala 12,D 2,D,2,13,3,5,9,Comum,Normal
+299614,25-Sala 12,D 3,D,3,13,4,5,8,Comum,Normal
+299615,25-Sala 12,D 4,D,4,13,5,5,7,Comum,Normal
+299616,25-Sala 12,D 5,D,5,13,6,5,6,Comum,Normal
+299617,25-Sala 12,D 6,D,6,13,7,5,5,Comum,Normal
+299618,25-Sala 12,D 7,D,7,13,8,5,4,Comum,Normal
+299619,25-Sala 12,D 8,D,8,13,9,5,3,Comum,Normal
+299620,25-Sala 12,D 9,D,9,13,10,5,2,Comum,Normal
+299621,25-Sala 12,D 10,D,10,13,11,5,1,Comum,Normal
+299622,25-Sala 12,D 11,D,11,13,13,5,1,Comum,Normal
+299623,25-Sala 12,D 12,D,12,13,14,5,2,Comum,Normal
+299624,25-Sala 12,D 13,D,13,13,15,5,3,Comum,Normal
+299625,25-Sala 12,D 14,D,14,13,16,5,4,Comum,Normal
+299626,25-Sala 12,D 15,D,15,13,17,5,5,Comum,Normal
+299627,25-Sala 12,D 16,D,16,13,18,5,6,Comum,Normal
+299628,25-Sala 12,D 17,D,17,13,19,5,7,Comum,Normal
+299629,25-Sala 12,D 18,D,18,13,20,5,8,Comum,Normal
+299630,25-Sala 12,D 19,D,19,13,21,5,9,Comum,Normal
+299631,25-Sala 12,D 20,D,20,13,22,5,10,Comum,Normal
+299634,25-Sala 12,C 1,C,1,14,2,4,10,Comum,Normal
+299635,25-Sala 12,C 2,C,2,14,3,4,9,Comum,Normal
+299636,25-Sala 12,C 3,C,3,14,4,4,8,Comum,Normal
+299637,25-Sala 12,C 4,C,4,14,5,4,7,Comum,Normal
+299638,25-Sala 12,C 5,C,5,14,6,4,6,Comum,Normal
+299639,25-Sala 12,C 6,C,6,14,7,4,5,Comum,Normal
+299640,25-Sala 12,C 7,C,7,14,8,4,4,Comum,Normal
+299641,25-Sala 12,C 8,C,8,14,9,4,3,Comum,Normal
+299642,25-Sala 12,C 9,C,9,14,10,4,2,Comum,Normal
+299643,25-Sala 12,C 10,C,10,14,11,4,1,Comum,Normal
+299644,25-Sala 12,C 11,C,11,14,13,4,1,Comum,Normal
+299645,25-Sala 12,C 12,C,12,14,14,4,2,Comum,Normal
+299646,25-Sala 12,C 13,C,13,14,15,4,3,Comum,Normal
+299647,25-Sala 12,C 14,C,14,14,16,4,4,Comum,Normal
+299648,25-Sala 12,C 15,C,15,14,17,4,5,Comum,Normal
+299649,25-Sala 12,C 16,C,16,14,18,4,6,Comum,Normal
+299650,25-Sala 12,C 17,C,17,14,19,4,7,Comum,Normal
+299651,25-Sala 12,C 18,C,18,14,20,4,8,Comum,Normal
+299652,25-Sala 12,C 19,C,19,14,21,4,9,Comum,Normal
+299653,25-Sala 12,C 20,C,20,14,22,4,10,Comum,Normal
+299656,25-Sala 12,B 1,B,1,15,2,3,10,Comum,Normal
+299657,25-Sala 12,B 2,B,2,15,3,3,9,Comum,Normal
+299658,25-Sala 12,B 3,B,3,15,4,3,8,Comum,Normal
+299659,25-Sala 12,B 4,B,4,15,5,3,7,Comum,Normal
+299660,25-Sala 12,B 5,B,5,15,6,3,6,Comum,Normal
+299661,25-Sala 12,B 6,B,6,15,7,3,5,Comum,Normal
+299662,25-Sala 12,B 7,B,7,15,8,3,4,Comum,Normal
+299663,25-Sala 12,B 8,B,8,15,9,3,3,Comum,Normal
+299664,25-Sala 12,B 9,B,9,15,10,3,2,Comum,Normal
+299665,25-Sala 12,B 10,B,10,15,11,3,1,Comum,Normal
+299666,25-Sala 12,B 11,B,11,15,13,3,1,Comum,Normal
+299667,25-Sala 12,B 12,B,12,15,14,3,2,Comum,Normal
+299668,25-Sala 12,B 13,B,13,15,15,3,3,Comum,Normal
+299669,25-Sala 12,B 14,B,14,15,16,3,4,Comum,Normal
+299670,25-Sala 12,B 15,B,15,15,17,3,5,Comum,Normal
+299671,25-Sala 12,B 16,B,16,15,18,3,6,Comum,Normal
+299672,25-Sala 12,B 17,B,17,15,19,3,7,Comum,Normal
+299673,25-Sala 12,B 18,B,18,15,20,3,8,Comum,Normal
+299674,25-Sala 12,B 19,B,19,15,21,3,9,Comum,Normal
+299675,25-Sala 12,B 20,B,20,15,22,3,10,Comum,Normal
+299678,25-Sala 12,A 1,A,1,16,2,2,10,Comum,Normal
+299679,25-Sala 12,A 2,A,2,16,3,2,9,Comum,Normal
+299680,25-Sala 12,A 3,A,3,16,4,2,8,Comum,Normal
+299681,25-Sala 12,A 4,A,4,16,5,2,7,Comum,Normal
+299682,25-Sala 12,A 5,A,5,16,6,2,6,Comum,Normal
+299683,25-Sala 12,A 6,A,6,16,7,2,5,Comum,Normal
+299684,25-Sala 12,A 7,A,7,16,8,2,4,Comum,Normal
+299685,25-Sala 12,A 8,A,8,16,9,2,3,Comum,Normal
+299686,25-Sala 12,A 9,A,9,16,10,2,2,Comum,Normal
+299687,25-Sala 12,A 10,A,10,16,11,2,1,Comum,Normal
+299688,25-Sala 12,A 11,A,11,16,13,2,1,Comum,Normal
+299689,25-Sala 12,A 12,A,12,16,14,2,2,Comum,Normal
+299690,25-Sala 12,A 13,A,13,16,15,2,3,Comum,Normal
+299691,25-Sala 12,A 14,A,14,16,16,2,4,Comum,Normal
+299692,25-Sala 12,A 15,A,15,16,17,2,5,Comum,Normal
+299693,25-Sala 12,A 16,A,16,16,18,2,6,Comum,Normal
+299694,25-Sala 12,A 17,A,17,16,19,2,7,Comum,Normal
+299695,25-Sala 12,A 18,A,18,16,20,2,8,Comum,Normal
+299696,25-Sala 12,A 19,A,19,16,21,2,9,Comum,Normal
+299697,25-Sala 12,A 20,A,20,16,22,2,10,Comum,Normal
+300117,25-Sala 14,N 4,N,4,2,5,16,7,Casal,Namoradeira Simples
+300118,25-Sala 14,N 5,N,5,2,6,16,6,Casal,Namoradeira Simples
+300119,25-Sala 14,N 6,N,6,2,7,16,5,Casal,Namoradeira Simples
+300120,25-Sala 14,N 7,N,7,2,8,16,4,Casal,Namoradeira Simples
+300121,25-Sala 14,N 8,N,8,2,9,16,3,Casal,Namoradeira Simples
+300122,25-Sala 14,N 9,N,9,2,10,16,2,Casal,Namoradeira Simples
+300123,25-Sala 14,N 10,N,10,2,11,16,1,Casal,Namoradeira Simples
+300124,25-Sala 14,N 11,N,11,2,12,16,0,Casal,Namoradeira Simples
+300125,25-Sala 14,N 12,N,12,2,13,16,1,Casal,Namoradeira Simples
+300126,25-Sala 14,N 13,N,13,2,14,16,2,Casal,Namoradeira Simples
+300127,25-Sala 14,N 14,N,14,2,15,16,3,Casal,Namoradeira Simples
+300128,25-Sala 14,N 15,N,15,2,16,16,4,Casal,Namoradeira Simples
+300129,25-Sala 14,N 16,N,16,2,17,16,5,Casal,Namoradeira Simples
+300130,25-Sala 14,N 17,N,17,2,18,16,6,Casal,Namoradeira Simples
+300131,25-Sala 14,N 18,N,18,2,19,16,7,Casal,Namoradeira Simples
+300132,25-Sala 14,N 19,N,19,2,20,16,8,Casal,Namoradeira Simples
+300133,25-Sala 14,N 20,N,20,2,21,16,9,Casal,Namoradeira Simples
+300134,25-Sala 14,N 21,N,21,2,22,16,10,Casal,Namoradeira Simples
+300137,25-Sala 14,M 6,M,6,3,7,15,5,Casal,Namoradeira Simples
+300138,25-Sala 14,M 7,M,7,3,8,15,4,Casal,Namoradeira Simples
+300139,25-Sala 14,M 8,M,8,3,9,15,3,Casal,Namoradeira Simples
+300140,25-Sala 14,M 9,M,9,3,10,15,2,Casal,Namoradeira Simples
+300141,25-Sala 14,M 10,M,10,3,11,15,1,Casal,Namoradeira Simples
+300142,25-Sala 14,M 11,M,11,3,13,15,1,Casal,Namoradeira Simples
+300143,25-Sala 14,M 12,M,12,3,14,15,2,Casal,Namoradeira Simples
+300144,25-Sala 14,M 13,M,13,3,15,15,3,Casal,Namoradeira Simples
+300145,25-Sala 14,M 14,M,14,3,16,15,4,Casal,Namoradeira Simples
+300146,25-Sala 14,M 15,M,15,3,17,15,5,Casal,Namoradeira Simples
+300147,25-Sala 14,M 16,M,16,3,18,15,6,Casal,Namoradeira Simples
+300148,25-Sala 14,M 17,M,17,3,19,15,7,Casal,Namoradeira Simples
+300149,25-Sala 14,M 18,M,18,3,20,15,8,Casal,Namoradeira Simples
+300150,25-Sala 14,M 19,M,19,3,21,15,9,Casal,Namoradeira Simples
+300153,25-Sala 14,L 5,L,5,4,7,14,5,SuperSeat,SuperSeat
+300154,25-Sala 14,L 6,L,6,4,8,14,4,SuperSeat,SuperSeat
+300155,25-Sala 14,L 7,L,7,4,10,14,2,SuperSeat,SuperSeat
+300156,25-Sala 14,L 8,L,8,4,11,14,1,SuperSeat,SuperSeat
+300157,25-Sala 14,L 9,L,9,4,13,14,1,SuperSeat,SuperSeat
+300158,25-Sala 14,L 10,L,10,4,14,14,2,SuperSeat,SuperSeat
+300159,25-Sala 14,L 11,L,11,4,16,14,4,SuperSeat,SuperSeat
+300160,25-Sala 14,L 12,L,12,4,17,14,5,SuperSeat,SuperSeat
+300161,25-Sala 14,L 13,L,13,4,19,14,7,SuperSeat,SuperSeat
+300162,25-Sala 14,L 14,L,14,4,20,14,8,SuperSeat,SuperSeat
+300165,25-Sala 14,k 5,k,5,5,7,13,5,SuperSeat,SuperSeat
+300166,25-Sala 14,k 6,k,6,5,8,13,4,SuperSeat,SuperSeat
+300167,25-Sala 14,k 7,k,7,5,10,13,2,SuperSeat,SuperSeat
+300168,25-Sala 14,k 8,k,8,5,11,13,1,SuperSeat,SuperSeat
+300169,25-Sala 14,k 9,k,9,5,13,13,1,SuperSeat,SuperSeat
+300170,25-Sala 14,k 10,k,10,5,14,13,2,SuperSeat,SuperSeat
+300171,25-Sala 14,k 11,k,11,5,16,13,4,SuperSeat,SuperSeat
+300172,25-Sala 14,k 12,k,12,5,17,13,5,SuperSeat,SuperSeat
+300173,25-Sala 14,k 13,k,13,5,19,13,7,SuperSeat,SuperSeat
+300174,25-Sala 14,k 14,k,14,5,20,13,8,SuperSeat,SuperSeat
+300177,25-Sala 14,J 6,J,6,6,7,12,5,Obeso,Obeso
+300178,25-Sala 14,J 7,J,7,6,8,12,4,Acompanhante,Acompanhante de Cadeirante
+300179,25-Sala 14,J 8,J,8,6,9,12,3,Comum,Normal
+300180,25-Sala 14,J 9,J,9,6,10,12,2,Comum,Normal
+300181,25-Sala 14,J 10,J,10,6,11,12,1,Comum,Normal
+300182,25-Sala 14,J 12,J,12,6,14,12,2,Obeso,Obeso
+300183,25-Sala 14,J 13,J,13,6,15,12,3,Acompanhante,Acompanhante de Cadeirante
+300184,25-Sala 14,J 14,J,14,6,16,12,4,Comum,Normal
+300185,25-Sala 14,J 15,J,15,6,17,12,5,Comum,Normal
+300186,25-Sala 14,J 16,J,16,6,18,12,6,Comum,Normal
+300187,25-Sala 14,J 17,J,17,6,19,12,7,Comum,Normal
+300188,25-Sala 14,J 18,J,18,6,20,12,8,Acompanhante,Acompanhante de Cadeirante
+300189,25-Sala 14,J 19,J,19,6,21,12,9,Obeso,Obeso
+300192,25-Sala 14,I 5,I,5,7,6,11,6,Comum,Normal
+300193,25-Sala 14,I 6,I,6,7,7,11,5,Comum,Normal
+300194,25-Sala 14,I 7,I,7,7,8,11,4,Comum,Normal
+300195,25-Sala 14,I 8,I,8,7,9,11,3,Acompanhante,Acompanhante de Cadeirante
+300196,25-Sala 14,I 9,I,9,7,10,11,2,Cadeirante,Cadeirante
+300197,25-Sala 14,I 12,I,12,7,14,11,2,Cadeirante,Cadeirante
+300198,25-Sala 14,I 13,I,13,7,15,11,3,Acompanhante,Acompanhante de Cadeirante
+300199,25-Sala 14,I 14,I,14,7,16,11,4,Comum,Normal
+300200,25-Sala 14,I 15,I,15,7,17,11,5,Comum,Normal
+300201,25-Sala 14,I 16,I,16,7,18,11,6,Comum,Normal
+300202,25-Sala 14,I 17,I,17,7,19,11,7,Comum,Normal
+300203,25-Sala 14,I 18,I,18,7,20,11,8,Comum,Normal
+300204,25-Sala 14,I 19,I,19,7,21,11,9,Comum,Normal
+300205,25-Sala 14,I 20,I,20,7,22,11,10,Comum,Normal
+300208,25-Sala 14,H 1,H,1,9,2,9,10,Comum,Normal
+300209,25-Sala 14,H 2,H,2,9,3,9,9,Comum,Normal
+300210,25-Sala 14,H 3,H,3,9,4,9,8,Comum,Normal
+300211,25-Sala 14,H 4,H,4,9,5,9,7,Comum,Normal
+300212,25-Sala 14,H 5,H,5,9,6,9,6,Comum,Normal
+300213,25-Sala 14,H 6,H,6,9,7,9,5,Comum,Normal
+300214,25-Sala 14,H 7,H,7,9,8,9,4,Comum,Normal
+300215,25-Sala 14,H 8,H,8,9,9,9,3,Comum,Normal
+300216,25-Sala 14,H 9,H,9,9,10,9,2,Comum,Normal
+300217,25-Sala 14,H 10,H,10,9,11,9,1,Comum,Normal
+300218,25-Sala 14,H 11,H,11,9,13,9,1,Comum,Normal
+300219,25-Sala 14,H 12,H,12,9,14,9,2,Comum,Normal
+300220,25-Sala 14,H 13,H,13,9,15,9,3,Comum,Normal
+300221,25-Sala 14,H 14,H,14,9,16,9,4,Comum,Normal
+300222,25-Sala 14,H 15,H,15,9,17,9,5,Comum,Normal
+300223,25-Sala 14,H 16,H,16,9,18,9,6,Comum,Normal
+300224,25-Sala 14,H 17,H,17,9,19,9,7,Comum,Normal
+300225,25-Sala 14,H 18,H,18,9,20,9,8,Comum,Normal
+300226,25-Sala 14,H 19,H,19,9,21,9,9,Comum,Normal
+300227,25-Sala 14,H 20,H,20,9,22,9,10,Comum,Normal
+300230,25-Sala 14,G 1,G,1,10,2,8,10,Comum,Normal
+300231,25-Sala 14,G 2,G,2,10,3,8,9,Comum,Normal
+300232,25-Sala 14,G 3,G,3,10,4,8,8,Comum,Normal
+300233,25-Sala 14,G 4,G,4,10,5,8,7,Comum,Normal
+300234,25-Sala 14,G 5,G,5,10,6,8,6,Comum,Normal
+300235,25-Sala 14,G 6,G,6,10,7,8,5,Comum,Normal
+300236,25-Sala 14,G 7,G,7,10,8,8,4,Comum,Normal
+300237,25-Sala 14,G 8,G,8,10,9,8,3,Comum,Normal
+300238,25-Sala 14,G 9,G,9,10,10,8,2,Comum,Normal
+300239,25-Sala 14,G 10,G,10,10,11,8,1,Comum,Normal
+300240,25-Sala 14,G 11,G,11,10,13,8,1,Comum,Normal
+300241,25-Sala 14,G 12,G,12,10,14,8,2,Comum,Normal
+300242,25-Sala 14,G 13,G,13,10,15,8,3,Comum,Normal
+300243,25-Sala 14,G 14,G,14,10,16,8,4,Comum,Normal
+300244,25-Sala 14,G 15,G,15,10,17,8,5,Comum,Normal
+300245,25-Sala 14,G 16,G,16,10,18,8,6,Comum,Normal
+300246,25-Sala 14,G 17,G,17,10,19,8,7,Comum,Normal
+300247,25-Sala 14,G 18,G,18,10,20,8,8,Comum,Normal
+300248,25-Sala 14,G 19,G,19,10,21,8,9,Comum,Normal
+300249,25-Sala 14,G 20,G,20,10,22,8,10,Comum,Normal
+300252,25-Sala 14,F 1,F,1,11,2,7,10,Comum,Normal
+300253,25-Sala 14,F 2,F,2,11,3,7,9,Comum,Normal
+300254,25-Sala 14,F 3,F,3,11,4,7,8,Comum,Normal
+300255,25-Sala 14,F 4,F,4,11,5,7,7,Comum,Normal
+300256,25-Sala 14,F 5,F,5,11,6,7,6,Comum,Normal
+300257,25-Sala 14,F 6,F,6,11,7,7,5,Comum,Normal
+300258,25-Sala 14,F 7,F,7,11,8,7,4,Comum,Normal
+300259,25-Sala 14,F 8,F,8,11,9,7,3,Comum,Normal
+300260,25-Sala 14,F 9,F,9,11,10,7,2,Comum,Normal
+300261,25-Sala 14,F 10,F,10,11,11,7,1,Comum,Normal
+300262,25-Sala 14,F 11,F,11,11,13,7,1,Comum,Normal
+300263,25-Sala 14,F 12,F,12,11,14,7,2,Comum,Normal
+300264,25-Sala 14,F 13,F,13,11,15,7,3,Comum,Normal
+300265,25-Sala 14,F 14,F,14,11,16,7,4,Comum,Normal
+300266,25-Sala 14,F 15,F,15,11,17,7,5,Comum,Normal
+300267,25-Sala 14,F 16,F,16,11,18,7,6,Comum,Normal
+300268,25-Sala 14,F 17,F,17,11,19,7,7,Comum,Normal
+300269,25-Sala 14,F 18,F,18,11,20,7,8,Comum,Normal
+300270,25-Sala 14,F 19,F,19,11,21,7,9,Comum,Normal
+300271,25-Sala 14,F 20,F,20,11,22,7,10,Comum,Normal
+300274,25-Sala 14,E 1,E,1,12,2,6,10,Comum,Normal
+300275,25-Sala 14,E 2,E,2,12,3,6,9,Comum,Normal
+300276,25-Sala 14,E 3,E,3,12,4,6,8,Comum,Normal
+300277,25-Sala 14,E 4,E,4,12,5,6,7,Comum,Normal
+300278,25-Sala 14,E 5,E,5,12,6,6,6,Comum,Normal
+300279,25-Sala 14,E 6,E,6,12,7,6,5,Comum,Normal
+300280,25-Sala 14,E 7,E,7,12,8,6,4,Comum,Normal
+300281,25-Sala 14,E 8,E,8,12,9,6,3,Comum,Normal
+300282,25-Sala 14,E 9,E,9,12,10,6,2,Comum,Normal
+300283,25-Sala 14,E 10,E,10,12,11,6,1,Comum,Normal
+300284,25-Sala 14,E 11,E,11,12,13,6,1,Comum,Normal
+300285,25-Sala 14,E 12,E,12,12,14,6,2,Comum,Normal
+300286,25-Sala 14,E 13,E,13,12,15,6,3,Comum,Normal
+300287,25-Sala 14,E 14,E,14,12,16,6,4,Comum,Normal
+300288,25-Sala 14,E 15,E,15,12,17,6,5,Comum,Normal
+300289,25-Sala 14,E 16,E,16,12,18,6,6,Comum,Normal
+300290,25-Sala 14,E 17,E,17,12,19,6,7,Comum,Normal
+300291,25-Sala 14,E 18,E,18,12,20,6,8,Comum,Normal
+300292,25-Sala 14,E 19,E,19,12,21,6,9,Comum,Normal
+300293,25-Sala 14,E 20,E,20,12,22,6,10,Comum,Normal
+300296,25-Sala 14,D 1,D,1,13,2,5,10,Comum,Normal
+300297,25-Sala 14,D 2,D,2,13,3,5,9,Comum,Normal
+300298,25-Sala 14,D 3,D,3,13,4,5,8,Comum,Normal
+300299,25-Sala 14,D 4,D,4,13,5,5,7,Comum,Normal
+300300,25-Sala 14,D 5,D,5,13,6,5,6,Comum,Normal
+300301,25-Sala 14,D 6,D,6,13,7,5,5,Comum,Normal
+300302,25-Sala 14,D 7,D,7,13,8,5,4,Comum,Normal
+300303,25-Sala 14,D 8,D,8,13,9,5,3,Comum,Normal
+300304,25-Sala 14,D 9,D,9,13,10,5,2,Comum,Normal
+300305,25-Sala 14,D 10,D,10,13,11,5,1,Comum,Normal
+300306,25-Sala 14,D 11,D,11,13,13,5,1,Comum,Normal
+300307,25-Sala 14,D 12,D,12,13,14,5,2,Comum,Normal
+300308,25-Sala 14,D 13,D,13,13,15,5,3,Comum,Normal
+300309,25-Sala 14,D 14,D,14,13,16,5,4,Comum,Normal
+300310,25-Sala 14,D 15,D,15,13,17,5,5,Comum,Normal
+300311,25-Sala 14,D 16,D,16,13,18,5,6,Comum,Normal
+300312,25-Sala 14,D 17,D,17,13,19,5,7,Comum,Normal
+300313,25-Sala 14,D 18,D,18,13,20,5,8,Comum,Normal
+300314,25-Sala 14,D 19,D,19,13,21,5,9,Comum,Normal
+300315,25-Sala 14,D 20,D,20,13,22,5,10,Comum,Normal
+300318,25-Sala 14,C 1,C,1,14,2,4,10,Comum,Normal
+300319,25-Sala 14,C 2,C,2,14,3,4,9,Comum,Normal
+300320,25-Sala 14,C 3,C,3,14,4,4,8,Comum,Normal
+300321,25-Sala 14,C 4,C,4,14,5,4,7,Comum,Normal
+300322,25-Sala 14,C 5,C,5,14,6,4,6,Comum,Normal
+300323,25-Sala 14,C 6,C,6,14,7,4,5,Comum,Normal
+300324,25-Sala 14,C 7,C,7,14,8,4,4,Comum,Normal
+300325,25-Sala 14,C 8,C,8,14,9,4,3,Comum,Normal
+300326,25-Sala 14,C 9,C,9,14,10,4,2,Comum,Normal
+300327,25-Sala 14,C 10,C,10,14,11,4,1,Comum,Normal
+300328,25-Sala 14,C 11,C,11,14,13,4,1,Comum,Normal
+300329,25-Sala 14,C 12,C,12,14,14,4,2,Comum,Normal
+300330,25-Sala 14,C 13,C,13,14,15,4,3,Comum,Normal
+300331,25-Sala 14,C 14,C,14,14,16,4,4,Comum,Normal
+300332,25-Sala 14,C 15,C,15,14,17,4,5,Comum,Normal
+300333,25-Sala 14,C 16,C,16,14,18,4,6,Comum,Normal
+300334,25-Sala 14,C 17,C,17,14,19,4,7,Comum,Normal
+300335,25-Sala 14,C 18,C,18,14,20,4,8,Comum,Normal
+300336,25-Sala 14,C 19,C,19,14,21,4,9,Comum,Normal
+300337,25-Sala 14,C 20,C,20,14,22,4,10,Comum,Normal
+300340,25-Sala 14,B 1,B,1,15,2,3,10,Comum,Normal
+300341,25-Sala 14,B 2,B,2,15,3,3,9,Comum,Normal
+300342,25-Sala 14,B 3,B,3,15,4,3,8,Comum,Normal
+300343,25-Sala 14,B 4,B,4,15,5,3,7,Comum,Normal
+300344,25-Sala 14,B 5,B,5,15,6,3,6,Comum,Normal
+300345,25-Sala 14,B 6,B,6,15,7,3,5,Comum,Normal
+300346,25-Sala 14,B 7,B,7,15,8,3,4,Comum,Normal
+300347,25-Sala 14,B 8,B,8,15,9,3,3,Comum,Normal
+300348,25-Sala 14,B 9,B,9,15,10,3,2,Comum,Normal
+300349,25-Sala 14,B 10,B,10,15,11,3,1,Comum,Normal
+300350,25-Sala 14,B 11,B,11,15,13,3,1,Comum,Normal
+300351,25-Sala 14,B 12,B,12,15,14,3,2,Comum,Normal
+300352,25-Sala 14,B 13,B,13,15,15,3,3,Comum,Normal
+300353,25-Sala 14,B 14,B,14,15,16,3,4,Comum,Normal
+300354,25-Sala 14,B 15,B,15,15,17,3,5,Comum,Normal
+300355,25-Sala 14,B 16,B,16,15,18,3,6,Comum,Normal
+300356,25-Sala 14,B 17,B,17,15,19,3,7,Comum,Normal
+300357,25-Sala 14,B 18,B,18,15,20,3,8,Comum,Normal
+300358,25-Sala 14,B 19,B,19,15,21,3,9,Comum,Normal
+300359,25-Sala 14,B 20,B,20,15,22,3,10,Comum,Normal
+300362,25-Sala 14,A 1,A,1,16,2,2,10,Comum,Normal
+300363,25-Sala 14,A 2,A,2,16,3,2,9,Comum,Normal
+300364,25-Sala 14,A 3,A,3,16,4,2,8,Comum,Normal
+300365,25-Sala 14,A 4,A,4,16,5,2,7,Comum,Normal
+300366,25-Sala 14,A 5,A,5,16,6,2,6,Comum,Normal
+300367,25-Sala 14,A 6,A,6,16,7,2,5,Comum,Normal
+300368,25-Sala 14,A 7,A,7,16,8,2,4,Comum,Normal
+300369,25-Sala 14,A 8,A,8,16,9,2,3,Comum,Normal
+300370,25-Sala 14,A 9,A,9,16,10,2,2,Comum,Normal
+300371,25-Sala 14,A 10,A,10,16,11,2,1,Comum,Normal
+300372,25-Sala 14,A 11,A,11,16,13,2,1,Comum,Normal
+300373,25-Sala 14,A 12,A,12,16,14,2,2,Comum,Normal
+300374,25-Sala 14,A 13,A,13,16,15,2,3,Comum,Normal
+300375,25-Sala 14,A 14,A,14,16,16,2,4,Comum,Normal
+300376,25-Sala 14,A 15,A,15,16,17,2,5,Comum,Normal
+300377,25-Sala 14,A 16,A,16,16,18,2,6,Comum,Normal
+300378,25-Sala 14,A 17,A,17,16,19,2,7,Comum,Normal
+300379,25-Sala 14,A 18,A,18,16,20,2,8,Comum,Normal
+300380,25-Sala 14,A 19,A,19,16,21,2,9,Comum,Normal
+300381,25-Sala 14,A 20,A,20,16,22,2,10,Comum,Normal
+300389,25-Sala 15,M 2,M,2,2,3,15,8,Casal,Namoradeira Simples
+300390,25-Sala 15,M 3,M,3,2,4,15,8,Casal,Namoradeira Simples
+300391,25-Sala 15,M 4,M,4,2,5,15,6,Casal,Namoradeira Simples
+300392,25-Sala 15,M 5,M,5,2,6,15,6,Casal,Namoradeira Simples
+300393,25-Sala 15,M 6,M,6,2,7,15,4,Casal,Namoradeira Simples
+300394,25-Sala 15,M 7,M,7,2,8,15,4,Casal,Namoradeira Simples
+300395,25-Sala 15,M 8,M,8,2,9,15,2,Casal,Namoradeira Simples
+300396,25-Sala 15,M 9,M,9,2,10,15,2,Casal,Namoradeira Simples
+300397,25-Sala 15,M 10,M,10,2,11,15,0,Casal,Namoradeira Simples
+300398,25-Sala 15,M 11,M,11,2,12,15,0,Casal,Namoradeira Simples
+300399,25-Sala 15,M 12,M,12,2,13,15,2,Casal,Namoradeira Simples
+300400,25-Sala 15,M 13,M,13,2,14,15,2,Casal,Namoradeira Simples
+300401,25-Sala 15,M 14,M,14,2,15,15,4,Casal,Namoradeira Simples
+300402,25-Sala 15,M 15,M,15,2,16,15,4,Casal,Namoradeira Simples
+300403,25-Sala 15,M 16,M,16,2,17,15,6,Casal,Namoradeira Simples
+300404,25-Sala 15,M 17,M,17,2,18,15,6,Casal,Namoradeira Simples
+300405,25-Sala 15,M 18,M,18,2,19,15,8,Casal,Namoradeira Simples
+300408,25-Sala 15,L 2,L,2,3,3,14,8,Casal,Namoradeira Simples
+300409,25-Sala 15,L 3,L,3,3,4,14,8,Casal,Namoradeira Simples
+300410,25-Sala 15,L 4,L,4,3,5,14,6,Casal,Namoradeira Simples
+300411,25-Sala 15,L 5,L,5,3,6,14,6,Casal,Namoradeira Simples
+300412,25-Sala 15,L 6,L,6,3,7,14,4,Casal,Namoradeira Simples
+300413,25-Sala 15,L 7,L,7,3,8,14,4,Casal,Namoradeira Simples
+300414,25-Sala 15,L 8,L,8,3,9,14,2,Casal,Namoradeira Simples
+300415,25-Sala 15,L 9,L,9,3,10,14,2,Casal,Namoradeira Simples
+300416,25-Sala 15,L 10,L,10,3,12,14,0,Casal,Namoradeira Simples
+300417,25-Sala 15,L 11,L,11,3,13,14,2,Casal,Namoradeira Simples
+300418,25-Sala 15,L 12,L,12,3,14,14,2,Casal,Namoradeira Simples
+300419,25-Sala 15,L 13,L,13,3,15,14,4,Casal,Namoradeira Simples
+300420,25-Sala 15,L 14,L,14,3,16,14,4,Casal,Namoradeira Simples
+300423,25-Sala 15,k 1,k,1,4,2,13,10,Comum,Normal
+300424,25-Sala 15,k 2,k,2,4,3,13,8,Comum,Normal
+300425,25-Sala 15,k 3,k,3,4,4,13,8,Comum,Normal
+300426,25-Sala 15,k 4,k,4,4,5,13,6,Comum,Normal
+300427,25-Sala 15,k 5,k,5,4,6,13,6,Comum,Normal
+300428,25-Sala 15,k 6,k,6,4,7,13,4,Comum,Normal
+300429,25-Sala 15,k 7,k,7,4,8,13,4,Comum,Normal
+300430,25-Sala 15,k 8,k,8,4,9,13,2,Comum,Normal
+300431,25-Sala 15,k 9,k,9,4,10,13,2,Comum,Normal
+300432,25-Sala 15,k 10,k,10,4,12,13,0,Comum,Normal
+300433,25-Sala 15,k 11,k,11,4,13,13,2,Comum,Normal
+300434,25-Sala 15,k 12,k,12,4,14,13,2,Comum,Normal
+300435,25-Sala 15,k 13,k,13,4,15,13,4,Comum,Normal
+300436,25-Sala 15,k 14,k,14,4,16,13,4,Comum,Normal
+300437,25-Sala 15,k 15,k,15,4,17,13,6,Comum,Normal
+300440,25-Sala 15,J 1,J,1,5,2,12,10,SuperSeat,SuperSeat
+300441,25-Sala 15,J 2,J,2,5,3,12,8,SuperSeat,SuperSeat
+300442,25-Sala 15,J 3,J,3,5,5,12,6,SuperSeat,SuperSeat
+300443,25-Sala 15,J 4,J,4,5,6,12,6,SuperSeat,SuperSeat
+300444,25-Sala 15,J 5,J,5,5,8,12,4,SuperSeat,SuperSeat
+300445,25-Sala 15,J 6,J,6,5,9,12,2,SuperSeat,SuperSeat
+300446,25-Sala 15,J 7,J,7,5,12,12,0,SuperSeat,SuperSeat
+300447,25-Sala 15,J 8,J,8,5,13,12,2,SuperSeat,SuperSeat
+300448,25-Sala 15,J 9,J,9,5,15,12,4,SuperSeat,SuperSeat
+300449,25-Sala 15,J 10,J,10,5,16,12,4,SuperSeat,SuperSeat
+300452,25-Sala 15,I 1,I,1,6,2,11,10,SuperSeat,SuperSeat
+300453,25-Sala 15,I 2,I,2,6,3,11,8,SuperSeat,SuperSeat
+300454,25-Sala 15,I 3,I,3,6,5,11,6,SuperSeat,SuperSeat
+300455,25-Sala 15,I 4,I,4,6,6,11,6,SuperSeat,SuperSeat
+300456,25-Sala 15,I 5,I,5,6,8,11,4,SuperSeat,SuperSeat
+300457,25-Sala 15,I 6,I,6,6,9,11,2,SuperSeat,SuperSeat
+300458,25-Sala 15,I 7,I,7,6,12,11,0,SuperSeat,SuperSeat
+300459,25-Sala 15,I 8,I,8,6,13,11,2,SuperSeat,SuperSeat
+300460,25-Sala 15,I 9,I,9,6,15,11,4,SuperSeat,SuperSeat
+300461,25-Sala 15,I 10,I,10,6,16,11,4,SuperSeat,SuperSeat
+300464,25-Sala 15,H 2,H,2,7,3,10,8,Obeso,Obeso
+300465,25-Sala 15,H 3,H,3,7,4,10,8,Acompanhante,Acompanhante
+300466,25-Sala 15,H 4,H,4,7,5,10,6,Comum,Normal
+300467,25-Sala 15,H 5,H,5,7,6,10,6,Comum,Normal
+300468,25-Sala 15,H 6,H,6,7,7,10,4,Comum,Normal
+300469,25-Sala 15,H 7,H,7,7,8,10,4,Acompanhante,Acompanhante
+300470,25-Sala 15,H 8,H,8,7,9,10,2,Obeso,Obeso
+300471,25-Sala 15,H 10,H,10,7,12,10,0,Comum,Normal
+300472,25-Sala 15,H 11,H,11,7,13,10,2,Comum,Normal
+300473,25-Sala 15,H 12,H,12,7,14,10,2,Comum,Normal
+300474,25-Sala 15,H 13,H,13,7,15,10,4,Acompanhante,Acompanhante
+300475,25-Sala 15,H 14,H,14,7,16,10,4,Obeso,Obeso
+300478,25-Sala 15,G 1,G,1,8,2,9,10,Comum,Normal
+300479,25-Sala 15,G 2,G,2,8,3,9,8,Comum,Normal
+300480,25-Sala 15,G 3,G,3,8,4,9,8,Comum,Normal
+300481,25-Sala 15,G 4,G,4,8,5,9,6,Comum,Normal
+300482,25-Sala 15,G 5,G,5,8,6,9,6,Comum,Normal
+300483,25-Sala 15,G 6,G,6,8,7,9,4,Comum,Normal
+300484,25-Sala 15,G 7,G,7,8,8,9,4,Acompanhante,Acompanhante
+300485,25-Sala 15,G 8,G,8,8,9,9,2,Cadeirante,Cadeirante
+300486,25-Sala 15,G 11,G,11,8,13,9,2,Cadeirante,Cadeirante
+300487,25-Sala 15,G 12,G,12,8,14,9,2,Acompanhante,Acompanhante
+300488,25-Sala 15,G 13,G,13,8,15,9,4,Comum,Normal
+300489,25-Sala 15,G 14,G,14,8,16,9,4,Comum,Normal
+300490,25-Sala 15,G 15,G,15,8,17,9,6,Comum,Normal
+300493,25-Sala 15,F 1,F,1,10,2,7,10,Comum,Normal
+300494,25-Sala 15,F 2,F,2,10,3,7,8,Comum,Normal
+300495,25-Sala 15,F 3,F,3,10,4,7,8,Comum,Normal
+300496,25-Sala 15,F 4,F,4,10,5,7,6,Comum,Normal
+300497,25-Sala 15,F 5,F,5,10,6,7,6,Comum,Normal
+300498,25-Sala 15,F 6,F,6,10,7,7,4,Comum,Normal
+300499,25-Sala 15,F 7,F,7,10,8,7,4,Comum,Normal
+300500,25-Sala 15,F 8,F,8,10,9,7,2,Comum,Normal
+300501,25-Sala 15,F 9,F,9,10,10,7,2,Comum,Normal
+300502,25-Sala 15,F 10,F,10,10,12,7,0,Comum,Normal
+300503,25-Sala 15,F 11,F,11,10,13,7,2,Comum,Normal
+300504,25-Sala 15,F 12,F,12,10,14,7,2,Comum,Normal
+300505,25-Sala 15,F 13,F,13,10,15,7,4,Comum,Normal
+300506,25-Sala 15,F 14,F,14,10,16,7,4,Comum,Normal
+300507,25-Sala 15,F 15,F,15,10,17,7,6,Comum,Normal
+300508,25-Sala 15,F 16,F,16,10,18,7,6,Comum,Normal
+300509,25-Sala 15,F 17,F,17,10,19,7,8,Comum,Normal
+300510,25-Sala 15,F 18,F,18,10,20,7,8,Comum,Normal
+300511,25-Sala 15,F 19,F,19,10,21,7,10,Comum,Normal
+300514,25-Sala 15,E 1,E,1,11,2,6,10,Comum,Normal
+300515,25-Sala 15,E 2,E,2,11,3,6,8,Comum,Normal
+300516,25-Sala 15,E 3,E,3,11,4,6,8,Comum,Normal
+300517,25-Sala 15,E 4,E,4,11,5,6,6,Comum,Normal
+300518,25-Sala 15,E 5,E,5,11,6,6,6,Comum,Normal
+300519,25-Sala 15,E 6,E,6,11,7,6,4,Comum,Normal
+300520,25-Sala 15,E 7,E,7,11,8,6,4,Comum,Normal
+300521,25-Sala 15,E 8,E,8,11,9,6,2,Comum,Normal
+300522,25-Sala 15,E 9,E,9,11,10,6,2,Comum,Normal
+300523,25-Sala 15,E 10,E,10,11,12,6,0,Comum,Normal
+300524,25-Sala 15,E 11,E,11,11,13,6,2,Comum,Normal
+300525,25-Sala 15,E 12,E,12,11,14,6,2,Comum,Normal
+300526,25-Sala 15,E 13,E,13,11,15,6,4,Comum,Normal
+300527,25-Sala 15,E 14,E,14,11,16,6,4,Comum,Normal
+300528,25-Sala 15,E 15,E,15,11,17,6,6,Comum,Normal
+300529,25-Sala 15,E 16,E,16,11,18,6,6,Comum,Normal
+300530,25-Sala 15,E 17,E,17,11,19,6,8,Comum,Normal
+300531,25-Sala 15,E 18,E,18,11,20,6,8,Comum,Normal
+300532,25-Sala 15,E 19,E,19,11,21,6,10,Comum,Normal
+300535,25-Sala 15,D 1,D,1,12,2,5,10,Comum,Normal
+300536,25-Sala 15,D 2,D,2,12,3,5,8,Comum,Normal
+300537,25-Sala 15,D 3,D,3,12,4,5,8,Comum,Normal
+300538,25-Sala 15,D 4,D,4,12,5,5,6,Comum,Normal
+300539,25-Sala 15,D 5,D,5,12,6,5,6,Comum,Normal
+300540,25-Sala 15,D 6,D,6,12,7,5,4,Comum,Normal
+300541,25-Sala 15,D 7,D,7,12,8,5,4,Comum,Normal
+300542,25-Sala 15,D 8,D,8,12,9,5,2,Comum,Normal
+300543,25-Sala 15,D 9,D,9,12,10,5,2,Comum,Normal
+300544,25-Sala 15,D 10,D,10,12,12,5,0,Comum,Normal
+300545,25-Sala 15,D 11,D,11,12,13,5,2,Comum,Normal
+300546,25-Sala 15,D 12,D,12,12,14,5,2,Comum,Normal
+300547,25-Sala 15,D 13,D,13,12,15,5,4,Comum,Normal
+300548,25-Sala 15,D 14,D,14,12,16,5,4,Comum,Normal
+300549,25-Sala 15,D 15,D,15,12,17,5,6,Comum,Normal
+300550,25-Sala 15,D 16,D,16,12,18,5,6,Comum,Normal
+300551,25-Sala 15,D 17,D,17,12,19,5,8,Comum,Normal
+300552,25-Sala 15,D 18,D,18,12,20,5,8,Comum,Normal
+300553,25-Sala 15,D 19,D,19,12,21,5,10,Comum,Normal
+300556,25-Sala 15,C 1,C,1,13,2,4,10,Comum,Normal
+300557,25-Sala 15,C 2,C,2,13,3,4,8,Comum,Normal
+300558,25-Sala 15,C 3,C,3,13,4,4,8,Comum,Normal
+300559,25-Sala 15,C 4,C,4,13,5,4,6,Comum,Normal
+300560,25-Sala 15,C 5,C,5,13,6,4,6,Comum,Normal
+300561,25-Sala 15,C 6,C,6,13,7,4,4,Comum,Normal
+300562,25-Sala 15,C 7,C,7,13,8,4,4,Comum,Normal
+300563,25-Sala 15,C 8,C,8,13,9,4,2,Comum,Normal
+300564,25-Sala 15,C 9,C,9,13,10,4,2,Comum,Normal
+300565,25-Sala 15,C 10,C,10,13,12,4,0,Comum,Normal
+300566,25-Sala 15,C 11,C,11,13,13,4,2,Comum,Normal
+300567,25-Sala 15,C 12,C,12,13,14,4,2,Comum,Normal
+300568,25-Sala 15,C 13,C,13,13,15,4,4,Comum,Normal
+300569,25-Sala 15,C 14,C,14,13,16,4,4,Comum,Normal
+300570,25-Sala 15,C 15,C,15,13,17,4,6,Comum,Normal
+300571,25-Sala 15,C 16,C,16,13,18,4,6,Comum,Normal
+300572,25-Sala 15,C 17,C,17,13,19,4,8,Comum,Normal
+300573,25-Sala 15,C 18,C,18,13,20,4,8,Comum,Normal
+300574,25-Sala 15,C 19,C,19,13,21,4,10,Comum,Normal
+300577,25-Sala 15,B 1,B,1,14,2,3,10,Comum,Normal
+300578,25-Sala 15,B 2,B,2,14,3,3,8,Comum,Normal
+300579,25-Sala 15,B 3,B,3,14,4,3,8,Comum,Normal
+300580,25-Sala 15,B 4,B,4,14,5,3,6,Comum,Normal
+300581,25-Sala 15,B 5,B,5,14,6,3,6,Comum,Normal
+300582,25-Sala 15,B 6,B,6,14,7,3,4,Comum,Normal
+300583,25-Sala 15,B 7,B,7,14,8,3,4,Comum,Normal
+300584,25-Sala 15,B 8,B,8,14,9,3,2,Comum,Normal
+300585,25-Sala 15,B 9,B,9,14,10,3,2,Comum,Normal
+300586,25-Sala 15,B 10,B,10,14,12,3,0,Comum,Normal
+300587,25-Sala 15,B 11,B,11,14,13,3,2,Comum,Normal
+300588,25-Sala 15,B 12,B,12,14,14,3,2,Comum,Normal
+300589,25-Sala 15,B 13,B,13,14,15,3,4,Comum,Normal
+300590,25-Sala 15,B 14,B,14,14,16,3,4,Comum,Normal
+300591,25-Sala 15,B 15,B,15,14,17,3,6,Comum,Normal
+300592,25-Sala 15,B 16,B,16,14,18,3,6,Comum,Normal
+300593,25-Sala 15,B 17,B,17,14,19,3,8,Comum,Normal
+300594,25-Sala 15,B 18,B,18,14,20,3,8,Comum,Normal
+300595,25-Sala 15,B 19,B,19,14,21,3,10,Comum,Normal
+300598,25-Sala 15,A 1,A,1,15,2,2,10,Comum,Normal
+300599,25-Sala 15,A 2,A,2,15,3,2,8,Comum,Normal
+300600,25-Sala 15,A 3,A,3,15,4,2,8,Comum,Normal
+300601,25-Sala 15,A 4,A,4,15,5,2,6,Comum,Normal
+300602,25-Sala 15,A 5,A,5,15,6,2,6,Comum,Normal
+300603,25-Sala 15,A 6,A,6,15,7,2,4,Comum,Normal
+300604,25-Sala 15,A 7,A,7,15,8,2,4,Comum,Normal
+300605,25-Sala 15,A 8,A,8,15,9,2,2,Comum,Normal
+300606,25-Sala 15,A 9,A,9,15,10,2,2,Comum,Normal
+300607,25-Sala 15,A 10,A,10,15,12,2,0,Comum,Normal
+300608,25-Sala 15,A 11,A,11,15,13,2,2,Comum,Normal
+300609,25-Sala 15,A 12,A,12,15,14,2,2,Comum,Normal
+300610,25-Sala 15,A 13,A,13,15,15,2,4,Comum,Normal
+300611,25-Sala 15,A 14,A,14,15,16,2,4,Comum,Normal
+300612,25-Sala 15,A 15,A,15,15,17,2,6,Comum,Normal
+300613,25-Sala 15,A 16,A,16,15,18,2,6,Comum,Normal
+300614,25-Sala 15,A 17,A,17,15,19,2,8,Comum,Normal
+300615,25-Sala 15,A 18,A,18,15,20,2,8,Comum,Normal
+300616,25-Sala 15,A 19,A,19,15,21,2,10,Comum,Normal
+406349,25-Sala 7,E 1,E,1,7,2,6,10,Comum,Normal
+406350,25-Sala 7,D 1,D,1,8,2,5,10,Comum,Normal
+406351,25-Sala 7,C 1,C,1,9,2,4,10,Comum,Normal
+406352,25-Sala 7,B 1,B,1,10,2,3,10,Comum,Normal
+406353,25-Sala 7,A 1,A,1,11,2,2,10,Comum,Normal
+406355,25-Sala 7,E 2,E,2,7,3,6,9,Comum,Normal
+406356,25-Sala 7,D 2,D,2,8,3,5,9,Comum,Normal
+406357,25-Sala 7,C 2,C,2,9,3,4,9,Comum,Normal
+406358,25-Sala 7,B 2,B,2,10,3,3,9,Comum,Normal
+406359,25-Sala 7,A 2,A,2,11,3,2,9,Comum,Normal
+406361,25-Sala 7,E 3,E,3,7,4,6,8,Comum,Normal
+406362,25-Sala 7,D 3,D,3,8,4,5,8,Comum,Normal
+406363,25-Sala 7,C 3,C,3,9,4,4,8,Comum,Normal
+406364,25-Sala 7,B 3,B,3,10,4,3,8,Comum,Normal
+406365,25-Sala 7,A 3,A,3,11,4,2,8,Comum,Normal
+406366,25-Sala 7,I 5,I,5,2,5,11,7,Par esquerdo,SuperSeat Esquerda
+406367,25-Sala 7,F 4,F,4,6,5,7,7,Comum,Normal
+406368,25-Sala 7,E 4,E,4,7,5,6,7,Comum,Normal
+406369,25-Sala 7,D 4,D,4,8,5,5,7,Comum,Normal
+406370,25-Sala 7,C 4,C,4,9,5,4,7,Comum,Normal
+406371,25-Sala 7,B 4,B,4,10,5,3,7,Comum,Normal
+406372,25-Sala 7,A 4,A,4,11,5,2,7,Comum,Normal
+406373,25-Sala 7,I 6,I,6,2,6,11,6,Par direito,SuperSeat Direita
+406374,25-Sala 7,H 5,H,5,3,6,10,6,Par esquerdo,SuperSeat Esquerda
+406375,25-Sala 7,F 5,F,5,6,6,7,6,Comum,Normal
+406376,25-Sala 7,E 5,E,5,7,6,6,6,Comum,Normal
+406377,25-Sala 7,D 5,D,5,8,6,5,6,Comum,Normal
+406378,25-Sala 7,C 5,C,5,9,6,4,6,Comum,Normal
+406379,25-Sala 7,B 5,B,5,10,6,3,6,Comum,Normal
+406380,25-Sala 7,A 5,A,5,11,6,2,6,Comum,Normal
+406381,25-Sala 7,H 6,H,6,3,7,10,5,Par direito,SuperSeat Direita
+406382,25-Sala 7,G 6,G,6,4,7,9,5,Cadeirante,Cadeirante
+406383,25-Sala 7,F 6,F,6,6,7,7,5,Comum,Normal
+406384,25-Sala 7,E 6,E,6,7,7,6,5,Comum,Normal
+406385,25-Sala 7,D 6,D,6,8,7,5,5,Comum,Normal
+406386,25-Sala 7,C 6,C,6,9,7,4,5,Comum,Normal
+406387,25-Sala 7,B 6,B,6,10,7,3,5,Comum,Normal
+406388,25-Sala 7,A 6,A,6,11,7,2,5,Comum,Normal
+406389,25-Sala 7,I 7,I,7,2,8,11,4,Par esquerdo,SuperSeat Esquerda
+406390,25-Sala 7,F 7,F,7,6,8,7,4,Comum,Normal
+406391,25-Sala 7,E 7,E,7,7,8,6,4,Comum,Normal
+406392,25-Sala 7,D 7,D,7,8,8,5,4,Comum,Normal
+406393,25-Sala 7,C 7,C,7,9,8,4,4,Comum,Normal
+406394,25-Sala 7,B 7,B,7,10,8,3,4,Comum,Normal
+406395,25-Sala 7,A 7,A,7,11,8,2,4,Comum,Normal
+406396,25-Sala 7,I 8,I,8,2,9,11,3,Par direito,SuperSeat Direita
+406397,25-Sala 7,H 7,H,7,3,9,10,3,Par esquerdo,SuperSeat Esquerda
+406398,25-Sala 7,G 8,G,8,4,9,9,3,Comum,Normal
+406399,25-Sala 7,F 8,F,8,6,9,7,3,Comum,Normal
+406400,25-Sala 7,E 8,E,8,7,9,6,3,Comum,Normal
+406401,25-Sala 7,D 8,D,8,8,9,5,3,Comum,Normal
+406402,25-Sala 7,C 8,C,8,9,9,4,3,Comum,Normal
+406403,25-Sala 7,B 8,B,8,10,9,3,3,Comum,Normal
+406404,25-Sala 7,A 8,A,8,11,9,2,3,Comum,Normal
+406405,25-Sala 7,H 8,H,8,3,10,10,2,Par direito,SuperSeat Direita
+406406,25-Sala 7,G 9,G,9,4,10,9,2,Acompanhante,Acompanhante
+406407,25-Sala 7,F 9,F,9,6,10,7,2,Comum,Normal
+406408,25-Sala 7,E 9,E,9,7,10,6,2,Comum,Normal
+406409,25-Sala 7,D 9,D,9,8,10,5,2,Comum,Normal
+406410,25-Sala 7,C 9,C,9,9,10,4,2,Comum,Normal
+406411,25-Sala 7,B 9,B,9,10,10,3,2,Comum,Normal
+406412,25-Sala 7,A 9,A,9,11,10,2,2,Comum,Normal
+406413,25-Sala 7,I 9,I,9,2,11,11,1,Par esquerdo,SuperSeat Esquerda
+406414,25-Sala 7,G 10,G,10,4,11,9,1,Cadeirante,Cadeirante
+406415,25-Sala 7,F 10,F,10,6,11,7,1,Comum,Normal
+406416,25-Sala 7,E 10,E,10,7,11,6,1,Comum,Normal
+406417,25-Sala 7,D 10,D,10,8,11,5,1,Comum,Normal
+406418,25-Sala 7,C 10,C,10,9,11,4,1,Comum,Normal
+406419,25-Sala 7,B 10,B,10,10,11,3,1,Comum,Normal
+406420,25-Sala 7,A 10,A,10,11,11,2,1,Comum,Normal
+406421,25-Sala 7,I 10,I,10,2,12,11,0,Par direito,SuperSeat Direita
+406422,25-Sala 7,H 9,H,9,3,12,10,0,Par esquerdo,SuperSeat Esquerda
+406423,25-Sala 7,H 10,H,10,3,13,10,1,Par direito,SuperSeat Direita
+406425,25-Sala 7,E 11,E,11,7,13,6,1,Comum,Normal
+406426,25-Sala 7,D 11,D,11,8,13,5,1,Comum,Normal
+406427,25-Sala 7,C 11,C,11,9,13,4,1,Comum,Normal
+406428,25-Sala 7,B 11,B,11,10,13,3,1,Comum,Normal
+406429,25-Sala 7,A 11,A,11,11,13,2,1,Comum,Normal
+406430,25-Sala 7,I 11,I,11,2,14,11,2,Par esquerdo,SuperSeat Esquerda
+406431,25-Sala 7,G 13,G,13,4,14,9,2,Cadeirante,Cadeirante
+406433,25-Sala 7,E 12,E,12,7,14,6,2,Comum,Normal
+406434,25-Sala 7,D 12,D,12,8,14,5,2,Comum,Normal
+406435,25-Sala 7,C 12,C,12,9,14,4,2,Comum,Normal
+406436,25-Sala 7,B 12,B,12,10,14,3,2,Comum,Normal
+406437,25-Sala 7,A 12,A,12,11,14,2,2,Comum,Normal
+406438,25-Sala 7,I 12,I,12,2,15,11,3,Par direito,SuperSeat Direita
+406439,25-Sala 7,H 11,H,11,3,15,10,3,Par esquerdo,SuperSeat Esquerda
+406440,25-Sala 7,G 14,G,14,4,15,9,3,Acompanhante,Acompanhante
+406441,25-Sala 7,F 13,F,13,6,15,7,3,Comum,Normal
+406442,25-Sala 7,E 13,E,13,7,15,6,3,Comum,Normal
+406443,25-Sala 7,D 13,D,13,8,15,5,3,Comum,Normal
+406444,25-Sala 7,C 13,C,13,9,15,4,3,Comum,Normal
+406445,25-Sala 7,B 13,B,13,10,15,3,3,Comum,Normal
+406446,25-Sala 7,A 13,A,13,11,15,2,3,Comum,Normal
+406447,25-Sala 7,H 12,H,12,3,16,10,4,Par direito,SuperSeat Direita
+406449,25-Sala 7,F 14,F,14,6,16,7,4,Comum,Normal
+406450,25-Sala 7,E 14,E,14,7,16,6,4,Comum,Normal
+406451,25-Sala 7,D 14,D,14,8,16,5,4,Comum,Normal
+406452,25-Sala 7,C 14,C,14,9,16,4,4,Comum,Normal
+406453,25-Sala 7,B 14,B,14,10,16,3,4,Comum,Normal
+406454,25-Sala 7,A 14,A,14,11,16,2,4,Comum,Normal
+406455,25-Sala 7,I 13,I,13,2,17,11,5,Par esquerdo,SuperSeat Esquerda
+406457,25-Sala 7,F 15,F,15,6,17,7,5,Comum,Normal
+406458,25-Sala 7,E 15,E,15,7,17,6,5,Comum,Normal
+406459,25-Sala 7,D 15,D,15,8,17,5,5,Comum,Normal
+406460,25-Sala 7,C 15,C,15,9,17,4,5,Comum,Normal
+406461,25-Sala 7,B 15,B,15,10,17,3,5,Comum,Normal
+406462,25-Sala 7,A 15,A,15,11,17,2,5,Comum,Normal
+406463,25-Sala 7,I 14,I,14,2,18,11,6,Par direito,SuperSeat Direita
+406464,25-Sala 7,H 13,H,13,3,18,10,6,Par esquerdo,SuperSeat Esquerda
+406465,25-Sala 7,G 17,G,17,4,19,9,7,Comum,Normal
+406466,25-Sala 7,F 16,F,16,6,18,7,6,Comum,Normal
+406467,25-Sala 7,E 16,E,16,7,18,6,6,Comum,Normal
+406468,25-Sala 7,D 16,D,16,8,18,5,6,Comum,Normal
+406469,25-Sala 7,C 16,C,16,9,18,4,6,Comum,Normal
+406470,25-Sala 7,B 16,B,16,10,18,3,6,Comum,Normal
+406471,25-Sala 7,A 16,A,16,11,18,2,6,Comum,Normal
+406472,25-Sala 7,H 14,H,14,3,19,10,7,Par direito,SuperSeat Direita
+406474,25-Sala 7,F 17,F,17,6,19,7,7,Comum,Normal
+406475,25-Sala 7,E 17,E,17,7,19,6,7,Comum,Normal
+406476,25-Sala 7,D 17,D,17,8,19,5,7,Comum,Normal
+406477,25-Sala 7,C 17,C,17,9,19,4,7,Comum,Normal
+406478,25-Sala 7,B 17,B,17,10,19,3,7,Comum,Normal
+406479,25-Sala 7,A 17,A,17,11,19,2,7,Comum,Normal
+406480,25-Sala 7,I 15,I,15,2,20,11,8,SuperSeat,SuperSeat
+406482,25-Sala 7,E 18,E,18,7,20,6,8,Comum,Normal
+406483,25-Sala 7,D 18,D,18,8,20,5,8,Comum,Normal
+406484,25-Sala 7,C 18,C,18,9,20,4,8,Comum,Normal
+406485,25-Sala 7,B 18,B,18,10,20,3,8,Comum,Normal
+406486,25-Sala 7,A 18,A,18,11,20,2,8,Comum,Normal
+406489,25-Sala 7,D 19,D,19,8,21,5,9,Comum,Normal
+406490,25-Sala 7,C 19,C,19,9,21,4,9,Comum,Normal
+406491,25-Sala 7,B 19,B,19,10,21,3,9,Comum,Normal
+406492,25-Sala 7,A 19,A,19,11,21,2,9,Comum,Normal
+406495,25-Sala 7,D 20,D,20,8,22,5,10,Comum,Normal
+406496,25-Sala 7,C 20,C,20,9,22,4,10,Comum,Normal
+406497,25-Sala 7,B 20,B,20,10,22,3,10,Comum,Normal
+406498,25-Sala 7,A 20,A,20,11,22,2,10,Comum,Normal
+406518,25-Sala 7,F 2,F,2,6,3,7,9,Obeso,Obeso
+406519,25-Sala 7,F 3,F,3,6,4,7,8,Acompanhante,Acompanhante
+406520,25-Sala 7,G 5,G,5,4,6,9,6,Acompanhante,Acompanhante de Cadeirante
+406521,25-Sala 7,F 11,F,11,6,13,7,1,Mobilidade reduzida,Mobilidade reduzida
+406523,25-Sala 7,G 16,G,16,4,17,9,5,Cadeirante,Cadeirante
+406524,25-Sala 7,F 18,F,18,6,20,7,8,Acompanhante,Acompanhante
+406525,25-Sala 7,F 19,F,19,6,21,7,9,Obeso,Obeso
+406526,25-Sala 7,E 19,E,19,7,21,6,9,Acompanhante,Acompanhante
+406527,25-Sala 7,E 20,E,20,7,22,6,10,Mobilidade reduzida,Mobilidade reduzida
+406537,25-Sala 7,G 15,G,15,4,16,9,4,Acompanhante,Acompanhante de Cadeirante
+406562,25-Sala 7,F 12,F,12,6,14,7,2,Acompanhante,Acompanhante
+408199,25-Sala 10,J 1,J,1,2,5,12,6,Par esquerdo,SuperSeat Esquerda
+408200,25-Sala 10,J 2,J,2,2,6,12,6,Par direito,SuperSeat Direita
+408201,25-Sala 10,J 3,J,3,2,8,12,4,Par esquerdo,SuperSeat Esquerda
+408202,25-Sala 10,J 4,J,4,2,9,12,2,Par direito,SuperSeat Direita
+408203,25-Sala 10,J 5,J,5,2,11,12,0,Par esquerdo,SuperSeat Esquerda
+408204,25-Sala 10,J 6,J,6,2,12,12,0,Par direito,SuperSeat Direita
+408205,25-Sala 10,J 7,J,7,2,14,12,2,Par esquerdo,SuperSeat Esquerda
+408206,25-Sala 10,J 8,J,8,2,15,12,4,Par direito,SuperSeat Direita
+408207,25-Sala 10,J 9,J,9,2,17,12,6,Par esquerdo,SuperSeat Esquerda
+408208,25-Sala 10,J 10,J,10,2,18,12,6,Par direito,SuperSeat Direita
+408209,25-Sala 10,J 11,J,11,2,20,12,8,SuperSeat,SuperSeat
+408212,25-Sala 10,I 1,I,1,3,6,11,6,Par esquerdo,SuperSeat Esquerda
+408213,25-Sala 10,I 2,I,2,3,7,11,4,Par direito,SuperSeat Direita
+408214,25-Sala 10,I 3,I,3,3,9,11,2,Par esquerdo,SuperSeat Esquerda
+408215,25-Sala 10,I 4,I,4,3,10,11,2,Par direito,SuperSeat Direita
+408216,25-Sala 10,I 5,I,5,3,12,11,0,Par esquerdo,SuperSeat Esquerda
+408217,25-Sala 10,I 6,I,6,3,13,11,2,Par direito,SuperSeat Direita
+408218,25-Sala 10,I 7,I,7,3,15,11,4,Par esquerdo,SuperSeat Esquerda
+408219,25-Sala 10,I 8,I,8,3,16,11,4,Par direito,SuperSeat Direita
+408220,25-Sala 10,I 9,I,9,3,18,11,6,Par esquerdo,SuperSeat Esquerda
+408221,25-Sala 10,I 10,I,10,3,19,11,8,Par direito,SuperSeat Direita
+408224,25-Sala 10,H 6,H,6,4,7,10,4,Obeso,Obeso
+408225,25-Sala 10,H 7,H,7,4,8,10,4,Acompanhante,Acompanhante
+408226,25-Sala 10,H 8,H,8,4,9,10,2,Comum,Normal
+408227,25-Sala 10,H 9,H,9,4,10,10,2,Comum,Normal
+408228,25-Sala 10,H 10,H,10,4,11,10,0,Comum,Normal
+408229,25-Sala 10,H 11,H,11,4,12,10,0,Comum,Normal
+408230,25-Sala 10,H 12,H,12,4,13,10,2,Comum,Normal
+408231,25-Sala 10,H 13,H,13,4,14,10,2,Comum,Normal
+408232,25-Sala 10,H 14,H,14,4,15,10,4,Comum,Normal
+408233,25-Sala 10,H 15,H,15,4,16,10,4,Comum,Normal
+408234,25-Sala 10,H 16,H,16,4,17,10,6,Acompanhante,Acompanhante de Cadeirante
+408235,25-Sala 10,H 17,H,17,4,18,10,6,Obeso,Obeso
+408238,25-Sala 10,G 5,G,5,5,6,9,6,Mobilidade reduzida,Mobilidade reduzida
+408239,25-Sala 10,G 6,G,6,5,7,9,4,Acompanhante,Acompanhante
+408240,25-Sala 10,G 7,G,7,5,9,9,2,Cadeirante,Cadeirante
+408241,25-Sala 10,G 9,G,9,5,10,9,2,Acompanhante,Acompanhante de Cadeirante
+408242,25-Sala 10,G 10,G,10,5,11,9,0,Acompanhante,Acompanhante
+408243,25-Sala 10,G 11,G,11,5,12,9,0,Cadeirante,Cadeirante
+408244,25-Sala 10,G 13,G,13,5,14,9,2,Cadeirante,Cadeirante
+408245,25-Sala 10,G 14,G,14,5,15,9,4,Acompanhante,Acompanhante
+408246,25-Sala 10,G 15,G,15,5,16,9,4,Acompanhante,Acompanhante de Cadeirante
+408247,25-Sala 10,G 16,G,16,5,17,9,6,Cadeirante,Cadeirante
+408248,25-Sala 10,G 18,G,18,5,19,9,8,Comum,Normal
+408251,25-Sala 10,F 1,F,1,7,3,7,8,Comum,Normal
+408252,25-Sala 10,F 2,F,2,7,4,7,8,Comum,Normal
+408253,25-Sala 10,F 3,F,3,7,5,7,6,Comum,Normal
+408254,25-Sala 10,F 4,F,4,7,6,7,6,Comum,Normal
+408255,25-Sala 10,F 5,F,5,7,7,7,4,Comum,Normal
+408256,25-Sala 10,F 6,F,6,7,8,7,4,Comum,Normal
+408257,25-Sala 10,F 7,F,7,7,9,7,2,Comum,Normal
+408258,25-Sala 10,F 8,F,8,7,10,7,2,Comum,Normal
+408259,25-Sala 10,F 9,F,9,7,11,7,0,Comum,Normal
+408260,25-Sala 10,F 10,F,10,7,12,7,0,Comum,Normal
+408261,25-Sala 10,F 11,F,11,7,14,7,2,Comum,Normal
+408262,25-Sala 10,F 12,F,12,7,15,7,4,Comum,Normal
+408263,25-Sala 10,F 13,F,13,7,16,7,4,Comum,Normal
+408264,25-Sala 10,F 14,F,14,7,17,7,6,Comum,Normal
+408265,25-Sala 10,F 15,F,15,7,18,7,6,Comum,Normal
+408266,25-Sala 10,F 16,F,16,7,19,7,8,Comum,Normal
+408267,25-Sala 10,F 17,F,17,7,20,7,8,Comum,Normal
+408268,25-Sala 10,F 18,F,18,7,21,7,10,Acompanhante,Acompanhante
+408269,25-Sala 10,F 19,F,19,7,22,7,10,Mobilidade reduzida,Mobilidade reduzida
+408272,25-Sala 10,E 1,E,1,8,3,6,8,Comum,Normal
+408273,25-Sala 10,E 2,E,2,8,4,6,8,Comum,Normal
+408274,25-Sala 10,E 3,E,3,8,5,6,6,Comum,Normal
+408275,25-Sala 10,E 4,E,4,8,6,6,6,Comum,Normal
+408276,25-Sala 10,E 5,E,5,8,7,6,4,Comum,Normal
+408277,25-Sala 10,E 6,E,6,8,8,6,4,Comum,Normal
+408278,25-Sala 10,E 7,E,7,8,9,6,2,Comum,Normal
+408279,25-Sala 10,E 8,E,8,8,10,6,2,Comum,Normal
+408280,25-Sala 10,E 9,E,9,8,11,6,0,Comum,Normal
+408281,25-Sala 10,E 10,E,10,8,12,6,0,Comum,Normal
+408282,25-Sala 10,E 11,E,11,8,14,6,2,Comum,Normal
+408283,25-Sala 10,E 12,E,12,8,15,6,4,Comum,Normal
+408284,25-Sala 10,E 13,E,13,8,16,6,4,Comum,Normal
+408285,25-Sala 10,E 14,E,14,8,17,6,6,Comum,Normal
+408286,25-Sala 10,E 15,E,15,8,18,6,6,Comum,Normal
+408287,25-Sala 10,E 16,E,16,8,19,6,8,Comum,Normal
+408288,25-Sala 10,E 17,E,17,8,20,6,8,Comum,Normal
+408289,25-Sala 10,E 18,E,18,8,21,6,10,Comum,Normal
+408290,25-Sala 10,E 19,E,19,8,22,6,10,Comum,Normal
+408293,25-Sala 10,D 1,D,1,9,3,5,8,Comum,Normal
+408294,25-Sala 10,D 2,D,2,9,4,5,8,Comum,Normal
+408295,25-Sala 10,D 3,D,3,9,5,5,6,Comum,Normal
+408296,25-Sala 10,D 4,D,4,9,6,5,6,Comum,Normal
+408297,25-Sala 10,D 5,D,5,9,7,5,4,Comum,Normal
+408298,25-Sala 10,D 6,D,6,9,8,5,4,Comum,Normal
+408299,25-Sala 10,D 7,D,7,9,9,5,2,Comum,Normal
+408300,25-Sala 10,D 8,D,8,9,10,5,2,Comum,Normal
+408301,25-Sala 10,D 9,D,9,9,11,5,0,Comum,Normal
+408302,25-Sala 10,D 10,D,10,9,12,5,0,Comum,Normal
+408303,25-Sala 10,D 11,D,11,9,14,5,2,Comum,Normal
+408304,25-Sala 10,D 12,D,12,9,15,5,4,Comum,Normal
+408305,25-Sala 10,D 13,D,13,9,16,5,4,Comum,Normal
+408306,25-Sala 10,D 14,D,14,9,17,5,6,Comum,Normal
+408307,25-Sala 10,D 15,D,15,9,18,5,6,Comum,Normal
+408308,25-Sala 10,D 16,D,16,9,19,5,8,Comum,Normal
+408309,25-Sala 10,D 17,D,17,9,20,5,8,Comum,Normal
+408310,25-Sala 10,D 18,D,18,9,21,5,10,Comum,Normal
+408311,25-Sala 10,D 19,D,19,9,22,5,10,Comum,Normal
+408314,25-Sala 10,C 1,C,1,10,3,4,8,Comum,Normal
+408315,25-Sala 10,C 2,C,2,10,4,4,8,Comum,Normal
+408316,25-Sala 10,C 3,C,3,10,5,4,6,Comum,Normal
+408317,25-Sala 10,C 4,C,4,10,6,4,6,Comum,Normal
+408318,25-Sala 10,C 5,C,5,10,7,4,4,Comum,Normal
+408319,25-Sala 10,C 6,C,6,10,8,4,4,Comum,Normal
+408320,25-Sala 10,C 7,C,7,10,9,4,2,Comum,Normal
+408321,25-Sala 10,C 8,C,8,10,10,4,2,Comum,Normal
+408322,25-Sala 10,C 9,C,9,10,11,4,0,Comum,Normal
+408323,25-Sala 10,C 10,C,10,10,12,4,0,Comum,Normal
+408324,25-Sala 10,C 11,C,11,10,14,4,2,Comum,Normal
+408325,25-Sala 10,C 12,C,12,10,15,4,4,Comum,Normal
+408326,25-Sala 10,C 13,C,13,10,16,4,4,Comum,Normal
+408327,25-Sala 10,C 14,C,14,10,17,4,6,Comum,Normal
+408328,25-Sala 10,C 15,C,15,10,18,4,6,Comum,Normal
+408329,25-Sala 10,C 16,C,16,10,19,4,8,Comum,Normal
+408330,25-Sala 10,C 17,C,17,10,20,4,8,Comum,Normal
+408331,25-Sala 10,C 18,C,18,10,21,4,10,Comum,Normal
+408332,25-Sala 10,C 19,C,19,10,22,4,10,Comum,Normal
+408335,25-Sala 10,B 1,B,1,11,3,3,8,Comum,Normal
+408336,25-Sala 10,B 2,B,2,11,4,3,8,Comum,Normal
+408337,25-Sala 10,B 3,B,3,11,5,3,6,Comum,Normal
+408338,25-Sala 10,B 4,B,4,11,6,3,6,Comum,Normal
+408339,25-Sala 10,B 5,B,5,11,7,3,4,Comum,Normal
+408340,25-Sala 10,B 6,B,6,11,8,3,4,Comum,Normal
+408341,25-Sala 10,B 7,B,7,11,9,3,2,Comum,Normal
+408342,25-Sala 10,B 8,B,8,11,10,3,2,Comum,Normal
+408343,25-Sala 10,B 9,B,9,11,11,3,0,Comum,Normal
+408344,25-Sala 10,B 10,B,10,11,12,3,0,Comum,Normal
+408345,25-Sala 10,B 11,B,11,11,14,3,2,Comum,Normal
+408346,25-Sala 10,B 12,B,12,11,15,3,4,Comum,Normal
+408347,25-Sala 10,B 13,B,13,11,16,3,4,Comum,Normal
+408348,25-Sala 10,B 14,B,14,11,17,3,6,Comum,Normal
+408349,25-Sala 10,B 15,B,15,11,18,3,6,Comum,Normal
+408350,25-Sala 10,B 16,B,16,11,19,3,8,Comum,Normal
+408351,25-Sala 10,B 17,B,17,11,20,3,8,Comum,Normal
+408352,25-Sala 10,B 18,B,18,11,21,3,10,Comum,Normal
+408353,25-Sala 10,B 19,B,19,11,22,3,10,Comum,Normal
+408356,25-Sala 10,A 1,A,1,12,3,2,8,Comum,Normal
+408357,25-Sala 10,A 2,A,2,12,4,2,8,Comum,Normal
+408358,25-Sala 10,A 3,A,3,12,5,2,6,Comum,Normal
+408359,25-Sala 10,A 4,A,4,12,6,2,6,Comum,Normal
+408360,25-Sala 10,A 5,A,5,12,7,2,4,Comum,Normal
+408361,25-Sala 10,A 6,A,6,12,8,2,4,Comum,Normal
+408362,25-Sala 10,A 7,A,7,12,9,2,2,Comum,Normal
+408363,25-Sala 10,A 8,A,8,12,10,2,2,Comum,Normal
+408364,25-Sala 10,A 9,A,9,12,11,2,0,Comum,Normal
+408365,25-Sala 10,A 10,A,10,12,12,2,0,Comum,Normal
+408366,25-Sala 10,A 11,A,11,12,14,2,2,Comum,Normal
+408367,25-Sala 10,A 12,A,12,12,15,2,4,Comum,Normal
+408368,25-Sala 10,A 13,A,13,12,16,2,4,Comum,Normal
+408369,25-Sala 10,A 14,A,14,12,17,2,6,Comum,Normal
+408370,25-Sala 10,A 15,A,15,12,18,2,6,Comum,Normal
+408371,25-Sala 10,A 16,A,16,12,19,2,8,Comum,Normal
+408372,25-Sala 10,A 17,A,17,12,20,2,8,Comum,Normal
+408373,25-Sala 10,A 18,A,18,12,21,2,10,Comum,Normal
+408374,25-Sala 10,A 19,A,19,12,22,2,10,Comum,Normal
+408382,25-Sala 13,O 2,O,2,2,4,17,12,Casal,Namoradeira Simples
+408383,25-Sala 13,O 3,O,3,2,5,17,12,Casal,Namoradeira Simples
+408384,25-Sala 13,O 4,O,4,2,6,17,10,Casal,Namoradeira Simples
+408385,25-Sala 13,O 5,O,5,2,7,17,10,Casal,Namoradeira Simples
+408386,25-Sala 13,O 6,O,6,2,8,17,8,Casal,Namoradeira Simples
+408387,25-Sala 13,O 7,O,7,2,9,17,8,Casal,Namoradeira Simples
+408388,25-Sala 13,O 8,O,8,2,10,17,6,Casal,Namoradeira Simples
+408389,25-Sala 13,O 9,O,9,2,11,17,6,Casal,Namoradeira Simples
+408390,25-Sala 13,O 10,O,10,2,12,17,4,Casal,Namoradeira Simples
+408391,25-Sala 13,O 11,O,11,2,13,17,4,Casal,Namoradeira Simples
+408392,25-Sala 13,O 12,O,12,2,14,17,2,Casal,Namoradeira Simples
+408393,25-Sala 13,O 13,O,13,2,15,17,2,Casal,Namoradeira Simples
+408394,25-Sala 13,O 14,O,14,2,16,17,0,Casal,Namoradeira Simples
+408395,25-Sala 13,O 15,O,15,2,17,17,0,Casal,Namoradeira Simples
+408396,25-Sala 13,O 16,O,16,2,18,17,2,Casal,Namoradeira Simples
+408397,25-Sala 13,O 17,O,17,2,19,17,2,Casal,Namoradeira Simples
+408398,25-Sala 13,O 18,O,18,2,20,17,4,Casal,Namoradeira Simples
+408399,25-Sala 13,O 19,O,19,2,21,17,4,Casal,Namoradeira Simples
+408400,25-Sala 13,O 20,O,20,2,22,17,6,Casal,Namoradeira Simples
+408401,25-Sala 13,O 21,O,21,2,23,17,6,Casal,Namoradeira Simples
+408402,25-Sala 13,O 22,O,22,2,24,17,8,Casal,Namoradeira Simples
+408403,25-Sala 13,O 23,O,23,2,25,17,8,Casal,Namoradeira Simples
+408404,25-Sala 13,O 24,O,24,2,26,17,10,Casal,Namoradeira Simples
+408405,25-Sala 13,O 25,O,25,2,27,17,10,Casal,Namoradeira Simples
+408406,25-Sala 13,O 26,O,26,2,28,17,12,Casal,Namoradeira Simples
+408409,25-Sala 13,N 2,N,2,3,4,16,12,Casal,Namoradeira Simples
+408410,25-Sala 13,N 3,N,3,3,5,16,12,Casal,Namoradeira Simples
+408411,25-Sala 13,N 4,N,4,3,6,16,10,Casal,Namoradeira Simples
+408412,25-Sala 13,N 5,N,5,3,7,16,10,Casal,Namoradeira Simples
+408413,25-Sala 13,N 6,N,6,3,8,16,8,Casal,Namoradeira Simples
+408414,25-Sala 13,N 7,N,7,3,9,16,8,Casal,Namoradeira Simples
+408415,25-Sala 13,N 8,N,8,3,10,16,6,Casal,Namoradeira Simples
+408416,25-Sala 13,N 9,N,9,3,11,16,6,Casal,Namoradeira Simples
+408417,25-Sala 13,N 10,N,10,3,12,16,4,Casal,Namoradeira Simples
+408418,25-Sala 13,N 11,N,11,3,13,16,4,Casal,Namoradeira Simples
+408419,25-Sala 13,N 12,N,12,3,14,16,2,Casal,Namoradeira Simples
+408420,25-Sala 13,N 13,N,13,3,15,16,2,Casal,Namoradeira Simples
+408421,25-Sala 13,N 14,N,14,3,16,16,0,Casal,Namoradeira Simples
+408422,25-Sala 13,N 15,N,15,3,18,16,2,Casal,Namoradeira Simples
+408423,25-Sala 13,N 16,N,16,3,19,16,2,Casal,Namoradeira Simples
+408424,25-Sala 13,N 17,N,17,3,20,16,4,Casal,Namoradeira Simples
+408425,25-Sala 13,N 18,N,18,3,21,16,4,Casal,Namoradeira Simples
+408426,25-Sala 13,N 19,N,19,3,22,16,6,Casal,Namoradeira Simples
+408427,25-Sala 13,N 20,N,20,3,23,16,6,Casal,Namoradeira Simples
+408428,25-Sala 13,N 21,N,21,3,24,16,8,Casal,Namoradeira Simples
+408429,25-Sala 13,N 22,N,22,3,25,16,8,Casal,Namoradeira Simples
+408430,25-Sala 13,N 23,N,23,3,26,16,10,Casal,Namoradeira Simples
+408431,25-Sala 13,N 24,N,24,3,27,16,10,Casal,Namoradeira Simples
+408434,25-Sala 13,M 1,M,1,4,3,15,14,Par esquerdo,SuperSeat Esquerda
+408435,25-Sala 13,M 2,M,2,4,4,15,12,Par direito,SuperSeat Direita
+408436,25-Sala 13,M 3,M,3,4,6,15,10,Par esquerdo,SuperSeat Esquerda
+408437,25-Sala 13,M 4,M,4,4,7,15,10,Par direito,SuperSeat Direita
+408438,25-Sala 13,M 5,M,5,4,9,15,8,Par esquerdo,SuperSeat Esquerda
+408439,25-Sala 13,M 6,M,6,4,10,15,6,Par direito,SuperSeat Direita
+408440,25-Sala 13,M 7,M,7,4,12,15,4,Par esquerdo,SuperSeat Esquerda
+408441,25-Sala 13,M 8,M,8,4,13,15,4,Par direito,SuperSeat Direita
+408442,25-Sala 13,M 9,M,9,4,15,15,2,Par esquerdo,SuperSeat Esquerda
+408443,25-Sala 13,M 10,M,10,4,16,15,0,Par direito,SuperSeat Direita
+408444,25-Sala 13,M 11,M,11,4,18,15,2,Par esquerdo,SuperSeat Esquerda
+408445,25-Sala 13,M 12,M,12,4,19,15,2,Par direito,SuperSeat Direita
+408446,25-Sala 13,M 13,M,13,4,21,15,4,Par esquerdo,SuperSeat Esquerda
+408447,25-Sala 13,M 14,M,14,4,22,15,6,Par direito,SuperSeat Direita
+408448,25-Sala 13,M 15,M,15,4,24,15,8,Par esquerdo,SuperSeat Esquerda
+408449,25-Sala 13,M 16,M,16,4,25,15,8,Par direito,SuperSeat Direita
+408450,25-Sala 13,M 17,M,17,4,27,15,10,Par esquerdo,SuperSeat Esquerda
+408451,25-Sala 13,M 18,M,18,4,28,15,12,Par direito,SuperSeat Direita
+408454,25-Sala 13,L 1,L,1,5,3,14,14,Par esquerdo,SuperSeat Esquerda
+408455,25-Sala 13,L 2,L,2,5,4,14,12,Par direito,SuperSeat Direita
+408456,25-Sala 13,L 3,L,3,5,6,14,10,Par esquerdo,SuperSeat Esquerda
+408457,25-Sala 13,L 4,L,4,5,7,14,10,Par direito,SuperSeat Direita
+408458,25-Sala 13,L 5,L,5,5,9,14,8,Par esquerdo,SuperSeat Esquerda
+408459,25-Sala 13,L 6,L,6,5,10,14,6,Par direito,SuperSeat Direita
+408460,25-Sala 13,L 7,L,7,5,12,14,4,Par esquerdo,SuperSeat Esquerda
+408461,25-Sala 13,L 8,L,8,5,13,14,4,Par direito,SuperSeat Direita
+408462,25-Sala 13,L 9,L,9,5,15,14,2,Par esquerdo,SuperSeat Esquerda
+408463,25-Sala 13,L 10,L,10,5,16,14,0,Par direito,SuperSeat Direita
+408464,25-Sala 13,L 11,L,11,5,18,14,2,Par esquerdo,SuperSeat Esquerda
+408465,25-Sala 13,L 12,L,12,5,19,14,2,Par direito,SuperSeat Direita
+408466,25-Sala 13,L 13,L,13,5,21,14,4,Par esquerdo,SuperSeat Esquerda
+408467,25-Sala 13,L 14,L,14,5,22,14,6,Par direito,SuperSeat Direita
+408468,25-Sala 13,L 15,L,15,5,24,14,8,Par esquerdo,SuperSeat Esquerda
+408469,25-Sala 13,L 16,L,16,5,25,14,8,Par direito,SuperSeat Direita
+408470,25-Sala 13,L 17,L,17,5,27,14,10,Par esquerdo,SuperSeat Esquerda
+408471,25-Sala 13,L 18,L,18,5,28,14,12,Par direito,SuperSeat Direita
+408474,25-Sala 13,k 1,k,1,6,3,13,14,Comum,Normal
+408475,25-Sala 13,k 2,k,2,6,4,13,12,Comum,Normal
+408476,25-Sala 13,k 3,k,3,6,5,13,12,Comum,Normal
+408477,25-Sala 13,k 4,k,4,6,6,13,10,Comum,Normal
+408478,25-Sala 13,k 5,k,5,6,7,13,10,Comum,Normal
+408479,25-Sala 13,k 6,k,6,6,8,13,8,Comum,Normal
+408480,25-Sala 13,k 7,k,7,6,9,13,8,Comum,Normal
+408481,25-Sala 13,k 8,k,8,6,10,13,6,Comum,Normal
+408482,25-Sala 13,k 9,k,9,6,11,13,6,Comum,Normal
+408483,25-Sala 13,k 10,k,10,6,12,13,4,Comum,Normal
+408484,25-Sala 13,k 11,k,11,6,13,13,4,Comum,Normal
+408485,25-Sala 13,k 12,k,12,6,14,13,2,Comum,Normal
+408486,25-Sala 13,k 13,k,13,6,15,13,2,Comum,Normal
+408487,25-Sala 13,k 14,k,14,6,16,13,0,Comum,Normal
+408488,25-Sala 13,k 15,k,15,6,18,13,2,Comum,Normal
+408489,25-Sala 13,k 16,k,16,6,19,13,2,Comum,Normal
+408490,25-Sala 13,k 17,k,17,6,20,13,4,Comum,Normal
+408491,25-Sala 13,k 18,k,18,6,21,13,4,Comum,Normal
+408492,25-Sala 13,k 19,k,19,6,22,13,6,Comum,Normal
+408493,25-Sala 13,k 20,k,20,6,23,13,6,Comum,Normal
+408494,25-Sala 13,k 21,k,21,6,24,13,8,Comum,Normal
+408495,25-Sala 13,k 22,k,22,6,25,13,8,Comum,Normal
+408496,25-Sala 13,k 23,k,23,6,26,13,10,Comum,Normal
+408497,25-Sala 13,k 24,k,24,6,27,13,10,Comum,Normal
+408498,25-Sala 13,k 25,k,25,6,28,13,12,Comum,Normal
+408501,25-Sala 13,J 2,J,2,7,4,12,12,Obeso,Obeso
+408502,25-Sala 13,J 3,J,3,7,5,12,12,Acompanhante,Acompanhante de Cadeirante
+408503,25-Sala 13,J 4,J,4,7,6,12,10,Comum,Normal
+408504,25-Sala 13,J 5,J,5,7,7,12,10,Comum,Normal
+408505,25-Sala 13,J 6,J,6,7,8,12,8,Comum,Normal
+408506,25-Sala 13,J 7,J,7,7,9,12,8,Comum,Normal
+408507,25-Sala 13,J 8,J,8,7,10,12,6,Comum,Normal
+408508,25-Sala 13,J 9,J,9,7,11,12,6,Comum,Normal
+408509,25-Sala 13,J 10,J,10,7,12,12,4,Comum,Normal
+408510,25-Sala 13,J 11,J,11,7,13,12,4,Comum,Normal
+408511,25-Sala 13,J 12,J,12,7,14,12,2,Comum,Normal
+408512,25-Sala 13,J 13,J,13,7,15,12,2,Comum,Normal
+408513,25-Sala 13,J 14,J,14,7,16,12,0,Comum,Normal
+408514,25-Sala 13,J 15,J,15,7,18,12,2,Comum,Normal
+408515,25-Sala 13,J 16,J,16,7,19,12,2,Comum,Normal
+408516,25-Sala 13,J 17,J,17,7,20,12,4,Comum,Normal
+408517,25-Sala 13,J 18,J,18,7,21,12,4,Comum,Normal
+408518,25-Sala 13,J 19,J,19,7,22,12,6,Comum,Normal
+408519,25-Sala 13,J 20,J,20,7,23,12,6,Comum,Normal
+408520,25-Sala 13,J 21,J,21,7,24,12,8,Comum,Normal
+408521,25-Sala 13,J 22,J,22,7,25,12,8,Comum,Normal
+408522,25-Sala 13,J 23,J,23,7,26,12,10,Acompanhante,Acompanhante de Cadeirante
+408523,25-Sala 13,J 24,J,24,7,27,12,10,Obeso,Obeso
+408526,25-Sala 13,I 1,I,1,8,3,11,14,Mobilidade reduzida,Mobilidade reduzida
+408527,25-Sala 13,I 2,I,2,8,4,11,12,Acompanhante,Acompanhante
+408528,25-Sala 13,I 3,I,3,8,5,11,12,Comum,Normal
+408529,25-Sala 13,I 4,I,4,8,7,11,10,Cadeirante,Cadeirante
+408530,25-Sala 13,I 6,I,6,8,8,11,8,Acompanhante,Acompanhante de Cadeirante
+408531,25-Sala 13,I 7,I,7,8,9,11,8,Acompanhante,Acompanhante
+408532,25-Sala 13,I 8,I,8,8,10,11,6,Cadeirante,Cadeirante
+408533,25-Sala 13,I 10,I,10,8,12,11,4,Cadeirante,Cadeirante
+408534,25-Sala 13,I 11,I,11,8,13,11,4,Acompanhante,Acompanhante
+408535,25-Sala 13,I 12,I,12,8,14,11,2,Acompanhante,Acompanhante de Cadeirante
+408536,25-Sala 13,I 13,I,13,8,15,11,2,Cadeirante,Cadeirante
+408537,25-Sala 13,I 16,I,16,8,19,11,2,Cadeirante,Cadeirante
+408538,25-Sala 13,I 17,I,17,8,20,11,4,Acompanhante,Acompanhante de Cadeirante
+408539,25-Sala 13,I 18,I,18,8,21,11,4,Acompanhante,Acompanhante
+408540,25-Sala 13,I 19,I,19,8,22,11,6,Cadeirante,Cadeirante
+408541,25-Sala 13,I 21,I,21,8,24,11,8,Cadeirante,Cadeirante
+408542,25-Sala 13,I 22,I,22,8,25,11,8,Acompanhante,Acompanhante
+408543,25-Sala 13,I 23,I,23,8,26,11,10,Acompanhante,Acompanhante
+408544,25-Sala 13,I 24,I,24,8,27,11,10,Cadeirante,Cadeirante
+408547,25-Sala 13,H 2,H,2,10,4,9,12,Obeso,Obeso
+408548,25-Sala 13,H 3,H,3,10,5,9,12,Acompanhante,Acompanhante
+408549,25-Sala 13,H 4,H,4,10,6,9,10,Comum,Normal
+408550,25-Sala 13,H 5,H,5,10,7,9,10,Comum,Normal
+408551,25-Sala 13,H 6,H,6,10,8,9,8,Comum,Normal
+408552,25-Sala 13,H 7,H,7,10,9,9,8,Comum,Normal
+408553,25-Sala 13,H 8,H,8,10,10,9,6,Comum,Normal
+408554,25-Sala 13,H 9,H,9,10,11,9,6,Comum,Normal
+408555,25-Sala 13,H 10,H,10,10,12,9,4,Comum,Normal
+408556,25-Sala 13,H 11,H,11,10,13,9,4,Comum,Normal
+408557,25-Sala 13,H 12,H,12,10,14,9,2,Comum,Normal
+408558,25-Sala 13,H 13,H,13,10,15,9,2,Comum,Normal
+408559,25-Sala 13,H 14,H,14,10,16,9,0,Comum,Normal
+408560,25-Sala 13,H 15,H,15,10,18,9,2,Comum,Normal
+408561,25-Sala 13,H 16,H,16,10,19,9,2,Comum,Normal
+408562,25-Sala 13,H 17,H,17,10,20,9,4,Comum,Normal
+408563,25-Sala 13,H 18,H,18,10,21,9,4,Comum,Normal
+408564,25-Sala 13,H 19,H,19,10,22,9,6,Comum,Normal
+408565,25-Sala 13,H 20,H,20,10,23,9,6,Comum,Normal
+408566,25-Sala 13,H 21,H,21,10,24,9,8,Comum,Normal
+408567,25-Sala 13,H 22,H,22,10,25,9,8,Comum,Normal
+408568,25-Sala 13,H 23,H,23,10,26,9,10,Comum,Normal
+408569,25-Sala 13,H 24,H,24,10,27,9,10,Comum,Normal
+408570,25-Sala 13,H 25,H,25,10,28,9,12,Comum,Normal
+408571,25-Sala 13,H 26,H,26,10,29,9,12,Comum,Normal
+408572,25-Sala 13,H 27,H,27,10,30,9,14,Acompanhante,Acompanhante
+408573,25-Sala 13,H 28,H,28,10,31,9,14,Obeso,Obeso
+408576,25-Sala 13,G 1,G,1,11,3,8,14,Mobilidade reduzida,Mobilidade reduzida
+408577,25-Sala 13,G 2,G,2,11,4,8,12,Acompanhante,Acompanhante
+408578,25-Sala 13,G 3,G,3,11,5,8,12,Comum,Normal
+408579,25-Sala 13,G 4,G,4,11,6,8,10,Comum,Normal
+408580,25-Sala 13,G 5,G,5,11,7,8,10,Comum,Normal
+408581,25-Sala 13,G 6,G,6,11,8,8,8,Comum,Normal
+408582,25-Sala 13,G 7,G,7,11,9,8,8,Comum,Normal
+408583,25-Sala 13,G 8,G,8,11,10,8,6,Comum,Normal
+408584,25-Sala 13,G 9,G,9,11,11,8,6,Comum,Normal
+408585,25-Sala 13,G 10,G,10,11,12,8,4,Comum,Normal
+408586,25-Sala 13,G 11,G,11,11,13,8,4,Comum,Normal
+408587,25-Sala 13,G 12,G,12,11,14,8,2,Comum,Normal
+408588,25-Sala 13,G 13,G,13,11,15,8,2,Comum,Normal
+408589,25-Sala 13,G 14,G,14,11,16,8,0,Comum,Normal
+408590,25-Sala 13,G 15,G,15,11,18,8,2,Comum,Normal
+408591,25-Sala 13,G 16,G,16,11,19,8,2,Comum,Normal
+408592,25-Sala 13,G 17,G,17,11,20,8,4,Comum,Normal
+408593,25-Sala 13,G 18,G,18,11,21,8,4,Comum,Normal
+408594,25-Sala 13,G 19,G,19,11,22,8,6,Comum,Normal
+408595,25-Sala 13,G 20,G,20,11,23,8,6,Comum,Normal
+408596,25-Sala 13,G 21,G,21,11,24,8,8,Comum,Normal
+408597,25-Sala 13,G 22,G,22,11,25,8,8,Comum,Normal
+408598,25-Sala 13,G 23,G,23,11,26,8,10,Comum,Normal
+408599,25-Sala 13,G 24,G,24,11,27,8,10,Comum,Normal
+408600,25-Sala 13,G 25,G,25,11,28,8,12,Comum,Normal
+408601,25-Sala 13,G 26,G,26,11,29,8,12,Comum,Normal
+408602,25-Sala 13,G 27,G,27,11,30,8,14,Comum,Normal
+408603,25-Sala 13,G 28,G,28,11,31,8,14,Acompanhante,Acompanhante
+408604,25-Sala 13,G 29,G,29,11,32,8,16,Mobilidade reduzida,Mobilidade reduzida
+408607,25-Sala 13,F 1,F,1,12,3,7,14,Comum,Normal
+408608,25-Sala 13,F 2,F,2,12,4,7,12,Comum,Normal
+408609,25-Sala 13,F 3,F,3,12,5,7,12,Comum,Normal
+408610,25-Sala 13,F 4,F,4,12,6,7,10,Comum,Normal
+408611,25-Sala 13,F 5,F,5,12,7,7,10,Comum,Normal
+408612,25-Sala 13,F 6,F,6,12,8,7,8,Comum,Normal
+408613,25-Sala 13,F 7,F,7,12,9,7,8,Comum,Normal
+408614,25-Sala 13,F 8,F,8,12,10,7,6,Comum,Normal
+408615,25-Sala 13,F 9,F,9,12,11,7,6,Comum,Normal
+408616,25-Sala 13,F 10,F,10,12,12,7,4,Comum,Normal
+408617,25-Sala 13,F 11,F,11,12,13,7,4,Comum,Normal
+408618,25-Sala 13,F 12,F,12,12,14,7,2,Comum,Normal
+408619,25-Sala 13,F 13,F,13,12,15,7,2,Comum,Normal
+408620,25-Sala 13,F 14,F,14,12,16,7,0,Comum,Normal
+408621,25-Sala 13,F 15,F,15,12,18,7,2,Comum,Normal
+408622,25-Sala 13,F 16,F,16,12,19,7,2,Comum,Normal
+408623,25-Sala 13,F 17,F,17,12,20,7,4,Comum,Normal
+408624,25-Sala 13,F 18,F,18,12,21,7,4,Comum,Normal
+408625,25-Sala 13,F 19,F,19,12,22,7,6,Comum,Normal
+408626,25-Sala 13,F 20,F,20,12,23,7,6,Comum,Normal
+408627,25-Sala 13,F 21,F,21,12,24,7,8,Comum,Normal
+408628,25-Sala 13,F 22,F,22,12,25,7,8,Comum,Normal
+408629,25-Sala 13,F 23,F,23,12,26,7,10,Comum,Normal
+408630,25-Sala 13,F 24,F,24,12,27,7,10,Comum,Normal
+408631,25-Sala 13,F 25,F,25,12,28,7,12,Comum,Normal
+408632,25-Sala 13,F 26,F,26,12,29,7,12,Comum,Normal
+408633,25-Sala 13,F 27,F,27,12,30,7,14,Comum,Normal
+408634,25-Sala 13,F 28,F,28,12,31,7,14,Acompanhante,Acompanhante
+408635,25-Sala 13,F 29,F,29,12,32,7,16,Mobilidade reduzida,Mobilidade reduzida
+408638,25-Sala 13,E 1,E,1,13,3,6,14,Comum,Normal
+408639,25-Sala 13,E 2,E,2,13,4,6,12,Comum,Normal
+408640,25-Sala 13,E 3,E,3,13,5,6,12,Comum,Normal
+408641,25-Sala 13,E 4,E,4,13,6,6,10,Comum,Normal
+408642,25-Sala 13,E 5,E,5,13,7,6,10,Comum,Normal
+408643,25-Sala 13,E 6,E,6,13,8,6,8,Comum,Normal
+408644,25-Sala 13,E 7,E,7,13,9,6,8,Comum,Normal
+408645,25-Sala 13,E 8,E,8,13,10,6,6,Comum,Normal
+408646,25-Sala 13,E 9,E,9,13,11,6,6,Comum,Normal
+408647,25-Sala 13,E 10,E,10,13,12,6,4,Comum,Normal
+408648,25-Sala 13,E 11,E,11,13,13,6,4,Comum,Normal
+408649,25-Sala 13,E 12,E,12,13,14,6,2,Comum,Normal
+408650,25-Sala 13,E 13,E,13,13,15,6,2,Comum,Normal
+408651,25-Sala 13,E 14,E,14,13,16,6,0,Comum,Normal
+408652,25-Sala 13,E 15,E,15,13,18,6,2,Comum,Normal
+408653,25-Sala 13,E 16,E,16,13,19,6,2,Comum,Normal
+408654,25-Sala 13,E 17,E,17,13,20,6,4,Comum,Normal
+408655,25-Sala 13,E 18,E,18,13,21,6,4,Comum,Normal
+408656,25-Sala 13,E 19,E,19,13,22,6,6,Comum,Normal
+408657,25-Sala 13,E 20,E,20,13,23,6,6,Comum,Normal
+408658,25-Sala 13,E 21,E,21,13,24,6,8,Comum,Normal
+408659,25-Sala 13,E 22,E,22,13,25,6,8,Comum,Normal
+408660,25-Sala 13,E 23,E,23,13,26,6,10,Comum,Normal
+408661,25-Sala 13,E 24,E,24,13,27,6,10,Comum,Normal
+408662,25-Sala 13,E 25,E,25,13,28,6,12,Comum,Normal
+408663,25-Sala 13,E 26,E,26,13,29,6,12,Comum,Normal
+408664,25-Sala 13,E 27,E,27,13,30,6,14,Comum,Normal
+408665,25-Sala 13,E 28,E,28,13,31,6,14,Comum,Normal
+408666,25-Sala 13,E 29,E,29,13,32,6,16,Comum,Normal
+408669,25-Sala 13,D 1,D,1,14,3,5,14,Comum,Normal
+408670,25-Sala 13,D 2,D,2,14,4,5,12,Comum,Normal
+408671,25-Sala 13,D 3,D,3,14,5,5,12,Comum,Normal
+408672,25-Sala 13,D 4,D,4,14,6,5,10,Comum,Normal
+408673,25-Sala 13,D 5,D,5,14,7,5,10,Comum,Normal
+408674,25-Sala 13,D 6,D,6,14,8,5,8,Comum,Normal
+408675,25-Sala 13,D 7,D,7,14,9,5,8,Comum,Normal
+408676,25-Sala 13,D 8,D,8,14,10,5,6,Comum,Normal
+408677,25-Sala 13,D 9,D,9,14,11,5,6,Comum,Normal
+408678,25-Sala 13,D 10,D,10,14,12,5,4,Comum,Normal
+408679,25-Sala 13,D 11,D,11,14,13,5,4,Comum,Normal
+408680,25-Sala 13,D 12,D,12,14,14,5,2,Comum,Normal
+408681,25-Sala 13,D 13,D,13,14,15,5,2,Comum,Normal
+408682,25-Sala 13,D 14,D,14,14,16,5,0,Comum,Normal
+408683,25-Sala 13,D 15,D,15,14,18,5,2,Comum,Normal
+408684,25-Sala 13,D 16,D,16,14,19,5,2,Comum,Normal
+408685,25-Sala 13,D 17,D,17,14,20,5,4,Comum,Normal
+408686,25-Sala 13,D 18,D,18,14,21,5,4,Comum,Normal
+408687,25-Sala 13,D 19,D,19,14,22,5,6,Comum,Normal
+408688,25-Sala 13,D 20,D,20,14,23,5,6,Comum,Normal
+408689,25-Sala 13,D 21,D,21,14,24,5,8,Comum,Normal
+408690,25-Sala 13,D 22,D,22,14,25,5,8,Comum,Normal
+408691,25-Sala 13,D 23,D,23,14,26,5,10,Comum,Normal
+408692,25-Sala 13,D 24,D,24,14,27,5,10,Comum,Normal
+408693,25-Sala 13,D 25,D,25,14,28,5,12,Comum,Normal
+408694,25-Sala 13,D 26,D,26,14,29,5,12,Comum,Normal
+408695,25-Sala 13,D 27,D,27,14,30,5,14,Comum,Normal
+408696,25-Sala 13,D 28,D,28,14,31,5,14,Comum,Normal
+408697,25-Sala 13,D 29,D,29,14,32,5,16,Comum,Normal
+408700,25-Sala 13,C 1,C,1,15,3,4,14,Comum,Normal
+408701,25-Sala 13,C 2,C,2,15,4,4,12,Comum,Normal
+408702,25-Sala 13,C 3,C,3,15,5,4,12,Comum,Normal
+408703,25-Sala 13,C 4,C,4,15,6,4,10,Comum,Normal
+408704,25-Sala 13,C 5,C,5,15,7,4,10,Comum,Normal
+408705,25-Sala 13,C 6,C,6,15,8,4,8,Comum,Normal
+408706,25-Sala 13,C 7,C,7,15,9,4,8,Comum,Normal
+408707,25-Sala 13,C 8,C,8,15,10,4,6,Comum,Normal
+408708,25-Sala 13,C 9,C,9,15,11,4,6,Comum,Normal
+408709,25-Sala 13,C 10,C,10,15,12,4,4,Comum,Normal
+408710,25-Sala 13,C 11,C,11,15,13,4,4,Comum,Normal
+408711,25-Sala 13,C 12,C,12,15,14,4,2,Comum,Normal
+408712,25-Sala 13,C 13,C,13,15,15,4,2,Comum,Normal
+408713,25-Sala 13,C 14,C,14,15,16,4,0,Comum,Normal
+408714,25-Sala 13,C 15,C,15,15,18,4,2,Comum,Normal
+408715,25-Sala 13,C 16,C,16,15,19,4,2,Comum,Normal
+408716,25-Sala 13,C 17,C,17,15,20,4,4,Comum,Normal
+408717,25-Sala 13,C 18,C,18,15,21,4,4,Comum,Normal
+408718,25-Sala 13,C 19,C,19,15,22,4,6,Comum,Normal
+408719,25-Sala 13,C 20,C,20,15,23,4,6,Comum,Normal
+408720,25-Sala 13,C 21,C,21,15,24,4,8,Comum,Normal
+408721,25-Sala 13,C 22,C,22,15,25,4,8,Comum,Normal
+408722,25-Sala 13,C 23,C,23,15,26,4,10,Comum,Normal
+408723,25-Sala 13,C 24,C,24,15,27,4,10,Comum,Normal
+408724,25-Sala 13,C 25,C,25,15,28,4,12,Comum,Normal
+408725,25-Sala 13,C 26,C,26,15,29,4,12,Comum,Normal
+408726,25-Sala 13,C 27,C,27,15,30,4,14,Comum,Normal
+408727,25-Sala 13,C 28,C,28,15,31,4,14,Comum,Normal
+408728,25-Sala 13,C 29,C,29,15,32,4,16,Comum,Normal
+408731,25-Sala 13,B 4,B,4,16,6,3,10,Comum,Normal
+408732,25-Sala 13,B 5,B,5,16,7,3,10,Comum,Normal
+408733,25-Sala 13,B 6,B,6,16,8,3,8,Comum,Normal
+408734,25-Sala 13,B 7,B,7,16,9,3,8,Comum,Normal
+408735,25-Sala 13,B 8,B,8,16,10,3,6,Comum,Normal
+408736,25-Sala 13,B 9,B,9,16,11,3,6,Comum,Normal
+408737,25-Sala 13,B 10,B,10,16,12,3,4,Comum,Normal
+408738,25-Sala 13,B 11,B,11,16,13,3,4,Comum,Normal
+408739,25-Sala 13,B 12,B,12,16,14,3,2,Comum,Normal
+408740,25-Sala 13,B 13,B,13,16,15,3,2,Comum,Normal
+408741,25-Sala 13,B 14,B,14,16,16,3,0,Comum,Normal
+408742,25-Sala 13,B 15,B,15,16,18,3,2,Comum,Normal
+408743,25-Sala 13,B 16,B,16,16,19,3,2,Comum,Normal
+408744,25-Sala 13,B 17,B,17,16,20,3,4,Comum,Normal
+408745,25-Sala 13,B 18,B,18,16,21,3,4,Comum,Normal
+408746,25-Sala 13,B 19,B,19,16,22,3,6,Comum,Normal
+408747,25-Sala 13,B 20,B,20,16,23,3,6,Comum,Normal
+408748,25-Sala 13,B 21,B,21,16,24,3,8,Comum,Normal
+408749,25-Sala 13,B 22,B,22,16,25,3,8,Comum,Normal
+408750,25-Sala 13,B 23,B,23,16,26,3,10,Comum,Normal
+408751,25-Sala 13,B 24,B,24,16,27,3,10,Comum,Normal
+408752,25-Sala 13,B 25,B,25,16,28,3,12,Comum,Normal
+408753,25-Sala 13,B 26,B,26,16,29,3,12,Comum,Normal
+408756,25-Sala 13,A 7,A,7,17,9,2,8,Comum,Normal
+408757,25-Sala 13,A 8,A,8,17,10,2,6,Comum,Normal
+408758,25-Sala 13,A 9,A,9,17,11,2,6,Comum,Normal
+408759,25-Sala 13,A 10,A,10,17,12,2,4,Comum,Normal
+408760,25-Sala 13,A 11,A,11,17,13,2,4,Comum,Normal
+408761,25-Sala 13,A 12,A,12,17,14,2,2,Comum,Normal
+408762,25-Sala 13,A 13,A,13,17,15,2,2,Comum,Normal
+408763,25-Sala 13,A 14,A,14,17,16,2,0,Comum,Normal
+408764,25-Sala 13,A 15,A,15,17,18,2,2,Comum,Normal
+408765,25-Sala 13,A 16,A,16,17,19,2,2,Comum,Normal
+408766,25-Sala 13,A 17,A,17,17,20,2,4,Comum,Normal
+408767,25-Sala 13,A 18,A,18,17,21,2,4,Comum,Normal
+408768,25-Sala 13,A 19,A,19,17,22,2,6,Comum,Normal
+408769,25-Sala 13,A 20,A,20,17,23,2,6,Comum,Normal
+408770,25-Sala 13,A 21,A,21,17,24,2,8,Comum,Normal
+408771,25-Sala 13,A 22,A,22,17,25,2,8,Comum,Normal
+408772,25-Sala 13,A 23,A,23,17,26,2,10,Comum,Normal

@@ -1,0 +1,8 @@
+momento,etapa,sucesso,mensagem
+2026-11-29 23:30:17,programacao,1,464 sessões na programação; 464 novas; 0 removidas.
+2026-11-29 23:31:41,detalhes_filme,1,Detalhes atualizados de 26 filmes.
+2026-11-29 23:31:44,clima,1,Clima de 2026-11-28: 24 horas registradas.
+2026-11-29 23:35:46,leitura,1,72 leituras feitas.
+2026-11-29 23:35:46,leitura,1,392 leituras adiadas para a próxima execução (limite de tempo).
+2026-11-29 23:35:46,resumo_diario,1,2026-11-28: 0/0 sessões com leitura no início (100%); 0 leituras; 0 falhas no log.
+2026-11-29 23:35:46,execucao,1,101 requisições nesta execução.
