@@ -445,3 +445,19 @@ momento,etapa,sucesso,mensagem
 2026-11-30 15:46:52,leitura,0,Falha ao ler o mapa da sessão 87785388.
 2026-11-30 15:46:59,leitura,1,19 leituras feitas.
 2026-11-30 15:46:59,execucao,1,32 requisições nesta execução.
+2026-11-30 15:50:18,leitura,1,Sessão 87781148: vendas encerradas (mapa indisponível após o início).
+2026-11-30 15:50:22,leitura,1,Sessão 87782491: vendas encerradas (mapa indisponível após o início).
+2026-11-30 15:50:25,leitura,1,Sessão 87782975: vendas encerradas (mapa indisponível após o início).
+2026-11-30 15:50:28,leitura,1,Sessão 87793934: vendas encerradas (mapa indisponível após o início).
+2026-11-30 15:50:31,leitura,1,Sessão 87780830: vendas encerradas (mapa indisponível após o início).
+2026-11-30 15:50:34,leitura,1,Sessão 87780909: vendas encerradas (mapa indisponível após o início).
+2026-11-30 15:50:38,leitura,1,Sessão 87782521: vendas encerradas (mapa indisponível após o início).
+2026-11-30 15:50:41,leitura,1,Sessão 87782446: vendas encerradas (mapa indisponível após o início).
+2026-11-30 15:50:44,leitura,1,Sessão 87780810: vendas encerradas (mapa indisponível após o início).
+2026-11-30 15:50:47,leitura,1,Sessão 87782443: vendas encerradas (mapa indisponível após o início).
+2026-11-30 15:50:50,leitura,1,Sessão 87780779: vendas encerradas (mapa indisponível após o início).
+2026-11-30 15:50:54,leitura,1,Sessão 87782523: vendas encerradas (mapa indisponível após o início).
+2026-11-30 15:51:31,leitura,0,Falha ao ler o mapa da sessão 87785078.
+2026-11-30 15:51:34,leitura,0,Falha ao ler o mapa da sessão 87785388.
+2026-11-30 15:51:37,leitura,1,11 leituras feitas.
+2026-11-30 15:51:37,execucao,1,25 requisições nesta execução.
