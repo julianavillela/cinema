@@ -1,0 +1,7 @@
+momento,etapa,sucesso,mensagem
+2026-11-30 00:01:46,detalhes_filme,1,Detalhes atualizados de 26 filmes.
+2026-11-30 00:01:49,trailers,1,18 trailers registrados de 18 encontrados.
+2026-11-30 00:02:22,clima,0,Não foi possível obter o clima.
+2026-11-30 00:06:24,leitura,1,70 leituras feitas.
+2026-11-30 00:06:24,leitura,1,67 leituras adiadas para a próxima execução (limite de tempo).
+2026-11-30 00:06:24,execucao,1,98 requisições nesta execução.
