@@ -1,0 +1,61 @@
+# Coletor de vendas de sessões de cinema.
+#
+# Disparo principal: cron-job.org chama a API do GitHub a cada 5 minutos ("workflow_dispatch").
+# Disparo de reserva: agendamento do próprio GitHub a cada 30 minutos, caso o cron-job.org falhe.
+# Execuções a mais não causam problema: o coletor só lê o que está na hora, segundo a agenda.
+
+name: Coletor de vendas
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/30 * * * *"
+
+# Uma execução por vez, para que duas não gravem os mesmos arquivos ao mesmo tempo.
+concurrency:
+  group: coletor
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Preparar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install -r coletor/requirements.txt
+
+      - name: Executar o coletor
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python -m coletor.executar
+
+      # Grava os dados mesmo se o passo anterior indicar problema (por exemplo, cobertura baixa),
+      # para não perder o que foi coletado.
+      - name: Salvar os dados no repositório
+        if: always()
+        run: |
+          git config user.name "coletor-automatico"
+          git config user.email "coletor-automatico@users.noreply.github.com"
+          git add dados
+          if git diff --cached --quiet; then
+            echo "Nada novo para salvar."
+            exit 0
+          fi
+          git commit -m "Coleta $(TZ=America/Sao_Paulo date '+%Y-%m-%d %H:%M')"
+          for tentativa in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1
