@@ -40,3 +40,5 @@ momento,etapa,sucesso,mensagem
 2026-11-30 01:45:18,execucao,1,0 requisições nesta execução.
 2026-11-30 01:50:17,execucao,1,0 requisições nesta execução.
 2026-11-30 01:55:14,execucao,1,0 requisições nesta execução.
+2026-11-30 02:00:24,resumo_diario,1,2026-11-29: 0/0 sessões com leitura no início (100%); 365 leituras; 0 falhas no log.
+2026-11-30 02:00:24,execucao,1,0 requisições nesta execução.
