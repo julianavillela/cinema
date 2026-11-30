@@ -25,11 +25,16 @@ jobs:
     timeout-minutes: 20
 
     steps:
+      # Baixa a versão MAIS RECENTE do ramo main (e não a do momento em que a execução foi chamada).
+      # Isso importa quando a execução fica na fila esperando a anterior terminar: assim ela
+      # parte dos dados que a anterior acabou de salvar, sem conflito.
       - name: Baixar o repositório
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+        with:
+          ref: main
 
       - name: Preparar o Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -55,7 +60,10 @@ jobs:
           fi
           git commit -m "Coleta $(TZ=America/Sao_Paulo date '+%Y-%m-%d %H:%M')"
           for tentativa in 1 2 3; do
-            git pull --rebase && git push && exit 0
+            git push origin HEAD:main && exit 0
+            # Só chega aqui se alguém salvou algo no main durante a execução (por exemplo, uma
+            # alteração de código). Junta as duas versões e tenta de novo.
+            git pull --rebase origin main || { git rebase --abort; exit 1; }
             sleep 10
           done
           exit 1
