@@ -30,6 +30,7 @@ TABELAS_DE_EVENTOS = {
     "mudancas_assento": "tb_mudancas_assento",
     "compras": "tb_compras",
     "trailer_diario": "tb_trailer_diario",
+    "clima_hora": "tb_clima_hora",
     "log_coleta": "tb_log_coleta",
 }
 

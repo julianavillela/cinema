@@ -41,6 +41,10 @@ URL_FILME = "https://api-content.ingresso.com/v0/events/url-key/{chave_filme}/pa
 URL_ASSENTOS = "https://api.ingresso.com/v1/sessions/{id_sessao}/sections/{id_setor}/seats"
 URL_YOUTUBE = "https://www.googleapis.com/youtube/v3/videos"
 
+# Clima por hora na localização do cinema (Open-Meteo: gratuito e sem chave).
+URL_CLIMA = "https://api.open-meteo.com/v1/forecast"
+VARIAVEIS_CLIMA = "temperature_2m,apparent_temperature,precipitation,relative_humidity_2m"
+
 CABECALHOS = {
     "User-Agent": "coletor-tcc-ocupacao/0.2 (pesquisa academica; baixa frequencia)",
     "Accept": "application/json",

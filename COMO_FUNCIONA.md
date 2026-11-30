@@ -83,8 +83,13 @@ Depois compara com o que já conhecia:
 Para cada filme em cartaz, busca informações extras: **data de estreia**, **país de origem**,
 se é **relançamento**, diretor, elenco e **em quantos cinemas está passando**.
 
-### Passo 5 — Trailers no YouTube (uma vez por dia, se houver chave)
-Anota quantas **visualizações, curtidas e comentários** cada trailer tem naquele dia.
+### Passo 5 — Trailers e clima (uma vez por dia)
+- **Trailers (se houver chave do YouTube):** anota quantas **visualizações, curtidas e comentários**
+  cada trailer tem naquele dia.
+- **Clima:** anota, para cada hora do dia anterior, a **temperatura**, a **sensação térmica**, a **chuva**
+  e a **umidade** na localização do cinema (Barra da Tijuca). A fonte é a Open-Meteo, gratuita.
+  Na tabela de sessões aparecem prontas a temperatura e a chuva da hora da sessão e a chuva
+  das 3 horas anteriores.
 
 ### Passo 6 — Tirar as fotos das sessões (a parte principal)
 O programa passa pelas sessões, **da mais próxima para a mais distante**, e pergunta à agenda:
@@ -216,7 +221,7 @@ GROUP BY dia_semana;
 
 | Quando | O quê |
 |---|---|
-| **Uma vez só, no começo** | Configurar o cron-job.org e (se quiser) a chave do YouTube — passo a passo em `coletor/README.md` |
+| **Uma vez só, no começo** | Configurar o cron-job.org e (se quiser) a chave do YouTube — passo a passo em `coletor/README.md`. O clima não precisa de configuração. |
 | **Uma vez por semana (5 minutos)** | Abrir `dados/resumos/` no GitHub e ver se a cobertura está perto de 100% |
 | **Se chegar e-mail de erro do GitHub** | Abrir a aba "Actions" do repositório e ver a mensagem (ou pedir ajuda) |
 | **Quando quiser analisar** | `git pull` + `python -m coletor.montar_banco` e usar SQL |
@@ -257,7 +262,7 @@ cinema/
 │   ├── configuracao.py         parâmetros (cinema, agenda, horários)
 │   ├── executar.py             o "roteiro" dos passos 1 a 9
 │   ├── agenda.py               decide quando fotografar cada sessão
-│   ├── acesso_site.py          conversa com o Ingresso.com e o YouTube
+│   ├── acesso_site.py          conversa com o Ingresso.com, o YouTube e a Open-Meteo (clima)
 │   ├── processamento.py        transforma as respostas do site em linhas de planilha
 │   ├── armazenamento.py        grava e lê as planilhas e o caderno de memória
 │   ├── montar_banco.py         gera o banco de dados para análise
@@ -265,7 +270,7 @@ cinema/
 │   └── README.md               passo a passo da configuração
 ├── dados/                    ← criado pelo coletor
 │   ├── cadastros/              cinemas, salas, assentos, sessões
-│   ├── eventos/                leituras, mudanças, compras, trailers, log (um arquivo por dia)
+│   ├── eventos/                leituras, mudanças, compras, trailers, clima, log (um arquivo por dia)
 │   ├── estado/                 caderno de memória do coletor (não precisa mexer)
 │   └── resumos/                cobertura de cada dia
 ├── testes/                   ← testes automáticos do programa

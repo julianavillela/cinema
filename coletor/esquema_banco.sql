@@ -23,7 +23,9 @@ CREATE TABLE IF NOT EXISTS tb_cinemas (
     rede            TEXT,               -- ex.: UCI, Cinemark, Kinoplex
     bairro          TEXT,
     cidade          TEXT,
-    uf              TEXT
+    uf              TEXT,
+    latitude        REAL,               -- localização do cinema, usada para buscar o clima
+    longitude       REAL
 );
 
 -- Um registro por sala de cada cinema.
@@ -194,10 +196,14 @@ CREATE TABLE IF NOT EXISTS tb_trailer_diario (
 );
 
 -- Clima por hora (chuva e temperatura).
+-- Fonte: Open-Meteo (modelo meteorológico em grade de alguns quilômetros), na localização do cinema.
+-- Não é medição de pluviômetro: para chuva, que varia muito entre bairros, é uma aproximação.
 CREATE TABLE IF NOT EXISTS tb_clima_hora (
-    data_hora           TEXT PRIMARY KEY,   -- 'AAAA-MM-DD HH:00:00'
-    chuva_mm            REAL,
-    temperatura_c       REAL
+    data_hora           TEXT PRIMARY KEY,   -- 'AAAA-MM-DD HH:00:00', horário do Rio
+    temperatura_c       REAL,               -- temperatura do ar a 2 m do chão
+    sensacao_termica_c  REAL,
+    chuva_mm            REAL,               -- chuva acumulada na hora anterior ao horário indicado
+    umidade_pct         REAL                -- umidade relativa do ar, em %
 );
 
 -- Calendário com feriados e períodos especiais.
@@ -266,6 +272,21 @@ desistencias AS (
     FROM tb_mudancas_assento
     WHERE tipo_evento = 'desistencia'
     GROUP BY id_sessao
+),
+
+clima_sessao AS (
+    -- Clima na hora de início da sessão e chuva acumulada nas 3 horas anteriores ao início.
+    SELECT
+        s.id_sessao,
+        MAX(CASE WHEN ch.data_hora = strftime('%Y-%m-%d %H:00:00', s.data_hora_inicio) THEN ch.temperatura_c END)      AS temperatura_c_inicio,
+        MAX(CASE WHEN ch.data_hora = strftime('%Y-%m-%d %H:00:00', s.data_hora_inicio) THEN ch.sensacao_termica_c END) AS sensacao_termica_c_inicio,
+        MAX(CASE WHEN ch.data_hora = strftime('%Y-%m-%d %H:00:00', s.data_hora_inicio) THEN ch.chuva_mm END)           AS chuva_mm_hora_inicio,
+        ROUND(SUM(CASE WHEN ch.data_hora < strftime('%Y-%m-%d %H:00:00', s.data_hora_inicio) THEN ch.chuva_mm ELSE 0 END), 1) AS chuva_mm_3h_antes
+    FROM tb_sessoes s
+    INNER JOIN tb_clima_hora ch
+        ON ch.data_hora >= strftime('%Y-%m-%d %H:00:00', s.data_hora_inicio, '-3 hours')
+        AND ch.data_hora <= strftime('%Y-%m-%d %H:00:00', s.data_hora_inicio)
+    GROUP BY s.id_sessao
 )
 
 SELECT
@@ -316,6 +337,10 @@ SELECT
     COALESCE(cp.compras_duplas, 0)             AS compras_duplas,
     COALESCE(cp.compras_grupos_3_ou_mais, 0)   AS compras_grupos_3_ou_mais,
     COALESCE(d.assentos_desistidos, 0)         AS assentos_desistidos,
+    cl.temperatura_c_inicio,
+    cl.sensacao_termica_c_inicio,
+    cl.chuva_mm_hora_inicio,
+    cl.chuva_mm_3h_antes,
     cv.quantidade_leituras
 FROM tb_sessoes s
 INNER JOIN tb_salas sa
@@ -329,7 +354,9 @@ LEFT JOIN compras cp
 LEFT JOIN desistencias d
     ON s.id_sessao = d.id_sessao
 LEFT JOIN tb_publico_ancine pa
-    ON s.id_sessao = pa.id_sessao;
+    ON s.id_sessao = pa.id_sessao
+LEFT JOIN clima_sessao cl
+    ON s.id_sessao = cl.id_sessao;
 
 
 -- Curva de vendas no formato "uma linha por leitura", com nome do filme e da sala.

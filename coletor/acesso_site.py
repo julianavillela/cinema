@@ -80,6 +80,19 @@ def buscar_mapa_assentos(id_sessao: str, id_setor: str):
     return baixar_json(url)
 
 
+def buscar_clima(latitude: float, longitude: float):
+    """Clima por hora dos últimos 2 dias e de hoje, na coordenada informada (horário do Rio)."""
+    parametros = {
+        "latitude": latitude,
+        "longitude": longitude,
+        "hourly": configuracao.VARIAVEIS_CLIMA,
+        "timezone": "America/Sao_Paulo",
+        "past_days": 2,
+        "forecast_days": 1,
+    }
+    return baixar_json(configuracao.URL_CLIMA, parametros)
+
+
 def buscar_estatisticas_youtube(ids_videos: list) -> dict:
     """Visualizações, curtidas e comentários de até 50 vídeos por consulta.
 

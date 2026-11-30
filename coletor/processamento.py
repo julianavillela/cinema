@@ -63,7 +63,8 @@ def juntar_lista(valores) -> str:
 # --------------------------------------------------------------------------
 
 def extrair_cinema(dados_cinema: dict) -> dict:
-    """Linha da tabela de cinemas."""
+    """Linha da tabela de cinemas, incluindo a localização usada para buscar o clima."""
+    localizacao = dados_cinema.get("geolocation") or {}
     return {
         "id_cinema": dados_cinema["id"],
         "nome_cinema": dados_cinema["name"],
@@ -71,7 +72,27 @@ def extrair_cinema(dados_cinema: dict) -> dict:
         "bairro": dados_cinema.get("neighborhood"),
         "cidade": dados_cinema.get("cityName"),
         "uf": dados_cinema.get("uf"),
+        "latitude": localizacao.get("lat"),
+        "longitude": localizacao.get("lng"),
     }
+
+
+def extrair_clima_do_dia(dados_clima: dict, data: str) -> list:
+    """Linhas da tabela de clima (uma por hora) para a data informada, no formato 'AAAA-MM-DD'."""
+    horas = dados_clima.get("hourly") or {}
+    linhas = []
+    for posicao, momento in enumerate(horas.get("time", [])):
+        # O momento vem como 'AAAA-MM-DDTHH:MM', já no horário do Rio.
+        if not momento.startswith(data):
+            continue
+        linhas.append({
+            "data_hora": momento.replace("T", " ") + ":00",
+            "temperatura_c": horas["temperature_2m"][posicao],
+            "sensacao_termica_c": horas["apparent_temperature"][posicao],
+            "chuva_mm": horas["precipitation"][posicao],
+            "umidade_pct": horas["relative_humidity_2m"][posicao],
+        })
+    return linhas
 
 
 def montar_id_sala(id_cinema: str, nome_sala: str) -> str:

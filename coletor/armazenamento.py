@@ -16,7 +16,7 @@ from coletor import configuracao
 
 # Colunas de cada arquivo, na mesma ordem e com os mesmos nomes das tabelas do banco.
 COLUNAS = {
-    "cinemas": ["id_cinema", "nome_cinema", "rede", "bairro", "cidade", "uf"],
+    "cinemas": ["id_cinema", "nome_cinema", "rede", "bairro", "cidade", "uf", "latitude", "longitude"],
     "salas": [
         "id_sala", "id_cinema", "nome_sala", "nome_completo_sala", "tipo_sala", "capacidade_mapa",
         "capacidade_declarada", "capacidade_ancine", "registro_ancine", "quantidade_linhas_mapa",
@@ -51,6 +51,7 @@ COLUNAS = {
         "quantidade_assentos", "fileira", "assentos", "evidencia",
     ],
     "trailer_diario": ["data", "id_filme", "titulo", "id_video", "visualizacoes", "curtidas", "comentarios"],
+    "clima_hora": ["data_hora", "temperatura_c", "sensacao_termica_c", "chuva_mm", "umidade_pct"],
     "log_coleta": ["momento", "etapa", "sucesso", "mensagem"],
 }
 

@@ -4,7 +4,8 @@ Execução do coletor (chamada a cada 5 minutos pelo GitHub Actions).
 Cada execução:
     1. Atualiza a programação a cada 6 horas (sessões novas, preços, cancelamentos).
     2. Atualiza os detalhes dos filmes uma vez por dia (estreia, país, cinemas exibindo).
-    3. Registra as visualizações dos trailers no YouTube uma vez por dia (se houver chave).
+    3. Registra as visualizações dos trailers no YouTube (se houver chave) e o clima de hora em hora
+       do dia anterior na localização do cinema, uma vez por dia cada.
     4. Faz as leituras do mapa de assentos que estão na hora, segundo a agenda.
     5. Grava os dados em CSV e a memória do coletor em JSON.
     6. Uma vez por dia, gera o resumo de cobertura do dia anterior.
@@ -148,6 +149,35 @@ def registrar_trailers(controle: dict, cadastros: dict, hoje: str, log: list) ->
     controle["ultimo_registro_trailers"] = hoje
     registrar(log, "trailers", True, f"{len(linhas)} trailers registrados de {len(videos)} encontrados.")
     return linhas
+
+
+def registrar_clima(controle: dict, cadastros: dict, agora: datetime, log: list) -> tuple:
+    """Clima de hora em hora do dia anterior, na localização do cinema (uma vez por dia).
+
+    Devolve (data, linhas). O dia anterior é usado porque já está completo.
+    """
+    ontem = (agora - timedelta(days=1)).strftime("%Y-%m-%d")
+    if controle.get("ultimo_registro_clima") == ontem:
+        return ontem, []
+
+    latitude = None
+    longitude = None
+    for cinema in cadastros["cinemas"].values():
+        if cinema.get("latitude") and cinema.get("longitude"):
+            latitude = cinema["latitude"]
+            longitude = cinema["longitude"]
+    if latitude is None:
+        return ontem, []
+
+    dados_clima = acesso_site.buscar_clima(latitude, longitude)
+    if dados_clima is None:
+        registrar(log, "clima", False, "Não foi possível obter o clima.")
+        return ontem, []
+
+    linhas = processamento.extrair_clima_do_dia(dados_clima, ontem)
+    controle["ultimo_registro_clima"] = ontem
+    registrar(log, "clima", True, f"Clima de {ontem}: {len(linhas)} horas registradas.")
+    return ontem, linhas
 
 
 def fazer_leituras(cadastros: dict, acompanhamento: dict, ordem_assentos: dict, agora: datetime, log: list) -> dict:
@@ -336,8 +366,9 @@ def principal() -> int:
     # 2. Detalhes dos filmes
     atualizar_detalhes_filmes(controle, cadastros, hoje, log)
 
-    # 3. Trailers
+    # 3. Trailers e clima (uma vez por dia cada)
     linhas_trailers = registrar_trailers(controle, cadastros, hoje, log)
+    data_clima, linhas_clima = registrar_clima(controle, cadastros, agora, log)
 
     # 4. Leituras do mapa de assentos
     novas = fazer_leituras(cadastros, acompanhamento, ordem_assentos, agora, log)
@@ -349,6 +380,7 @@ def principal() -> int:
     for tabela, linhas in novas.items():
         armazenamento.acrescentar_eventos(tabela, hoje, linhas)
     armazenamento.acrescentar_eventos("trailer_diario", hoje, linhas_trailers)
+    armazenamento.acrescentar_eventos("clima_hora", data_clima, linhas_clima)
 
     # 6. Resumo diário (depois de gravar, para incluir as leituras desta execução)
     if not gerar_resumo_diario(controle, cadastros, agora, log):

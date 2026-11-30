@@ -114,6 +114,24 @@ class TesteProgramacao(unittest.TestCase):
         self.assertEqual(removidas, 1)
 
 
+class TesteClima(unittest.TestCase):
+
+    def test_extrai_apenas_as_horas_do_dia_pedido(self):
+        dados = {
+            "hourly": {
+                "time": ["2026-11-28T23:00", "2026-11-29T00:00", "2026-11-29T01:00", "2026-11-30T00:00"],
+                "temperature_2m": [23.0, 22.4, 22.3, 21.0],
+                "apparent_temperature": [26.0, 25.3, 25.1, 24.0],
+                "precipitation": [0.0, 4.7, 2.4, 0.0],
+                "relative_humidity_2m": [90, 98, 98, 80],
+            }
+        }
+        linhas = processamento.extrair_clima_do_dia(dados, "2026-11-29")
+        self.assertEqual(len(linhas), 2)
+        self.assertEqual(linhas[0]["data_hora"], "2026-11-29 00:00:00")
+        self.assertEqual(linhas[0]["chuva_mm"], 4.7)
+
+
 class TesteMapaDeAssentos(unittest.TestCase):
 
     def setUp(self):
