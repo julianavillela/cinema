@@ -197,6 +197,11 @@ def fazer_leituras(cadastros: dict, acompanhamento: dict, ordem_assentos: dict, 
 
         id_sessao = registro["id_sessao"]
         inicio = processamento.ler_momento(registro["data_hora_inicio"])
+
+        # Sessões encerradas não são mais acompanhadas (a memória delas já foi apagada).
+        if sessao_encerrada(inicio, agora):
+            continue
+
         vista_em = processamento.ler_momento(registro["vista_pela_primeira_vez"])
         memoria = acompanhamento.setdefault(id_sessao, {"feitos": [], "status": ""})
 
@@ -217,13 +222,22 @@ def fazer_leituras(cadastros: dict, acompanhamento: dict, ordem_assentos: dict, 
         quantidade += 1
         if mapa is None or "lines" not in mapa:
             sessao_ja_comecou = agora >= inicio
-            if sessao_ja_comecou and acesso_site.ultimo_codigo_http == 404:
+            mapa_inexistente = acesso_site.ultimo_codigo_http == 404
+            if sessao_ja_comecou and mapa_inexistente:
                 # O mapa sai do ar alguns minutos após o início, quando as vendas se encerram.
-                # A sessão é dada como concluída, sem novas tentativas.
-                memoria["feitos"].extend(agenda.todas_as_vencidas(inicio, agora))
-                memoria["feitos"].append(-configuracao.MINUTOS_APOS_INICIO)
+                # A sessão é dada como concluída: todas as leituras planejadas ficam resolvidas.
+                todas = []
+                for minutos_antes, _ in agenda.leituras_planejadas(inicio):
+                    todas.append(minutos_antes)
+                memoria["feitos"] = todas
                 registrar(log, "leitura", True, f"Sessão {id_sessao}: vendas encerradas (mapa indisponível após o início).")
+            elif mapa_inexistente:
+                # Sessão futura sem mapa (provavelmente cancelada ou alterada no site).
+                # Não insiste a cada execução: tenta de novo só no próximo horário planejado.
+                memoria["feitos"] = agenda.todas_as_vencidas(inicio, agora)
+                registrar(log, "leitura", False, f"Sessão {id_sessao}: mapa indisponível (404); nova tentativa no próximo horário planejado.")
             else:
+                # Falha passageira (rede, servidor): tenta de novo na próxima execução.
                 registrar(log, "leitura", False, f"Falha ao ler o mapa da sessão {id_sessao}.")
             continue
 
@@ -267,6 +281,12 @@ def fazer_leituras(cadastros: dict, acompanhamento: dict, ordem_assentos: dict, 
     return novas
 
 
+def sessao_encerrada(inicio: datetime, agora: datetime) -> bool:
+    """Indica se a sessão já passou do tempo de acompanhamento (30 min após o início)."""
+    limite = inicio + timedelta(minutes=configuracao.MINUTOS_FIM_ACOMPANHAMENTO)
+    return agora > limite
+
+
 def limpar_acompanhamento(acompanhamento: dict, cadastros: dict, agora: datetime):
     """Remove da memória as sessões que já terminaram a agenda (30 min após o início) ou foram removidas."""
     for id_sessao in list(acompanhamento.keys()):
@@ -275,7 +295,7 @@ def limpar_acompanhamento(acompanhamento: dict, cadastros: dict, agora: datetime
             del acompanhamento[id_sessao]
             continue
         inicio = processamento.ler_momento(registro["data_hora_inicio"])
-        terminou = agora > inicio + timedelta(minutes=30)
+        terminou = sessao_encerrada(inicio, agora)
         removida = str(registro.get("removida_da_programacao")) == "1"
         if terminou or removida:
             del acompanhamento[id_sessao]

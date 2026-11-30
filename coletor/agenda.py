@@ -19,8 +19,9 @@ def minutos_planejados() -> list:
             minutos.add(valor)
             valor -= faixa["passo"]
 
-    # Leitura depois do início (valor negativo).
-    minutos.add(-configuracao.MINUTOS_APOS_INICIO)
+    # Leituras depois do início (valores negativos).
+    for minutos_depois in configuracao.MINUTOS_APOS_INICIO:
+        minutos.add(-minutos_depois)
     return sorted(minutos, reverse=True)
 
 

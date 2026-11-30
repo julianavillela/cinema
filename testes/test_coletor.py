@@ -25,7 +25,7 @@ class TesteAgenda(unittest.TestCase):
 
     def test_marcos_com_nome_estao_na_agenda(self):
         minutos = agenda.minutos_planejados()
-        for marco in [7 * 1440, 3 * 1440, 1440, 360, 60, 30, 5, 0, -15]:
+        for marco in [7 * 1440, 3 * 1440, 1440, 360, 60, 30, 5, 0, -5, -10]:
             self.assertIn(marco, minutos)
 
     def test_pausa_da_madrugada_retira_leituras_sem_nome(self):
@@ -71,6 +71,11 @@ class TesteAgenda(unittest.TestCase):
         escolhida, perdidas = agenda.leitura_vencida(inicio, datetime(2026, 12, 2, 10, 31, tzinfo=FUSO), feitos, vista_em)
         self.assertEqual(escolhida, 210)
         self.assertEqual(perdidas, [])
+
+    def test_sessao_encerrada_30_minutos_apos_o_inicio(self):
+        inicio = datetime(2026, 12, 2, 14, 0, tzinfo=FUSO)
+        self.assertFalse(executar.sessao_encerrada(inicio, datetime(2026, 12, 2, 14, 25, tzinfo=FUSO)))
+        self.assertTrue(executar.sessao_encerrada(inicio, datetime(2026, 12, 2, 14, 35, tzinfo=FUSO)))
 
     def test_leitura_atrasada_nao_recebe_nome_do_marco(self):
         self.assertEqual(agenda.nome_do_marco(0, -2), "inicio")

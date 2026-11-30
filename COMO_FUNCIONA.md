@@ -110,7 +110,7 @@ Quando está na hora:
 > **Na primeira foto de uma sessão** não existe "foto anterior". Então o programa anota quem já estava
 > sentado como **situação inicial**. Assim dá para saber a história completa da sessão.
 
-> **Depois que o filme começa**, o site tira o mapa do ar (uns 20 minutos após o início).
+> **Depois que o filme começa**, o site tira o mapa do ar (entre 10 e 20 minutos após o início).
 > Quando isso acontece, o programa entende que as vendas acabaram e para de acompanhar a sessão.
 
 ### Passo 7 — Anotar nas planilhas
@@ -143,7 +143,7 @@ Quanto mais perto do horário da sessão, mais fotos — porque é quando mais s
 | De 6 a 2 horas | a cada 30 minutos |
 | De 2 horas a 30 minutos | a cada 15 minutos |
 | Últimos 30 minutos | a cada 5 minutos |
-| 15 minutos depois do início | 1 foto (para ver quem comprou atrasado) |
+| 5 e 10 minutos depois do início | 2 fotos (para ver quem comprou atrasado) |
 
 Três regras extras:
 
@@ -164,7 +164,7 @@ Três regras extras:
 | Quarta, 14:40 | Foto do marco **6h** |
 | Quarta, 19:40 | Foto do marco **1h** |
 | Quarta, 20:10 a 20:40 | Fotos de 5 em 5 minutos (marcos **30min**, **15min**, **5min**, **início**) |
-| Quarta, 20:55 | Foto **15 min depois do início** |
+| Quarta, 20:45 e 20:50 | Fotos **5 e 10 min depois do início** |
 | Quarta, ~21:00 | O mapa sai do ar → a sessão é encerrada. Tudo fica guardado nas planilhas. |
 
 São cerca de 60 a 70 fotos por sessão, e cerca de 2.400 por dia no UCI inteiro.

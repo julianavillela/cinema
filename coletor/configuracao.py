@@ -81,8 +81,12 @@ FAIXAS_DA_AGENDA = [
     {"de": 30, "ate": 0, "passo": 5},                                                     # últimos 30 min: a cada 5 min
 ]
 
-# Leitura extra depois do início, para ver se ainda há vendas.
-MINUTOS_APOS_INICIO = 15
+# Leituras extras depois do início, para ver quem compra atrasado.
+# O site costuma tirar o mapa do ar entre 10 e 20 minutos após o início; por isso as leituras são cedo.
+MINUTOS_APOS_INICIO = [5, 10]
+
+# Tempo após o início a partir do qual a sessão não é mais acompanhada.
+MINUTOS_FIM_ACOMPANHAMENTO = 30
 
 # Marcos com nome: usados nas colunas "vendidos_24h", "vendidos_1h" etc. da visão de resumo.
 # Esses marcos nunca são pulados pela pausa da madrugada.
@@ -99,7 +103,8 @@ MARCOS_COM_NOME = {
     15: "15min",
     5: "5min",
     0: "inicio",
-    -MINUTOS_APOS_INICIO: "apos_15min",
+    -5: "apos_5min",
+    -10: "apos_10min",
 }
 
 # Pausa da madrugada: leituras sem nome que cairiam nesse horário são puladas,

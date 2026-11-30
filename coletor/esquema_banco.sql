@@ -131,7 +131,7 @@ CREATE TABLE IF NOT EXISTS tb_leituras (
     momento_leitura         TEXT,       -- 'AAAA-MM-DD HH:MM:SS'
     minutos_para_inicio     INTEGER,
     marco_antecedencia      TEXT,       -- marco planejado da agenda: '7d', '3d', '48h', '24h', '6h', '3h', '2h',
-                                        -- '1h', '30min', '15min', '5min', 'inicio', 'apos_15min' ou 'intermediaria'
+                                        -- '1h', '30min', '15min', '5min', 'inicio', 'apos_5min', 'apos_10min' ou 'intermediaria'
     assentos_ocupados       INTEGER,    -- vendidos
     assentos_reservados     INTEGER,    -- presos em carrinhos ainda não pagos
     assentos_livres         INTEGER,

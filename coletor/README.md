@@ -34,7 +34,7 @@ Em cada execução, o coletor:
 | 6h a 2h | a cada 30 min |
 | 2h a 30 min | a cada 15 min |
 | Últimos 30 min | a cada 5 min |
-| 15 min após o início | 1 leitura |
+| 5 e 10 min após o início | 2 leituras |
 
 Entre 1h e 7h da manhã, as leituras intermediárias são puladas. Os marcos com nome
 (7d, 3d, 48h, 24h, 6h, 3h, 2h, 1h, 30min, 15min, 5min, início) nunca são pulados.
