@@ -423,6 +423,9 @@ def comparar_leituras(status_anterior: dict, status_atual: dict, leitura: dict) 
                 evento = "reserva"
             elif antes == "reservado" and status == "livre":
                 evento = "desistencia"
+            elif antes == "ocupado" and status == "livre":
+                # Ingresso já vendido que voltou a ficar disponível: cancelamento, estorno ou troca de lugar.
+                evento = "cancelamento"
             else:
                 evento = "outro"
 

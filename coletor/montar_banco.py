@@ -93,6 +93,17 @@ def principal():
             quantidade += carregar_csv(conexao, caminho, tabela)
         print(f"{tabela}: {quantidade} linhas")
 
+    # Os dados gravados antes de 30/11/2026 registravam "ocupado -> livre" como 'outro'.
+    # A correção abaixo deixa todo o histórico com a classificação atual ('cancelamento').
+    conexao.execute(
+        """
+        UPDATE tb_mudancas_assento
+        SET tipo_evento = 'cancelamento'
+        WHERE status_anterior = 'ocupado'
+            AND status_novo = 'livre'
+        """
+    )
+
     conexao.commit()
     conexao.close()
     print(f"Banco gerado em {destino.resolve()}")

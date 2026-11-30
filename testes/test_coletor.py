@@ -185,6 +185,16 @@ class TesteMapaDeAssentos(unittest.TestCase):
             if compra["quantidade_assentos"] == 4:
                 self.assertEqual(compra["assentos"], "L 3, L 4, L 5, L 6")
 
+    def test_classificacao_dos_eventos(self):
+        momento = datetime(2026, 11, 30, 14, 0, tzinfo=FUSO)
+        leitura = processamento.montar_leitura(self.mapa_2, "87785266", momento, 0, "inicio")
+        antes = {"a": "livre", "b": "reservado", "c": "ocupado", "d": "livre"}
+        depois = {"a": "ocupado", "b": "livre", "c": "livre", "d": "reservado"}
+        eventos = {}
+        for mudanca in processamento.comparar_leituras(antes, depois, leitura):
+            eventos[mudanca["id_assento"]] = mudanca["tipo_evento"]
+        self.assertEqual(eventos, {"a": "venda", "b": "desistencia", "c": "cancelamento", "d": "reserva"})
+
     def test_estado_compacto_ida_e_volta(self):
         status = processamento.status_dos_assentos(self.mapa_1)
         ordem = sorted(status.keys())

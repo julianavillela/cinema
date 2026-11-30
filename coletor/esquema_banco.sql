@@ -155,7 +155,9 @@ CREATE TABLE IF NOT EXISTS tb_mudancas_assento (
     minutos_para_inicio     INTEGER,
     status_anterior         TEXT,       -- 'livre', 'reservado', 'ocupado', 'bloqueado' ou 'inicio_coleta'
     status_novo             TEXT,
-    tipo_evento             TEXT        -- 'venda', 'reserva', 'desistencia', 'situacao_inicial' ou 'outro'
+    tipo_evento             TEXT        -- 'venda' (livre/reservado -> ocupado), 'reserva' (-> reservado),
+                                        -- 'desistencia' (reservado -> livre), 'cancelamento' (ocupado -> livre:
+                                        -- ingresso cancelado, estornado ou troca de lugar), 'situacao_inicial' ou 'outro'
 );
 
 -- Uma linha por compra provável: assentos vendidos no mesmo intervalo,

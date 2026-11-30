@@ -102,7 +102,8 @@ Quando está na hora:
 3. **Compara com a foto anterior** e anota cada lugar que mudou:
    - estava livre e agora está ocupado → **venda**;
    - estava livre e agora está reservado → **alguém abriu um carrinho**;
-   - estava reservado e voltou a ficar livre → **desistência**.
+   - estava reservado e voltou a ficar livre → **desistência**;
+   - estava ocupado e voltou a ficar livre → **cancelamento** (ingresso cancelado, estornado ou troca de lugar).
 4. **Descobre quem comprou junto**: lugares vendidos no mesmo intervalo, na mesma fileira e lado a lado
    provavelmente foram uma compra só (um casal, uma família...).
 5. **Guarda no caderno** como a sala estava, para comparar na próxima vez.
