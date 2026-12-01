@@ -986,3 +986,9 @@ momento,etapa,sucesso,mensagem
 2026-11-30 23:25:15,execucao,1,1 requisições nesta execução.
 2026-11-30 23:30:44,leitura,1,8 leituras feitas.
 2026-11-30 23:30:44,execucao,1,8 requisições nesta execução.
+2026-11-30 23:35:19,programacao,1,682 sessões na programação; 277 novas; 6 removidas.
+2026-11-30 23:35:25,detalhes_filme,1,Detalhes atualizados de 2 filmes.
+2026-11-30 23:39:28,leitura,1,74 leituras feitas.
+2026-11-30 23:39:28,leitura,1,210 leituras adiadas para a próxima execução (limite de tempo).
+2026-11-30 23:39:28,leitura_perdida,0,35 leituras planejadas ficaram para trás.
+2026-11-30 23:39:28,execucao,1,78 requisições nesta execução.
