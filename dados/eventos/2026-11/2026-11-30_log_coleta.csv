@@ -920,3 +920,6 @@ momento,etapa,sucesso,mensagem
 2026-11-30 21:16:05,execucao,1,16 requisições nesta execução.
 2026-11-30 21:20:54,leitura,1,12 leituras feitas.
 2026-11-30 21:20:54,execucao,1,12 requisições nesta execução.
+2026-11-30 21:25:16,leitura,1,Sessão 87780804: vendas encerradas (mapa indisponível após o início).
+2026-11-30 21:25:35,leitura,1,6 leituras feitas.
+2026-11-30 21:25:35,execucao,1,7 requisições nesta execução.
