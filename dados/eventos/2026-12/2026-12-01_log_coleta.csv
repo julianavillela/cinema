@@ -213,3 +213,7 @@ momento,etapa,sucesso,mensagem
 2026-12-01 11:31:20,execucao,1,18 requisições nesta execução.
 2026-12-01 11:35:17,leitura,1,1 leituras feitas.
 2026-12-01 11:35:17,execucao,1,1 requisições nesta execução.
+2026-12-01 11:40:25,programacao,1,731 sessões na programação; 49 novas; 0 removidas.
+2026-12-01 11:40:31,detalhes_filme,1,Detalhes atualizados de 2 filmes.
+2026-12-01 11:44:00,leitura,1,61 leituras feitas.
+2026-12-01 11:44:00,execucao,1,65 requisições nesta execução.
