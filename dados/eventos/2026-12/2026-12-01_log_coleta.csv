@@ -335,3 +335,5 @@ momento,etapa,sucesso,mensagem
 2026-12-01 15:32:06,leitura,0,Sessão 87825273: mapa indisponível (404); nova tentativa no próximo horário planejado.
 2026-12-01 15:32:06,leitura,1,26 leituras feitas.
 2026-12-01 15:32:06,execucao,1,31 requisições nesta execução.
+2026-12-01 15:35:35,leitura,1,5 leituras feitas.
+2026-12-01 15:35:35,execucao,1,5 requisições nesta execução.
