@@ -490,3 +490,7 @@ momento,etapa,sucesso,mensagem
 2026-12-01 20:40:32,leitura,0,Sessão 87690407: mapa indisponível (404); nova tentativa no próximo horário planejado.
 2026-12-01 20:41:15,leitura,1,17 leituras feitas.
 2026-12-01 20:41:15,execucao,1,18 requisições nesta execução.
+2026-12-01 20:45:18,leitura,1,Sessão 87785364: vendas encerradas (mapa indisponível após o início).
+2026-12-01 20:46:01,leitura,0,Sessão 87785025: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-01 20:46:35,leitura,1,22 leituras feitas.
+2026-12-01 20:46:35,execucao,1,24 requisições nesta execução.
