@@ -961,3 +961,7 @@ momento,etapa,sucesso,mensagem
 2026-11-30 22:35:18,execucao,1,2 requisições nesta execução.
 2026-11-30 22:40:41,leitura,1,5 leituras feitas.
 2026-11-30 22:40:41,execucao,1,5 requisições nesta execução.
+2026-11-30 22:45:19,leitura,0,Sessão 87785386: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-11-30 22:45:22,leitura,0,Sessão 87784740: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-11-30 22:45:46,leitura,1,8 leituras feitas.
+2026-11-30 22:45:46,execucao,1,10 requisições nesta execução.
