@@ -595,3 +595,6 @@ momento,etapa,sucesso,mensagem
 2026-12-01 23:21:06,execucao,1,13 requisições nesta execução.
 2026-12-01 23:25:17,leitura,1,1 leituras feitas.
 2026-12-01 23:25:17,execucao,1,1 requisições nesta execução.
+2026-12-01 23:30:37,leitura,0,Sessão 87782476: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-01 23:30:47,leitura,1,8 leituras feitas.
+2026-12-01 23:30:47,execucao,1,9 requisições nesta execução.
