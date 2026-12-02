@@ -607,3 +607,7 @@ momento,etapa,sucesso,mensagem
 2026-12-01 23:45:23,leitura,0,Sessão 87785025: mapa indisponível (404); nova tentativa no próximo horário planejado.
 2026-12-01 23:45:40,leitura,1,7 leituras feitas.
 2026-12-01 23:45:40,execucao,1,8 requisições nesta execução.
+2026-12-01 23:50:23,programacao,1,651 sessões na programação; 13 novas; 12 removidas.
+2026-12-01 23:50:26,detalhes_filme,1,Detalhes atualizados de 1 filmes.
+2026-12-01 23:51:18,leitura,1,16 leituras feitas.
+2026-12-01 23:51:18,execucao,1,19 requisições nesta execução.
