@@ -503,3 +503,7 @@ momento,etapa,sucesso,mensagem
 2026-12-01 21:01:10,leitura,0,Sessão 87785056: mapa indisponível (404); nova tentativa no próximo horário planejado.
 2026-12-01 21:02:34,leitura,1,37 leituras feitas.
 2026-12-01 21:02:34,execucao,1,39 requisições nesta execução.
+2026-12-01 21:05:17,leitura,1,Sessão 87784910: vendas encerradas (mapa indisponível após o início).
+2026-12-01 21:05:40,leitura,0,Sessão 87690409: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-01 21:05:40,leitura,1,6 leituras feitas.
+2026-12-01 21:05:40,execucao,1,8 requisições nesta execução.
