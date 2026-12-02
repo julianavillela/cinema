@@ -543,3 +543,7 @@ momento,etapa,sucesso,mensagem
 2026-12-01 22:00:45,leitura,0,Sessão 87785056: mapa indisponível (404); nova tentativa no próximo horário planejado.
 2026-12-01 22:03:00,leitura,1,43 leituras feitas.
 2026-12-01 22:03:00,execucao,1,45 requisições nesta execução.
+2026-12-01 22:05:12,leitura,1,Sessão 87785064: vendas encerradas (mapa indisponível após o início).
+2026-12-01 22:05:19,leitura,0,Sessão 87690409: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-01 22:05:19,leitura,1,1 leituras feitas.
+2026-12-01 22:05:19,execucao,1,3 requisições nesta execução.
