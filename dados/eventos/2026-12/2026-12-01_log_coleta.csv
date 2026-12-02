@@ -528,3 +528,7 @@ momento,etapa,sucesso,mensagem
 2026-12-01 21:40:44,leitura,0,Sessão 87690407: mapa indisponível (404); nova tentativa no próximo horário planejado.
 2026-12-01 21:41:27,leitura,1,21 leituras feitas.
 2026-12-01 21:41:27,execucao,1,22 requisições nesta execução.
+2026-12-01 21:45:56,leitura,0,Falha ao ler o mapa da sessão 87785064.
+2026-12-01 21:46:09,leitura,0,Sessão 87785025: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-01 21:47:31,leitura,1,30 leituras feitas.
+2026-12-01 21:47:31,execucao,1,32 requisições nesta execução.
