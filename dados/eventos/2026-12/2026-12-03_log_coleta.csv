@@ -388,3 +388,7 @@ momento,etapa,sucesso,mensagem
 2026-12-03 17:55:40,execucao,1,8 requisições nesta execução.
 2026-12-03 18:02:14,leitura,1,31 leituras feitas.
 2026-12-03 18:02:14,execucao,1,31 requisições nesta execução.
+2026-12-03 18:05:31,programacao,1,598 sessões na programação; 0 novas; 0 removidas.
+2026-12-03 18:06:26,leitura,1,17 leituras feitas.
+2026-12-03 18:06:26,leitura_perdida,0,30 leituras planejadas ficaram para trás.
+2026-12-03 18:06:26,execucao,1,19 requisições nesta execução.
