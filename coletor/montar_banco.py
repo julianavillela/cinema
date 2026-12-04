@@ -104,6 +104,51 @@ def principal():
         """
     )
 
+    # Antes de 04/12/2026 o coletor não preenchia "cancelada_no_dia". A correção abaixo usa o log:
+    # se o mapa respondeu 404 no próprio dia da sessão, antes do início, e não houve leitura depois
+    # disso, a sessão é marcada como cancelada no dia.
+    conexao.execute(
+        """
+        WITH respostas_404 AS (
+            -- Mensagens no formato 'Sessão <id>: mapa indisponível ... (404) ...'
+            SELECT
+                substr(mensagem, 8, instr(mensagem, ':') - 8) AS id_sessao,
+                momento
+            FROM tb_log_coleta
+            WHERE mensagem LIKE 'Sessão %mapa indisponível%404%'
+        ),
+
+        cancelamentos AS (
+            SELECT
+                s.id_sessao,
+                MIN(r.momento) AS percebido_em
+            FROM tb_sessoes s
+            INNER JOIN respostas_404 r
+                ON r.id_sessao = s.id_sessao
+            WHERE substr(r.momento, 1, 10) = s.data_sessao
+                AND r.momento < s.data_hora_inicio
+                AND NOT EXISTS (
+                    SELECT 1
+                    FROM tb_leituras le
+                    WHERE le.id_sessao = s.id_sessao
+                        AND le.momento_leitura > r.momento
+                )
+            GROUP BY s.id_sessao
+        )
+
+        UPDATE tb_sessoes
+        SET
+            cancelada_no_dia = 1,
+            cancelada_em = (
+                SELECT c.percebido_em
+                FROM cancelamentos c
+                WHERE c.id_sessao = tb_sessoes.id_sessao
+            )
+        WHERE COALESCE(cancelada_no_dia, 0) = 0
+            AND id_sessao IN (SELECT id_sessao FROM cancelamentos)
+        """
+    )
+
     conexao.commit()
     conexao.close()
     print(f"Banco gerado em {destino.resolve()}")

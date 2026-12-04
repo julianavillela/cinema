@@ -231,11 +231,25 @@ def fazer_leituras(cadastros: dict, acompanhamento: dict, ordem_assentos: dict, 
                     todas.append(minutos_antes)
                 memoria["feitos"] = todas
                 registrar(log, "leitura", True, f"Sessão {id_sessao}: vendas encerradas (mapa indisponível após o início).")
+            elif mapa_inexistente and agora.strftime("%Y-%m-%d") == registro["data_sessao"]:
+                # Mapa sumiu no próprio dia da sessão, antes do início: provável cancelamento de
+                # última hora (por exemplo, por falta de público). A sessão deixa de ser acompanhada.
+                registro["cancelada_no_dia"] = 1
+                if not registro.get("cancelada_em"):
+                    registro["cancelada_em"] = processamento.formatar_momento(agora)
+                todas = []
+                for minutos_antes, _ in agenda.leituras_planejadas(inicio):
+                    todas.append(minutos_antes)
+                memoria["feitos"] = todas
+                registrar(log, "sessao_cancelada", True,
+                          f"Sessão {id_sessao}: mapa indisponível antes do início, no dia da sessão (404); provável cancelamento.")
             elif mapa_inexistente:
-                # Sessão futura sem mapa (provavelmente cancelada ou alterada no site).
-                # Não insiste a cada execução: tenta de novo só no próximo horário planejado.
+                # Sessão de outro dia sem mapa (provavelmente cancelada ou alterada no site; a próxima
+                # atualização da programação deve marcá-la como removida). Tenta de novo só no próximo
+                # horário planejado. É um comportamento esperado, por isso não conta como falha.
                 memoria["feitos"] = agenda.todas_as_vencidas(inicio, agora)
-                registrar(log, "leitura", False, f"Sessão {id_sessao}: mapa indisponível (404); nova tentativa no próximo horário planejado.")
+                registrar(log, "sessao_sem_mapa", True,
+                          f"Sessão {id_sessao}: mapa indisponível (404); nova tentativa no próximo horário planejado.")
             else:
                 # Falha passageira (rede, servidor): tenta de novo na próxima execução.
                 registrar(log, "leitura", False, f"Falha ao ler o mapa da sessão {id_sessao}.")
@@ -257,6 +271,11 @@ def fazer_leituras(cadastros: dict, acompanhamento: dict, ordem_assentos: dict, 
             sala.update(dados_sala)
 
         # Mudanças em relação à leitura anterior desta sessão.
+        # Se o mapa voltou a existir, a sessão não foi cancelada (o 404 anterior era passageiro).
+        if str(registro.get("cancelada_no_dia")) == "1":
+            registro["cancelada_no_dia"] = 0
+            registro["cancelada_em"] = ""
+
         status_atual = processamento.status_dos_assentos(mapa)
         status_anterior = descompactar_status(memoria["status"], ordem_atual)
         mudancas = processamento.comparar_leituras(status_anterior, status_atual, leitura)

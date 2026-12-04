@@ -111,6 +111,11 @@ Quando está na hora:
 > **Na primeira foto de uma sessão** não existe "foto anterior". Então o programa anota quem já estava
 > sentado como **situação inicial**. Assim dá para saber a história completa da sessão.
 
+> **Se o mapa sumir no próprio dia, antes do início**, a sessão provavelmente foi cancelada (por exemplo,
+> por falta de público). O programa marca a sessão como **cancelada no dia**, anota a hora em que percebeu
+> e para de acompanhá-la. Na tabela de sessões aparecem `cancelada_no_dia`, `cancelada_em` e
+> `minutos_antes_cancelamento`.
+
 > **Depois que o filme começa**, o site tira o mapa do ar (entre 10 e 20 minutos após o início).
 > Quando isso acontece, o programa entende que as vendas acabaram e para de acompanhar a sessão.
 

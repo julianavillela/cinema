@@ -100,7 +100,10 @@ CREATE TABLE IF NOT EXISTS tb_sessoes (
     -- Acompanhamento da programação
     vista_pela_primeira_vez     TEXT,               -- quando a sessão apareceu na programação
     vista_pela_ultima_vez       TEXT,               -- última vez em que a sessão constava na programação
-    removida_da_programacao     INTEGER             -- 1 se sumiu da programação antes do horário (provável cancelamento)
+    removida_da_programacao     INTEGER,            -- 1 se sumiu da programação antes do horário (provável cancelamento)
+    cancelada_no_dia            INTEGER,            -- 1 se o mapa de assentos sumiu no próprio dia da sessão, antes do início
+                                                    -- (provável cancelamento de última hora, por exemplo por falta de público)
+    cancelada_em                TEXT                -- quando o coletor percebeu o cancelamento ('AAAA-MM-DD HH:MM:SS')
 );
 
 -- Um registro por assento físico de cada sala.
@@ -323,6 +326,10 @@ SELECT
     s.preco_inteira_ultimo,
     s.em_pre_venda,
     s.removida_da_programacao,
+    s.cancelada_no_dia,
+    s.cancelada_em,
+    -- Antecedência, em minutos, com que o cancelamento foi percebido (vazio se não houve cancelamento).
+    CAST((julianday(s.data_hora_inicio) - julianday(s.cancelada_em)) * 24 * 60 AS INTEGER) AS minutos_antes_cancelamento,
     cv.vendidos_7d,
     cv.vendidos_3d,
     cv.vendidos_24h,

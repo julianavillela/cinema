@@ -35,7 +35,7 @@ COLUNAS = {
         "filme_cadastrado_em", "id_ancine_filme", "idioma", "formato", "tipos_sessao", "tags",
         "acessibilidade", "preco_inteira", "preco_inteira_ultimo", "em_pre_venda",
         "sessao_habilitada", "mensagem_bloqueio", "vista_pela_primeira_vez",
-        "vista_pela_ultima_vez", "removida_da_programacao",
+        "vista_pela_ultima_vez", "removida_da_programacao", "cancelada_no_dia", "cancelada_em",
     ],
     "leituras": [
         "id_leitura", "id_sessao", "momento_leitura", "minutos_para_inicio", "marco_antecedencia",
