@@ -359,3 +359,7 @@ momento,etapa,sucesso,mensagem
 2026-12-05 17:10:43,sessao_sem_mapa,1,Sessão 87817361: mapa indisponível (404); nova tentativa no próximo horário planejado.
 2026-12-05 17:10:43,leitura,1,8 leituras feitas.
 2026-12-05 17:10:43,execucao,1,9 requisições nesta execução.
+2026-12-05 17:16:04,sessao_sem_mapa,1,Sessão 87881687: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-05 17:16:07,sessao_sem_mapa,1,Sessão 87881658: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-05 17:16:07,leitura,1,15 leituras feitas.
+2026-12-05 17:16:07,execucao,1,17 requisições nesta execução.
