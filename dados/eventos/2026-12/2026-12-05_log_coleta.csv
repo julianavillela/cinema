@@ -299,3 +299,6 @@ momento,etapa,sucesso,mensagem
 2026-12-05 15:05:27,leitura,1,Sessão 87817474: vendas encerradas (mapa indisponível após o início).
 2026-12-05 15:05:40,leitura,1,4 leituras feitas.
 2026-12-05 15:05:40,execucao,1,5 requisições nesta execução.
+2026-12-05 15:10:25,sessao_cancelada,1,"Sessão 87817262: mapa indisponível antes do início, no dia da sessão (404); provável cancelamento."
+2026-12-05 15:10:52,leitura,1,9 leituras feitas.
+2026-12-05 15:10:52,execucao,1,10 requisições nesta execução.
