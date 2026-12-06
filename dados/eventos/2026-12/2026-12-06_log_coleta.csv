@@ -370,3 +370,6 @@ momento,etapa,sucesso,mensagem
 2026-12-06 17:59:43,execucao,1,0 requisições nesta execução.
 2026-12-06 18:01:59,leitura,1,25 leituras feitas.
 2026-12-06 18:01:59,execucao,1,25 requisições nesta execução.
+2026-12-06 18:05:21,leitura,1,Sessão 87817523: vendas encerradas (mapa indisponível após o início).
+2026-12-06 18:06:06,leitura,1,14 leituras feitas.
+2026-12-06 18:06:06,execucao,1,15 requisições nesta execução.
