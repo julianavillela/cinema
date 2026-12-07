@@ -247,3 +247,6 @@ momento,etapa,sucesso,mensagem
 2026-12-07 12:35:25,execucao,1,4 requisições nesta execução.
 2026-12-07 12:41:09,leitura,1,16 leituras feitas.
 2026-12-07 12:41:09,execucao,1,16 requisições nesta execução.
+2026-12-07 12:46:20,sessao_sem_mapa,1,Sessão 87817307: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-07 12:46:30,leitura,1,22 leituras feitas.
+2026-12-07 12:46:30,execucao,1,23 requisições nesta execução.
