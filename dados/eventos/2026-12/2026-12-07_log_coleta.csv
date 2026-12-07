@@ -351,3 +351,13 @@ momento,etapa,sucesso,mensagem
 2026-12-07 16:11:00,sessao_sem_mapa,1,Sessão 87881791: mapa indisponível (404); nova tentativa no próximo horário planejado.
 2026-12-07 16:11:00,leitura,1,13 leituras feitas.
 2026-12-07 16:11:00,execucao,1,14 requisições nesta execução.
+2026-12-07 16:34:12,leitura,1,Sessão 87817547: vendas encerradas (mapa indisponível após o início).
+2026-12-07 16:34:16,leitura,1,Sessão 87873580: vendas encerradas (mapa indisponível após o início).
+2026-12-07 16:34:19,leitura,1,Sessão 87881686: vendas encerradas (mapa indisponível após o início).
+2026-12-07 16:34:22,leitura,1,Sessão 87817488: vendas encerradas (mapa indisponível após o início).
+2026-12-07 16:36:12,sessao_sem_mapa,1,Sessão 87817293: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-07 16:36:32,sessao_sem_mapa,1,Sessão 87881820: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-07 16:36:52,sessao_sem_mapa,1,Sessão 87817304: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-07 16:37:42,leitura,1,58 leituras feitas.
+2026-12-07 16:37:42,leitura_perdida,0,16 leituras planejadas ficaram para trás.
+2026-12-07 16:37:42,execucao,1,65 requisições nesta execução.
