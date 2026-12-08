@@ -1,0 +1,2 @@
+id_sessao,id_assento,id_leitura,momento_leitura,minutos_para_inicio,status_anterior,status_novo,tipo_evento
+87817541,297876,87817541-20261208000206,2026-12-08 00:02:06,2338,livre,reservado,reserva
