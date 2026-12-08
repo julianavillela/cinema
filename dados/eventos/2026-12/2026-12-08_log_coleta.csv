@@ -439,3 +439,6 @@ momento,etapa,sucesso,mensagem
 2026-12-08 18:45:21,programacao,1,641 sessões na programação; 0 novas; 15 removidas.
 2026-12-08 18:46:00,leitura,1,12 leituras feitas.
 2026-12-08 18:46:00,execucao,1,14 requisições nesta execução.
+2026-12-08 18:50:26,leitura,1,Sessão 87825621: vendas encerradas (mapa indisponível após o início).
+2026-12-08 18:51:10,leitura,1,13 leituras feitas.
+2026-12-08 18:51:10,execucao,1,14 requisições nesta execução.
