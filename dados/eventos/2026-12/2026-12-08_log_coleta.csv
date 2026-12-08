@@ -235,3 +235,9 @@ momento,etapa,sucesso,mensagem
 2026-12-08 12:32:06,execucao,1,29 requisições nesta execução.
 2026-12-08 12:35:31,leitura,1,2 leituras feitas.
 2026-12-08 12:35:31,execucao,1,2 requisições nesta execução.
+2026-12-08 12:40:23,programacao,1,684 sessões na programação; 58 novas; 0 removidas.
+2026-12-08 12:40:35,detalhes_filme,1,Detalhes atualizados de 4 filmes.
+2026-12-08 12:42:52,leitura,0,Falha ao ler o mapa da sessão 87897348.
+2026-12-08 12:44:39,leitura,1,61 leituras feitas.
+2026-12-08 12:44:39,leitura,1,11 leituras adiadas para a próxima execução (limite de tempo).
+2026-12-08 12:44:39,execucao,1,68 requisições nesta execução.
