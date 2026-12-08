@@ -241,3 +241,5 @@ momento,etapa,sucesso,mensagem
 2026-12-08 12:44:39,leitura,1,61 leituras feitas.
 2026-12-08 12:44:39,leitura,1,11 leituras adiadas para a próxima execução (limite de tempo).
 2026-12-08 12:44:39,execucao,1,68 requisições nesta execução.
+2026-12-08 12:46:58,leitura,1,30 leituras feitas.
+2026-12-08 12:46:58,execucao,1,30 requisições nesta execução.
