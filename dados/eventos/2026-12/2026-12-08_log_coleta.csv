@@ -243,3 +243,6 @@ momento,etapa,sucesso,mensagem
 2026-12-08 12:44:39,execucao,1,68 requisições nesta execução.
 2026-12-08 12:46:58,leitura,1,30 leituras feitas.
 2026-12-08 12:46:58,execucao,1,30 requisições nesta execução.
+2026-12-08 12:50:56,leitura,0,Falha ao ler o mapa da sessão 87817533.
+2026-12-08 12:51:21,leitura,1,8 leituras feitas.
+2026-12-08 12:51:21,execucao,1,9 requisições nesta execução.
