@@ -390,3 +390,5 @@ momento,etapa,sucesso,mensagem
 2026-12-08 17:02:03,sessao_sem_mapa,1,Sessão 87897539: mapa indisponível (404); nova tentativa no próximo horário planejado.
 2026-12-08 17:02:17,leitura,1,27 leituras feitas.
 2026-12-08 17:02:17,execucao,1,28 requisições nesta execução.
+2026-12-08 17:05:29,leitura,1,4 leituras feitas.
+2026-12-08 17:05:29,execucao,1,4 requisições nesta execução.
