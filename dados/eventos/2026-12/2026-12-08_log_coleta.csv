@@ -293,3 +293,6 @@ momento,etapa,sucesso,mensagem
 2026-12-08 14:04:39,leitura,1,37 leituras feitas.
 2026-12-08 14:04:39,leitura,1,19 leituras adiadas para a próxima execução (limite de tempo).
 2026-12-08 14:04:39,execucao,1,41 requisições nesta execução.
+2026-12-08 14:05:22,leitura,1,Sessão 87873589: vendas encerradas (mapa indisponível após o início).
+2026-12-08 14:07:19,leitura,1,31 leituras feitas.
+2026-12-08 14:07:19,execucao,1,32 requisições nesta execução.
