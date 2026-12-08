@@ -1,0 +1,4 @@
+id_sessao,id_leitura,momento_leitura,minutos_para_inicio,quantidade_assentos,fileira,assentos,evidencia
+87336597,87336597-20261208000525,2026-12-08 00:05:25,11516,2,A,"A 9, A 10",vizinhanca
+87336611,87336611-20261208000529,2026-12-08 00:05:29,11516,2,J,"J 22, J 23",vizinhanca
+87173414,87173414-20261208000539,2026-12-08 00:05:39,11519,1,F,F 22,vizinhanca
