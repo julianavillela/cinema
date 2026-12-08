@@ -286,3 +286,10 @@ momento,etapa,sucesso,mensagem
 2026-12-08 13:50:52,execucao,1,10 requisições nesta execução.
 2026-12-08 13:55:35,leitura,1,7 leituras feitas.
 2026-12-08 13:55:35,execucao,1,7 requisições nesta execução.
+2026-12-08 14:01:48,leitura,0,Falha ao ler o mapa da sessão 87881710.
+2026-12-08 14:03:26,sessao_sem_mapa,1,Sessão 87896011: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-08 14:03:29,sessao_sem_mapa,1,Sessão 87896013: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-08 14:04:39,leitura,0,Falha ao ler o mapa da sessão 87895866.
+2026-12-08 14:04:39,leitura,1,37 leituras feitas.
+2026-12-08 14:04:39,leitura,1,19 leituras adiadas para a próxima execução (limite de tempo).
+2026-12-08 14:04:39,execucao,1,41 requisições nesta execução.
