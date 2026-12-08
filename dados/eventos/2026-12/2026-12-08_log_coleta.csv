@@ -334,3 +334,6 @@ momento,etapa,sucesso,mensagem
 2026-12-08 15:05:43,sessao_sem_mapa,1,Sessão 87897549: mapa indisponível (404); nova tentativa no próximo horário planejado.
 2026-12-08 15:06:22,leitura,1,18 leituras feitas.
 2026-12-08 15:06:22,execucao,1,20 requisições nesta execução.
+2026-12-08 15:10:32,leitura,1,Sessão 87881708: vendas encerradas (mapa indisponível após o início).
+2026-12-08 15:11:04,leitura,1,9 leituras feitas.
+2026-12-08 15:11:04,execucao,1,10 requisições nesta execução.
