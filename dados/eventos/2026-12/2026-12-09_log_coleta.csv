@@ -420,3 +420,7 @@ momento,etapa,sucesso,mensagem
 2026-12-09 19:16:09,execucao,1,17 requisições nesta execução.
 2026-12-09 19:20:49,leitura,1,11 leituras feitas.
 2026-12-09 19:20:49,execucao,1,11 requisições nesta execução.
+2026-12-09 19:25:20,leitura,1,Sessão 87817522: vendas encerradas (mapa indisponível após o início).
+2026-12-09 19:25:23,leitura,1,Sessão 87888613: vendas encerradas (mapa indisponível após o início).
+2026-12-09 19:25:23,leitura,1,0 leituras feitas.
+2026-12-09 19:25:23,execucao,1,2 requisições nesta execução.
