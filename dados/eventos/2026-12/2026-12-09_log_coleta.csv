@@ -402,3 +402,7 @@ momento,etapa,sucesso,mensagem
 2026-12-09 18:45:18,leitura,1,Sessão 87825462: vendas encerradas (mapa indisponível após o início).
 2026-12-09 18:45:51,leitura,1,10 leituras feitas.
 2026-12-09 18:45:51,execucao,1,11 requisições nesta execução.
+2026-12-09 18:50:21,programacao,1,610 sessões na programação; 4 novas; 7 removidas.
+2026-12-09 18:51:38,leitura,1,23 leituras feitas.
+2026-12-09 18:51:38,leitura_perdida,0,13 leituras planejadas ficaram para trás.
+2026-12-09 18:51:38,execucao,1,25 requisições nesta execução.
