@@ -1,0 +1,3 @@
+id_sessao,id_assento,id_leitura,momento_leitura,minutos_para_inicio,status_anterior,status_novo,tipo_evento
+87881840,299463,87881840-20261209000203,2026-12-09 00:02:03,1138,livre,ocupado,venda
+87881840,299464,87881840-20261209000203,2026-12-09 00:02:03,1138,livre,ocupado,venda
