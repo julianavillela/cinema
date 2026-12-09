@@ -1,2 +1,4 @@
 id_sessao,id_leitura,momento_leitura,minutos_para_inicio,quantidade_assentos,fileira,assentos,evidencia
 87881840,87881840-20261209000203,2026-12-09 00:02:03,1138,2,M,"M 14, M 15",vizinhanca
+87173414,87173414-20261209000539,2026-12-09 00:05:39,10079,1,H,H 16,vizinhanca
+87233611,87233611-20261209000542,2026-12-09 00:05:42,10079,2,A,"A 14, A 15",vizinhanca
