@@ -1,0 +1,4 @@
+id_sessao,id_assento,id_leitura,momento_leitura,minutos_para_inicio,status_anterior,status_novo,tipo_evento
+87895276,297908,87895276-20261210000221,2026-12-10 00:02:21,1258,livre,ocupado,venda
+87895276,297909,87895276-20261210000221,2026-12-10 00:02:21,1258,livre,ocupado,venda
+87895276,297910,87895276-20261210000221,2026-12-10 00:02:21,1258,livre,ocupado,venda
