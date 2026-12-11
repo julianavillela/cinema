@@ -1,0 +1,4 @@
+id_sessao,id_assento,id_leitura,momento_leitura,minutos_para_inicio,status_anterior,status_novo,tipo_evento
+87894881,297136,87894881-20261211000156,2026-12-11 00:01:56,1138,reservado,livre,desistencia
+87895282,297973,87895282-20261211000159,2026-12-11 00:01:59,1258,reservado,livre,desistencia
+87895282,297974,87895282-20261211000159,2026-12-11 00:01:59,1258,reservado,livre,desistencia
