@@ -388,3 +388,5 @@ momento,etapa,sucesso,mensagem
 2026-12-13 18:16:17,leitura,1,52 leituras feitas.
 2026-12-13 18:16:17,leitura_perdida,0,6 leituras planejadas ficaram para trás.
 2026-12-13 18:16:18,execucao,1,54 requisições nesta execução.
+2026-12-13 18:18:06,leitura,1,27 leituras feitas.
+2026-12-13 18:18:06,execucao,1,27 requisições nesta execução.
