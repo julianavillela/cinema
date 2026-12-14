@@ -1,0 +1,2 @@
+id_sessao,id_assento,id_leitura,momento_leitura,minutos_para_inicio,status_anterior,status_novo,tipo_evento
+86921088,297917,86921088-20261214000211,2026-12-14 00:02:11,2338,ocupado,livre,cancelamento
