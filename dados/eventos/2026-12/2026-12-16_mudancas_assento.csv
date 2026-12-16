@@ -573,3 +573,4 @@ id_sessao,id_assento,id_leitura,momento_leitura,minutos_para_inicio,status_anter
 87963572,297018,87963572-20261216015529,2026-12-16 01:55:29,1095,inicio_coleta,ocupado,situacao_inicial
 87963572,297021,87963572-20261216015529,2026-12-16 01:55:29,1095,inicio_coleta,ocupado,situacao_inicial
 87963572,297022,87963572-20261216015529,2026-12-16 01:55:29,1095,inicio_coleta,ocupado,situacao_inicial
+87336449,297577,87336449-20261216061515,2026-12-16 06:15:15,360,livre,ocupado,venda
