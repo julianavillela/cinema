@@ -49,3 +49,5 @@ momento,etapa,sucesso,mensagem
 2026-12-16 01:55:17,programacao,1,526 sessões na programação; 3 novas; 0 removidas.
 2026-12-16 01:55:29,leitura,1,3 leituras feitas.
 2026-12-16 01:55:29,execucao,1,5 requisições nesta execução.
+2026-12-16 02:00:29,resumo_diario,1,2026-12-15: 49/49 sessões com leitura no início (100%); 3615 leituras; 0 falhas no log.
+2026-12-16 02:00:29,execucao,1,0 requisições nesta execução.
