@@ -172,3 +172,6 @@ momento,etapa,sucesso,mensagem
 2026-12-16 09:21:01,execucao,1,14 requisições nesta execução.
 2026-12-16 09:25:44,leitura,1,10 leituras feitas.
 2026-12-16 09:25:44,execucao,1,10 requisições nesta execução.
+2026-12-16 09:30:57,leitura,0,Falha ao ler o mapa da sessão 87895324.
+2026-12-16 09:33:30,leitura,1,25 leituras feitas.
+2026-12-16 09:33:30,execucao,1,26 requisições nesta execução.
