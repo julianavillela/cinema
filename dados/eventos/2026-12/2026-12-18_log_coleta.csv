@@ -451,3 +451,7 @@ momento,etapa,sucesso,mensagem
 2026-12-18 20:15:47,execucao,1,9 requisições nesta execução.
 2026-12-18 20:21:26,leitura,1,21 leituras feitas.
 2026-12-18 20:21:26,execucao,1,21 requisições nesta execução.
+2026-12-18 20:25:21,programacao,1,393 sessões na programação; 8 novas; 7 removidas.
+2026-12-18 20:25:24,detalhes_filme,1,Detalhes atualizados de 1 filmes.
+2026-12-18 20:26:24,leitura,1,18 leituras feitas.
+2026-12-18 20:26:24,execucao,1,21 requisições nesta execução.
