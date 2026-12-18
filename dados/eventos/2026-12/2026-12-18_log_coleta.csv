@@ -290,3 +290,7 @@ momento,etapa,sucesso,mensagem
 2026-12-18 14:16:00,execucao,1,11 requisições nesta execução.
 2026-12-18 14:21:16,leitura,1,17 leituras feitas.
 2026-12-18 14:21:16,execucao,1,17 requisições nesta execução.
+2026-12-18 14:25:21,programacao,1,423 sessões na programação; 0 novas; 0 removidas.
+2026-12-18 14:25:24,leitura,1,Sessão 87336266: vendas encerradas (mapa indisponível após o início).
+2026-12-18 14:25:56,leitura,1,10 leituras feitas.
+2026-12-18 14:25:56,execucao,1,13 requisições nesta execução.
