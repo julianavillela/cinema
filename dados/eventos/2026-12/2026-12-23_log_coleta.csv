@@ -463,3 +463,7 @@ momento,etapa,sucesso,mensagem
 2026-12-23 20:40:52,execucao,1,10 requisições nesta execução.
 2026-12-23 20:46:13,leitura,1,16 leituras feitas.
 2026-12-23 20:46:13,execucao,1,16 requisições nesta execução.
+2026-12-23 20:50:27,programacao,1,381 sessões na programação; 0 novas; 0 removidas.
+2026-12-23 20:50:31,leitura,1,Sessão 87485905: vendas encerradas (mapa indisponível após o início).
+2026-12-23 20:51:15,leitura,1,13 leituras feitas.
+2026-12-23 20:51:15,execucao,1,16 requisições nesta execução.
