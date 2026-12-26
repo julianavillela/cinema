@@ -303,3 +303,9 @@ momento,etapa,sucesso,mensagem
 2026-12-26 14:35:56,execucao,1,12 requisições nesta execução.
 2026-12-26 14:41:11,leitura,1,17 leituras feitas.
 2026-12-26 14:41:11,execucao,1,17 requisições nesta execução.
+2026-12-26 14:45:52,sessao_sem_mapa,1,Sessão 87992379: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-26 14:45:55,sessao_sem_mapa,1,Sessão 87992483: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-26 14:45:58,sessao_sem_mapa,1,Sessão 87992544: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-26 14:46:01,sessao_sem_mapa,1,Sessão 87992488: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-26 14:46:01,leitura,1,9 leituras feitas.
+2026-12-26 14:46:01,execucao,1,13 requisições nesta execução.
