@@ -478,3 +478,7 @@ momento,etapa,sucesso,mensagem
 2026-12-26 20:35:45,execucao,1,9 requisições nesta execução.
 2026-12-26 20:40:49,leitura,1,9 leituras feitas.
 2026-12-26 20:40:49,execucao,1,9 requisições nesta execução.
+2026-12-26 20:45:41,leitura,1,Sessão 87992414: vendas encerradas (mapa indisponível após o início).
+2026-12-26 20:45:57,sessao_sem_mapa,1,Sessão 88029927: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-26 20:46:11,leitura,1,8 leituras feitas.
+2026-12-26 20:46:11,execucao,1,10 requisições nesta execução.
