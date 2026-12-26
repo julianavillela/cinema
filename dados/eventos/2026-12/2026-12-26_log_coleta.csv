@@ -452,3 +452,6 @@ momento,etapa,sucesso,mensagem
 2026-12-26 19:45:41,sessao_sem_mapa,1,Sessão 88029927: mapa indisponível (404); nova tentativa no próximo horário planejado.
 2026-12-26 19:45:54,leitura,1,9 leituras feitas.
 2026-12-26 19:45:54,execucao,1,10 requisições nesta execução.
+2026-12-26 19:50:42,sessao_cancelada,1,"Sessão 87992380: mapa indisponível antes do início, no dia da sessão (404); provável cancelamento."
+2026-12-26 19:51:09,leitura,1,14 leituras feitas.
+2026-12-26 19:51:09,execucao,1,15 requisições nesta execução.
