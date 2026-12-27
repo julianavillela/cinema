@@ -1,0 +1,5 @@
+id_sessao,id_leitura,momento_leitura,minutos_para_inicio,quantidade_assentos,fileira,assentos,evidencia
+87992337,87992337-20261227000120,2026-12-27 00:01:20,719,1,H,H 4,vizinhanca
+87953130,87953130-20261227000139,2026-12-27 00:01:39,1318,2,B,"B 3, B 4",vizinhanca
+87992405,87992405-20261227000152,2026-12-27 00:01:52,3598,6,k,"k 4, k 5, k 6, k 7, k 8, k 9",vizinhanca
+87992405,87992405-20261227000152,2026-12-27 00:01:52,3598,2,H,"H 17, H 18",vizinhanca
