@@ -490,3 +490,7 @@ momento,etapa,sucesso,mensagem
 2026-12-27 21:21:03,execucao,1,14 requisições nesta execução.
 2026-12-27 21:25:24,leitura,1,2 leituras feitas.
 2026-12-27 21:25:24,execucao,1,2 requisições nesta execução.
+2026-12-27 21:30:29,programacao,1,196 sessões na programação; 0 novas; 0 removidas.
+2026-12-27 21:30:32,leitura,1,Sessão 87992384: vendas encerradas (mapa indisponível após o início).
+2026-12-27 21:31:09,leitura,1,11 leituras feitas.
+2026-12-27 21:31:09,execucao,1,14 requisições nesta execução.
