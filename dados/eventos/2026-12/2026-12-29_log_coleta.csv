@@ -260,3 +260,7 @@ momento,etapa,sucesso,mensagem
 2026-12-29 12:41:20,execucao,1,13 requisições nesta execução.
 2026-12-29 12:46:36,leitura,1,22 leituras feitas.
 2026-12-29 12:46:36,execucao,1,22 requisições nesta execução.
+2026-12-29 12:50:45,sessao_cancelada,1,"Sessão 87953131: mapa indisponível antes do início, no dia da sessão (404); provável cancelamento."
+2026-12-29 12:50:54,sessao_sem_mapa,1,Sessão 87953140: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2026-12-29 12:51:22,leitura,1,16 leituras feitas.
+2026-12-29 12:51:22,execucao,1,18 requisições nesta execução.
