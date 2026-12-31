@@ -526,3 +526,5 @@ momento,etapa,sucesso,mensagem
 2026-12-30 23:01:03,execucao,1,12 requisições nesta execução.
 2026-12-30 23:01:22,execucao,1,0 requisições nesta execução.
 2026-12-30 23:05:20,execucao,1,0 requisições nesta execução.
+2026-12-30 23:10:22,leitura,1,1 leituras feitas.
+2026-12-30 23:10:22,execucao,1,1 requisições nesta execução.
