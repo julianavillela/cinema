@@ -401,3 +401,6 @@ momento,etapa,sucesso,mensagem
 2027-01-01 18:41:28,execucao,1,22 requisições nesta execução.
 2027-01-01 18:46:01,leitura,1,14 leituras feitas.
 2027-01-01 18:46:01,execucao,1,14 requisições nesta execução.
+2027-01-01 18:50:46,sessao_cancelada,1,"Sessão 88042619: mapa indisponível antes do início, no dia da sessão (404); provável cancelamento."
+2027-01-01 18:51:38,leitura,1,22 leituras feitas.
+2027-01-01 18:51:38,execucao,1,23 requisições nesta execução.
