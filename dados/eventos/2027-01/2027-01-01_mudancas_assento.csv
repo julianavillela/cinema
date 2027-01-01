@@ -1,0 +1,3 @@
+id_sessao,id_assento,id_leitura,momento_leitura,minutos_para_inicio,status_anterior,status_novo,tipo_evento
+88041783,299487,88041783-20270101000108,2027-01-01 00:01:08,899,livre,reservado,reserva
+88041783,299488,88041783-20270101000108,2027-01-01 00:01:08,899,livre,reservado,reserva
