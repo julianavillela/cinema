@@ -391,3 +391,7 @@ momento,etapa,sucesso,mensagem
 2027-01-01 18:25:28,leitura,1,Sessão 88041810: vendas encerradas (mapa indisponível após o início).
 2027-01-01 18:25:55,leitura,1,8 leituras feitas.
 2027-01-01 18:25:55,execucao,1,9 requisições nesta execução.
+2027-01-01 18:30:36,sessao_cancelada,1,"Sessão 88041861: mapa indisponível antes do início, no dia da sessão (404); provável cancelamento."
+2027-01-01 18:30:46,sessao_cancelada,1,"Sessão 88041851: mapa indisponível antes do início, no dia da sessão (404); provável cancelamento."
+2027-01-01 18:31:59,leitura,1,29 leituras feitas.
+2027-01-01 18:31:59,execucao,1,31 requisições nesta execução.
