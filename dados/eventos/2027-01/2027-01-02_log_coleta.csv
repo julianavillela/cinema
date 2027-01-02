@@ -354,3 +354,6 @@ momento,etapa,sucesso,mensagem
 2027-01-02 16:21:49,leitura,1,25 leituras feitas.
 2027-01-02 16:21:49,leitura_perdida,0,105 leituras planejadas ficaram para trás.
 2027-01-02 16:21:49,execucao,1,27 requisições nesta execução.
+2027-01-02 16:25:20,leitura,1,Sessão 88041963: vendas encerradas (mapa indisponível após o início).
+2027-01-02 16:25:39,leitura,1,7 leituras feitas.
+2027-01-02 16:25:40,execucao,1,8 requisições nesta execução.
