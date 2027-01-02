@@ -459,3 +459,6 @@ momento,etapa,sucesso,mensagem
 2027-01-01 20:50:54,execucao,1,11 requisições nesta execução.
 2027-01-01 20:55:52,leitura,1,12 leituras feitas.
 2027-01-01 20:55:52,execucao,1,12 requisições nesta execução.
+2027-01-01 21:01:22,sessao_sem_mapa,1,Sessão 88041852: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2027-01-01 21:01:43,leitura,1,23 leituras feitas.
+2027-01-01 21:01:43,execucao,1,24 requisições nesta execução.
