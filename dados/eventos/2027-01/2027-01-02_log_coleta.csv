@@ -350,3 +350,7 @@ momento,etapa,sucesso,mensagem
 2027-01-02 16:11:14,execucao,1,18 requisições nesta execução.
 2027-01-02 16:15:52,leitura,1,10 leituras feitas.
 2027-01-02 16:15:52,execucao,1,10 requisições nesta execução.
+2027-01-02 16:20:23,programacao,1,285 sessões na programação; 0 novas; 7 removidas.
+2027-01-02 16:21:49,leitura,1,25 leituras feitas.
+2027-01-02 16:21:49,leitura_perdida,0,105 leituras planejadas ficaram para trás.
+2027-01-02 16:21:49,execucao,1,27 requisições nesta execução.
