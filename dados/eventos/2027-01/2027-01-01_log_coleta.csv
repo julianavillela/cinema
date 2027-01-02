@@ -495,3 +495,11 @@ momento,etapa,sucesso,mensagem
 2027-01-01 22:01:37,sessao_sem_mapa,1,Sessão 88041795: mapa indisponível (404); nova tentativa no próximo horário planejado.
 2027-01-01 22:02:24,leitura,1,35 leituras feitas.
 2027-01-01 22:02:24,execucao,1,37 requisições nesta execução.
+2027-01-01 22:05:16,leitura,1,Sessão 88040357: vendas encerradas (mapa indisponível após o início).
+2027-01-01 22:05:19,leitura,1,Sessão 88040410: vendas encerradas (mapa indisponível após o início).
+2027-01-01 22:05:22,leitura,1,Sessão 88041743: vendas encerradas (mapa indisponível após o início).
+2027-01-01 22:05:39,sessao_sem_mapa,1,Sessão 88042012: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2027-01-01 22:05:42,sessao_sem_mapa,1,Sessão 88042024: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2027-01-01 22:05:45,sessao_sem_mapa,1,Sessão 88042065: mapa indisponível (404); nova tentativa no próximo horário planejado.
+2027-01-01 22:05:45,leitura,1,4 leituras feitas.
+2027-01-01 22:05:45,execucao,1,10 requisições nesta execução.
