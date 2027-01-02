@@ -483,3 +483,6 @@ momento,etapa,sucesso,mensagem
 2027-01-01 21:40:58,sessao_sem_mapa,1,Sessão 88042301: mapa indisponível (404); nova tentativa no próximo horário planejado.
 2027-01-01 21:42:12,leitura,1,29 leituras feitas.
 2027-01-01 21:42:12,execucao,1,30 requisições nesta execução.
+2027-01-01 21:45:36,leitura,1,Sessão 88041975: vendas encerradas (mapa indisponível após o início).
+2027-01-01 21:46:00,leitura,1,7 leituras feitas.
+2027-01-01 21:46:00,execucao,1,8 requisições nesta execução.
