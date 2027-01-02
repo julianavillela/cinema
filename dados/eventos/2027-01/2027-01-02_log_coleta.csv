@@ -103,3 +103,5 @@ momento,etapa,sucesso,mensagem
 2027-01-02 06:45:19,execucao,1,1 requisições nesta execução.
 2027-01-02 06:50:19,execucao,1,0 requisições nesta execução.
 2027-01-02 06:55:13,execucao,1,0 requisições nesta execução.
+2027-01-02 07:02:51,leitura,1,39 leituras feitas.
+2027-01-02 07:02:51,execucao,1,39 requisições nesta execução.
