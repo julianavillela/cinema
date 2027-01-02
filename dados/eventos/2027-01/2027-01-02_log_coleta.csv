@@ -307,3 +307,6 @@ momento,etapa,sucesso,mensagem
 2027-01-02 14:40:51,sessao_cancelada,1,"Sessão 88041808: mapa indisponível antes do início, no dia da sessão (404); provável cancelamento."
 2027-01-02 14:41:24,leitura,1,20 leituras feitas.
 2027-01-02 14:41:24,execucao,1,21 requisições nesta execução.
+2027-01-02 14:45:19,leitura,1,Sessão 88041980: vendas encerradas (mapa indisponível após o início).
+2027-01-02 14:45:22,leitura,1,1 leituras feitas.
+2027-01-02 14:45:22,execucao,1,2 requisições nesta execução.
