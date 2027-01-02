@@ -1,3 +1,4 @@
 id_sessao,id_leitura,momento_leitura,minutos_para_inicio,quantidade_assentos,fileira,assentos,evidencia
 88041715,88041715-20270102000141,2027-01-02 00:01:41,1018,2,H,"H 11, H 12",vizinhanca
 88040338,88040338-20270102000154,2027-01-02 00:01:54,1318,2,M,"M 24, M 25",vizinhanca
+88041702,88041702-20270102000521,2027-01-02 00:05:21,1140,2,G,"G 9, G 10",vizinhanca
